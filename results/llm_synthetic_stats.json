@@ -1,0 +1,15 @@
+{
+  "notes": 400,
+  "sentences": 2701,
+  "agree": 2027,
+  "confident": 1756,
+  "name_repairs": 29,
+  "kept": 848,
+  "entity_counts": {
+    "PATIENT": 285,
+    "SYMPTOM": 626,
+    "DISEASE": 447,
+    "MEDICATION": 260,
+    "DOSAGE": 229
+  }
+}
