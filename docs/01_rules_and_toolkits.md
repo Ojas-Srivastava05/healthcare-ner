@@ -45,7 +45,9 @@ What the numbers teach:
   0.28 on clinical case reports, partly because it was never taught symptoms or dosages.
 * **HunFlair2** (trained on 30+ biomedical corpora) leads the toolkit baselines on abstracts (0.875 BC5CDR,
   0.949 NCBI) but only 0.31 on MACCROBAT case reports and 0.47 on our gold notes - the same corpus-bound
-  pattern as scispaCy, at ~67 sent/s.
+  pattern as scispaCy, at ~67 sent/s. **Caveat:** NCBI-disease and BC5CDR are among HunFlair2's own
+  training corpora, so its NCBI and BC5CDR scores are most likely not held-out and should not be compared with
+  our models (which never train on NCBI). Its MACCROBAT and gold scores are the fair comparison.
 * **Precision vs recall**: dictionary rules have high precision and low recall; add a term and recall
   goes up, but so do false positives (*"cold"* the disease vs *"cold"* the temperature).
 

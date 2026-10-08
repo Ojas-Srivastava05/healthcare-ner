@@ -215,7 +215,7 @@ Full table: [`results/main_table.md`](../results/main_table.md). Headline rows (
 | Model | MACCROBAT | BC5CDR | NCBI | Gold | Params | Sent/s |
 |---|---|---|---|---|---|---|
 | L1 Rules + dictionary | 0.389 | 0.628 | 0.177 | 0.856 | - | 3,276 |
-| L1 HunFlair2 | 0.310 | 0.875 | **0.949** | 0.469 | - | 67 |
+| L1 HunFlair2 | 0.310 | 0.875* | 0.949* | 0.469 | - | 67 |
 | L2 CRF | 0.470 | 0.790 | 0.417 | 0.855 | 0.1M | 4,428 |
 | L3 BiLSTM-CRF (PubMed w2v) | 0.559 ± 0.009 | 0.823 ± 0.004 | 0.439 ± 0.025 | 0.838 ± 0.031 | 9.6M | 659 |
 | L4 PubMedBERT (full FT) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
@@ -223,6 +223,9 @@ Full table: [`results/main_table.md`](../results/main_table.md). Headline rows (
 | L4 PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.30M trainable | 547 |
 | L5 GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
 | L6 Ensemble (PubMedBERT 3 seeds, 2/3) | **0.674** | 0.886 | 0.717 | 0.926 | - | - |
+
+\* BC5CDR and NCBI-disease are among HunFlair2's training corpora, so these two scores are most likely not
+held-out; they are excluded from comparisons. Best held-out NCBI score: the PubMedBERT ensemble (0.717).
 
 Key observations:
 
@@ -236,7 +239,9 @@ Key observations:
 * **Multi-head training needs routing**: merging heads by confidence collapses MACCROBAT to 0.317 (BC5CDR's head
   confidently labels symptoms as O); routing each source to its own head recovers 0.634 and gives the best
   synthetic score (0.981).
-* **Toolkits are corpus-bound**: scispaCy reaches 0.84 on BC5CDR, its own training corpus, but 0.28 on case reports.
+* **Toolkits are corpus-bound**: scispaCy reaches 0.84 on BC5CDR, its own training corpus, but 0.28 on case reports;
+  HunFlair2 likewise scores 0.88 / 0.95 on BC5CDR / NCBI (both in its training data) but 0.31 on case reports and
+  0.47 on the gold notes.
 * **GLiNER is the best zero-shot model**: the bi-encoder reaches 0.930 on the gold notes and 0.904 on the hard
   subset without any training - better than every supervised model on the hard subset - but only 0.42 on
   MACCROBAT, whose annotation conventions differ from the label-name semantics.

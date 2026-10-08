@@ -107,12 +107,16 @@ def main_table() -> list[tuple[str, dict]]:
     cols = ["maccrobat", "bc5cdr", "ncbi", "synthetic", "gold", "gold_hard", "avg_real"]
     lines = ["| Model | MACCROBAT | BC5CDR | NCBI | Synthetic | Gold | Gold (hard) | Avg real | Params | Sent/s |",
              "|---|---|---|---|---|---|---|---|---|---|"]
-    best = {c: max((v[c][0] for _, v in rows if v.get(c)), default=None) for c in cols}
+    trained_on = {"L1 HunFlair2": {"bc5cdr", "ncbi", "avg_real"}}
+    best = {c: max((v[c][0] for n, v in rows if v.get(c) and c not in trained_on.get(n, ())), default=None)
+            for c in cols}
     for name, v in rows:
         cells = []
         for c in cols:
             s = fmt(v.get(c))
-            if v.get(c) and best[c] is not None and abs(v[c][0] - best[c]) < 1e-9:
+            if c in trained_on.get(name, ()):
+                s += "*"
+            elif v.get(c) and best[c] is not None and abs(v[c][0] - best[c]) < 1e-9:
                 s = f"**{s}**"
             cells.append(s)
         params = f"{v['params'] / 1e6:.1f}M" if v.get("params") else "-"
@@ -120,7 +124,8 @@ def main_table() -> list[tuple[str, dict]]:
         lines.append(f"| {name} | " + " | ".join(cells) + f" | {params} | {tp} |")
     note = ("\nStrict entity-level F1 (seqeval). Each test set is scored only on the entity types it annotates. "
             "Rows with ± are mean ± std over seeds 13/21/42. *Avg real* = mean of MACCROBAT, BC5CDR and NCBI. "
-            "Gold (hard) = 50 notes with out-of-lexicon terms, brand names, typos and lowercase.\n")
+            "Gold (hard) = 50 notes with out-of-lexicon terms, brand names, typos and lowercase. "
+            "HunFlair2 was trained on BC5CDR and NCBI-disease, so its scores on those two sets are likely not held-out.\n")
     (RESULTS_DIR / "main_table.md").write_text("\n".join(lines) + "\n" + note)
     return rows
 
