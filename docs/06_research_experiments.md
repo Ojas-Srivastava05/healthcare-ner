@@ -10,14 +10,14 @@ Every number is strict entity-level F1 unless stated otherwise.
 
 How does F1 grow with training data? (MACCROBAT test; `data_efficiency.png`)
 
-| Training data | CRF | PubMedBERT full FT | PubMedBERT QLoRA | GLiNER-BioMed |
-|---|---|---|---|---|
-| 0 sentences | - | - | - | 0.349 (zero-shot) |
-| 10 / 50 / 100 sentences | - | - | - | 0.393 / 0.447 / 0.478 |
-| 1% (113) | 0.211 | 0.184 | - | - |
-| 10% (1,134) | 0.326 | 0.544 | 0.551 | - |
-| 50% (5,670) | 0.467 | 0.630 | 0.595 | - |
-| 100% (11,340) | 0.470 | 0.651 | 0.638 | - |
+| Training data | CRF | BiLSTM-CRF | PubMedBERT full FT | PubMedBERT LoRA | PubMedBERT QLoRA | GLiNER-BioMed |
+|---|---|---|---|---|---|---|
+| 0 sentences | - | - | - | - | - | 0.349 (zero-shot) |
+| 10 / 50 / 100 sentences | - | - | - | - | - | 0.393 / 0.447 / 0.478 |
+| 1% (113) | 0.211 | 0.263 | 0.184 | - | - | - |
+| 10% (1,134) | 0.326 | 0.416 | 0.544 | 0.488 | 0.551 | - |
+| 50% (5,670) | 0.467 | 0.528 | 0.630 | 0.593 | 0.595 | - |
+| 100% (11,340) | 0.470 | 0.562 | 0.651 | 0.615 | 0.638 | - |
 
 * With ~100 labelled sentences, **GLiNER (0.478) beats a fully fine-tuned PubMedBERT (0.184) and a CRF
   (0.211) by a wide margin** - open-vocabulary pre-training is the right tool for the low-data regime.
@@ -65,6 +65,7 @@ Train on one corpus, test on all (`cross_corpus.png`):
 |---|---|---|---|---|---|
 | Rules + dict | 0.389 | 0.389 | 0.389 | 0.363 | 0.394 |
 | CRF | 0.470 | 0.463 | 0.328 | 0.438 | 0.427 |
+| BiLSTM-CRF (PubMed w2v) | 0.562 | 0.555 | 0.300 | 0.462 | 0.492 |
 | PubMedBERT (uncased) | **0.651** | **0.651** | **0.651** | **0.614** | **0.611** |
 | BioBERT | 0.634 | 0.634 | 0.634 | 0.576 | 0.571 |
 | BioClinical ModernBERT (cased) | 0.627 | 0.604 | 0.311 | 0.590 | 0.551 |

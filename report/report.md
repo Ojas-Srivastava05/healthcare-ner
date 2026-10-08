@@ -240,14 +240,14 @@ Full details are in `docs/06_research_experiments.md`.
 
 ### 7.1 Data efficiency (`figures/data_efficiency.png`)
 
-| Training data (MACCROBAT test) | CRF | PubMedBERT full FT | PubMedBERT QLoRA | GLiNER-BioMed |
-|---|---|---|---|---|
-| 0 sentences | - | - | - | 0.349 |
-| 10 / 50 / 100 sentences | - | - | - | 0.393 / 0.447 / 0.478 |
-| 1% (113 sentences) | 0.211 | 0.184 | - | - |
-| 10% (1,134) | 0.326 | 0.544 | 0.551 | - |
-| 50% (5,670) | 0.467 | 0.630 | 0.595 | - |
-| 100% (11,340) | 0.470 | 0.651 | 0.638 | - |
+| Training data (MACCROBAT test) | CRF | BiLSTM-CRF | PubMedBERT full FT | PubMedBERT LoRA | PubMedBERT QLoRA | GLiNER-BioMed |
+|---|---|---|---|---|---|---|
+| 0 sentences | - | - | - | - | - | 0.349 |
+| 10 / 50 / 100 sentences | - | - | - | - | - | 0.393 / 0.447 / 0.478 |
+| 1% (113 sentences) | 0.211 | 0.263 | 0.184 | - | - | - |
+| 10% (1,134) | 0.326 | 0.416 | 0.544 | 0.488 | 0.551 | - |
+| 50% (5,670) | 0.467 | 0.528 | 0.630 | 0.593 | 0.595 | - |
+| 100% (11,340) | 0.470 | 0.562 | 0.651 | 0.615 | 0.638 | - |
 
 With about 100 labelled sentences GLiNER more than doubles a fine-tuned transformer; from about 1,000 sentences
 the supervised encoder wins and keeps improving, while the CRF plateaus at 50% of the data.
