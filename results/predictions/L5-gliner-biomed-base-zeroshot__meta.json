@@ -1,0 +1,11 @@
+{
+  "level": 5,
+  "family": "gliner",
+  "model_path": "Ihor/gliner-biomed-base-v1.0",
+  "threshold": 0.4,
+  "total_params": 195175168,
+  "throughput_sents_per_sec": 149.1,
+  "base_model": "Ihor/gliner-biomed-base-v1.0",
+  "k": 0,
+  "seed": 13
+}

@@ -1,0 +1,138 @@
+{
+  "label_distribution": {
+    "train": {
+      "maccrobat": {
+        "SYMPTOM": 2408,
+        "DISEASE": 950,
+        "MEDICATION": 748,
+        "DOSAGE": 238
+      },
+      "bc5cdr": {
+        "MEDICATION": 5203,
+        "DISEASE": 4182
+      },
+      "synthetic": {
+        "DISEASE": 1760,
+        "PATIENT": 1341,
+        "SYMPTOM": 1516,
+        "DOSAGE": 1334,
+        "MEDICATION": 1862
+      }
+    },
+    "dev": {
+      "maccrobat": {
+        "SYMPTOM": 478,
+        "DISEASE": 198,
+        "DOSAGE": 51,
+        "MEDICATION": 155
+      },
+      "bc5cdr": {
+        "DISEASE": 4244,
+        "MEDICATION": 5347
+      },
+      "synthetic": {
+        "DISEASE": 169,
+        "PATIENT": 143,
+        "SYMPTOM": 165,
+        "MEDICATION": 165,
+        "DOSAGE": 125
+      }
+    },
+    "test_maccrobat": {
+      "maccrobat": {
+        "MEDICATION": 177,
+        "DOSAGE": 72,
+        "DISEASE": 213,
+        "SYMPTOM": 493
+      }
+    },
+    "test_bc5cdr": {
+      "bc5cdr": {
+        "MEDICATION": 5385,
+        "DISEASE": 4424
+      }
+    },
+    "test_ncbi": {
+      "ncbi": {
+        "DISEASE": 960
+      }
+    },
+    "test_synthetic": {
+      "synthetic": {
+        "PATIENT": 328,
+        "DOSAGE": 272,
+        "MEDICATION": 354,
+        "SYMPTOM": 291,
+        "DISEASE": 364
+      }
+    },
+    "test_gold": {
+      "gold": {
+        "PATIENT": 78,
+        "DISEASE": 102,
+        "MEDICATION": 83,
+        "DOSAGE": 75,
+        "SYMPTOM": 110
+      }
+    }
+  },
+  "overlap": {
+    "test_maccrobat": {
+      "mentions": 955,
+      "unique_mentions": 654,
+      "seen_mention_ratio": 0.5267,
+      "seen_unique_ratio": 0.4281,
+      "per_type_seen_ratio": {
+        "MEDICATION": 0.5819,
+        "DOSAGE": 0.1806,
+        "DISEASE": 0.4131,
+        "SYMPTOM": 0.6065
+      }
+    },
+    "test_bc5cdr": {
+      "mentions": 9809,
+      "unique_mentions": 2355,
+      "seen_mention_ratio": 0.6529,
+      "seen_unique_ratio": 0.3885,
+      "per_type_seen_ratio": {
+        "MEDICATION": 0.6407,
+        "DISEASE": 0.6677
+      }
+    },
+    "test_ncbi": {
+      "mentions": 960,
+      "unique_mentions": 403,
+      "seen_mention_ratio": 0.1583,
+      "seen_unique_ratio": 0.1216,
+      "per_type_seen_ratio": {
+        "DISEASE": 0.1583
+      }
+    },
+    "test_synthetic": {
+      "mentions": 1609,
+      "unique_mentions": 631,
+      "seen_mention_ratio": 0.7676,
+      "seen_unique_ratio": 0.4976,
+      "per_type_seen_ratio": {
+        "PATIENT": 0.0732,
+        "DOSAGE": 0.9743,
+        "MEDICATION": 0.9859,
+        "SYMPTOM": 0.9313,
+        "DISEASE": 0.8956
+      }
+    },
+    "test_gold": {
+      "mentions": 448,
+      "unique_mentions": 384,
+      "seen_mention_ratio": 0.6183,
+      "seen_unique_ratio": 0.5573,
+      "per_type_seen_ratio": {
+        "PATIENT": 0.0,
+        "DISEASE": 0.6961,
+        "MEDICATION": 0.6988,
+        "DOSAGE": 0.92,
+        "SYMPTOM": 0.7182
+      }
+    }
+  }
+}

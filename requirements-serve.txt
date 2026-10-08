@@ -1,0 +1,17 @@
+# Minimal runtime for the Streamlit app and FastAPI service (no training / Kaggle tooling).
+numpy<2
+pyyaml
+scikit-learn
+sklearn-crfsuite>=0.5.0
+joblib
+torch
+transformers>=4.48
+gliner
+spacy>=3.7.4,<3.8
+scispacy==0.5.5
+medspacy
+presidio-analyzer
+streamlit
+fastapi
+uvicorn
+pydantic

@@ -1,0 +1,157 @@
+# Gold test set - annotator A
+# Format: one note per line. Entities are written as [surface text](TYPE) or
+# [surface text](TYPE|context) where context is neg, fam or hyp.
+# Curly braces {...} are optional visual grouping. A DOSAGE is linked to a MEDICATION when
+# the two are adjacent (separated only by whitespace or "of").
+# Guidelines: docs/annotation_guidelines.md
+[John Doe](PATIENT) was diagnosed with [influenza](DISEASE) and prescribed {[ibuprofen](MEDICATION) [400 mg](DOSAGE)} every 6 hours.
+[Priya Nair](PATIENT), 34F, presents with [fever](SYMPTOM), [cough](SYMPTOM) and [myalgia](SYMPTOM) for 3 days.
+Pt denies [chest pain](SYMPTOM|neg) and [shortness of breath](SYMPTOM|neg).
+Known case of [HTN](DISEASE) and [DM2](DISEASE) on {[metformin](MEDICATION) [500 mg](DOSAGE)} BD.
+Mr. [Ramesh Gupta](PATIENT) was started on {[amlodipine](MEDICATION) [5 mg](DOSAGE)} once daily for [hypertension](DISEASE).
+No evidence of [pneumonia](DISEASE|neg) on chest X-ray.
+Mother had [breast cancer](DISEASE|fam) at age 52.
+[Anita Sharma](PATIENT) complains of [headache](SYMPTOM), [photophobia](SYMPTOM) and [neck stiffness](SYMPTOM); rule out [meningitis](DISEASE|hyp).
+Given {[ceftriaxone](MEDICATION) [2 g](DOSAGE)} IV stat in the ED.
+[Sarah Thompson](PATIENT) has a long history of [asthma](DISEASE) and uses {[salbutamol](MEDICATION) [100 mcg](DOSAGE)} as needed.
+She developed a [rash](SYMPTOM) after taking [amoxicillin](MEDICATION).
+[Mohammed Ali](PATIENT) was admitted with [diabetic ketoacidosis](DISEASE) and treated with an [insulin](MEDICATION) infusion.
+Impression: [community-acquired pneumonia](DISEASE). Plan: {[azithromycin](MEDICATION) [500 mg](DOSAGE)} daily for 3 days.
+The patient reports [nausea](SYMPTOM) and [vomiting](SYMPTOM) since last night but no [diarrhea](SYMPTOM|neg).
+[Kavya Reddy](PATIENT) is a 27-year-old woman with [migraine](DISEASE) treated with {[sumatriptan](MEDICATION) [50 mg](DOSAGE)}.
+Father has [coronary artery disease](DISEASE|fam) and [type 2 diabetes](DISEASE|fam).
+[Atorvastatin](MEDICATION) was increased to [40 mg](DOSAGE) at night due to [hyperlipidemia](DISEASE).
+Patient [James Wilson](PATIENT) reports [palpitations](SYMPTOM) and [dizziness](SYMPTOM); ECG shows [atrial fibrillation](DISEASE).
+Started on {[apixaban](MEDICATION) [5 mg](DOSAGE)} twice daily and {[metoprolol](MEDICATION) [25 mg](DOSAGE)} twice daily.
+Negative for [COVID-19](DISEASE|neg) on RT-PCR.
+[Lakshmi Iyer](PATIENT), 68, with [CKD](DISEASE) stage 3, presents with [leg swelling](SYMPTOM) and [fatigue](SYMPTOM).
+[Furosemide](MEDICATION) [40 mg](DOSAGE) IV was given with good diuresis.
+Suspected [urinary tract infection](DISEASE|hyp); urine culture sent.
+[Daniel Kim](PATIENT) took {[acetaminophen](MEDICATION) [1 g](DOSAGE)} for [fever](SYMPTOM) before arrival.
+There is no history of [tuberculosis](DISEASE|neg) or [HIV infection](DISEASE|neg).
+[Rahul Verma](PATIENT) was diagnosed with [dengue fever](DISEASE) after presenting with [high-grade fever](SYMPTOM) and [joint pain](SYMPTOM).
+Advised {[paracetamol](MEDICATION) [500 mg](DOSAGE)} every 8 hours and avoid [ibuprofen](MEDICATION).
+[Emily Clark](PATIENT) has [hypothyroidism](DISEASE) on {[levothyroxine](MEDICATION) [50 mcg](DOSAGE)} every morning.
+She reports [weight gain](SYMPTOM), [cold intolerance](SYMPTOM) and [hair loss](SYMPTOM).
+[Arjun Mehta](PATIENT) presented with [epigastric pain](SYMPTOM) and was diagnosed with [peptic ulcer disease](DISEASE).
+Started {[pantoprazole](MEDICATION) [40 mg](DOSAGE)} before breakfast.
+Concern for [pulmonary embolism](DISEASE|hyp); CT angiogram ordered.
+[Enoxaparin](MEDICATION) [1 mg/kg](DOSAGE) subcutaneously every 12 hours was initiated.
+[Grace Lee](PATIENT) is a 45-year-old with [rheumatoid arthritis](DISEASE) on {[methotrexate](MEDICATION) [15 mg](DOSAGE)} weekly and [folic acid](MEDICATION).
+Denies [fever](SYMPTOM|neg), [chills](SYMPTOM|neg) or [night sweats](SYMPTOM|neg).
+[Suresh Pillai](PATIENT) has [COPD](DISEASE) and presented with worsening [dyspnea](SYMPTOM) and [productive cough](SYMPTOM).
+Given nebulized {[albuterol](MEDICATION) [2.5 mg](DOSAGE)} and {[prednisone](MEDICATION) [40 mg](DOSAGE)} orally.
+Sister was diagnosed with [systemic lupus erythematosus](DISEASE|fam).
+[Olivia Martin](PATIENT) was seen for [sore throat](SYMPTOM) and [fever](SYMPTOM); diagnosed with [pharyngitis](DISEASE).
+Prescribed {[amoxicillin](MEDICATION) [500 mg](DOSAGE)} three times daily for 10 days.
+[Vikram Singh](PATIENT), 59M, known [CAD](DISEASE), presented with [chest pain](SYMPTOM) radiating to the left arm.
+Loaded with {[aspirin](MEDICATION) [325 mg](DOSAGE)} and {[clopidogrel](MEDICATION) [300 mg](DOSAGE)}.
+Troponin was elevated, consistent with [myocardial infarction](DISEASE).
+[Meera Joshi](PATIENT) has [generalized anxiety disorder](DISEASE) and [insomnia](SYMPTOM).
+She was started on {[sertraline](MEDICATION) [50 mg](DOSAGE)} daily.
+[William Brown](PATIENT), 72, with [Parkinson's disease](DISEASE), reports increased [tremor](SYMPTOM).
+No [seizures](SYMPTOM|neg) were witnessed.
+Possible [stroke](DISEASE|hyp); MRI brain requested.
+[Fatima Khan](PATIENT) is a 30-year-old with [iron deficiency anemia](DISEASE), presenting with [fatigue](SYMPTOM) and [pallor](SYMPTOM).
+[Iron sucrose](MEDICATION) [200 mg](DOSAGE) IV was administered.
+[Robert Garcia](PATIENT) was diagnosed with [gout](DISEASE) after an episode of acute [joint pain](SYMPTOM) in the big toe.
+Treated with {[colchicine](MEDICATION) [0.5 mg](DOSAGE)} and later {[allopurinol](MEDICATION) [100 mg](DOSAGE)}.
+[Neha Kapoor](PATIENT) reports [dysuria](SYMPTOM) and [frequent urination](SYMPTOM).
+Diagnosed with [cystitis](DISEASE) and given {[nitrofurantoin](MEDICATION) [100 mg](DOSAGE)} twice daily.
+Her brother has [epilepsy](DISEASE|fam).
+[Thomas Anderson](PATIENT) has [epilepsy](DISEASE) controlled on {[levetiracetam](MEDICATION) [500 mg](DOSAGE)} twice daily.
+[Sunita Rao](PATIENT) presented with [jaundice](SYMPTOM), [pruritus](SYMPTOM) and [abdominal pain](SYMPTOM).
+Ultrasound showed [cholecystitis](DISEASE); no [pancreatitis](DISEASE|neg).
+Started on {[piperacillin-tazobactam](MEDICATION) [4.5 g](DOSAGE)} IV every 8 hours.
+[Kevin Patel](PATIENT) has [major depressive disorder](DISEASE) on {[escitalopram](MEDICATION) [10 mg](DOSAGE)}.
+He denies [suicidal ideation](SYMPTOM|neg).
+[Aisha Begum](PATIENT), 25, at 34 weeks gestation, presented with [headache](SYMPTOM) and [blurred vision](SYMPTOM); suspected [preeclampsia](DISEASE|hyp).
+[Magnesium sulfate](MEDICATION) [4 g](DOSAGE) IV loading dose was given.
+[Christopher Davis](PATIENT) has [psoriasis](DISEASE) and was started on {[adalimumab](MEDICATION) [40 mg](DOSAGE)} every two weeks.
+[Deepak Chauhan](PATIENT) reports [loss of smell](SYMPTOM) and [loss of taste](SYMPTOM); tested positive for [COVID-19](DISEASE).
+Given {[dexamethasone](MEDICATION) [6 mg](DOSAGE)} daily and {[remdesivir](MEDICATION) [200 mg](DOSAGE)} on day one.
+[Jennifer White](PATIENT) has [osteoporosis](DISEASE) and takes [vitamin D](MEDICATION) [1000 IU](DOSAGE) daily.
+No [fractures](DISEASE|neg) were seen on imaging.
+[Manoj Kumar](PATIENT), a 50-year-old farmer, presented with [fever](SYMPTOM) with [chills](SYMPTOM); blood smear confirmed [malaria](DISEASE).
+[Pooja Desai](PATIENT) has [polycystic ovary syndrome](DISEASE) and [obesity](DISEASE).
+Started {[metformin](MEDICATION) [850 mg](DOSAGE)} once daily.
+[Michael Johnson](PATIENT) has [heart failure](DISEASE) with [edema](SYMPTOM) and [orthopnea](SYMPTOM).
+Continue {[spironolactone](MEDICATION) [25 mg](DOSAGE)} and {[losartan](MEDICATION) [50 mg](DOSAGE)}.
+[Divya Menon](PATIENT) was seen for [atopic dermatitis](DISEASE) with severe [pruritus](SYMPTOM).
+Prescribed {[cetirizine](MEDICATION) [10 mg](DOSAGE)} at bedtime.
+Rule out [deep vein thrombosis](DISEASE|hyp) given unilateral [leg swelling](SYMPTOM).
+[Hannah Scott](PATIENT) presented with [anaphylaxis](DISEASE) after a bee sting and received [epinephrine](MEDICATION) [0.5 mg](DOSAGE) IM.
+[Rajesh Nair](PATIENT) has [hepatitis B](DISEASE) on {[tenofovir](MEDICATION) [300 mg](DOSAGE)} daily.
+Grandfather had [Alzheimer's disease](DISEASE|fam).
+[Nikhil Bose](PATIENT) reports [back pain](SYMPTOM) and [numbness](SYMPTOM) in both legs.
+Prescribed {[gabapentin](MEDICATION) [300 mg](DOSAGE)} at night and [diclofenac](MEDICATION) as needed.
+[Laura Martinez](PATIENT) was diagnosed with [Graves' disease](DISEASE) after presenting with [palpitations](SYMPTOM) and [weight loss](SYMPTOM).
+[Propranolol](MEDICATION) [40 mg](DOSAGE) twice daily was started for symptom control.
+[Ajay Thakur](PATIENT), 64, has [prostate cancer](DISEASE) and [benign prostatic hyperplasia](DISEASE).
+Takes {[tamsulosin](MEDICATION) [0.4 mg](DOSAGE)} nightly.
+No [hematuria](SYMPTOM|neg) reported.
+[Isabella Rossi](PATIENT) presented with [ear pain](SYMPTOM) and [fever](SYMPTOM); diagnosed with [otitis media](DISEASE).
+[Sanjay Mishra](PATIENT) has [tuberculosis](DISEASE) on {[isoniazid](MEDICATION) [300 mg](DOSAGE)} and {[rifampicin](MEDICATION) [600 mg](DOSAGE)} daily.
+He reports [night sweats](SYMPTOM) and [hemoptysis](SYMPTOM).
+[Rebecca Taylor](PATIENT) was admitted with [sepsis](DISEASE) secondary to [pyelonephritis](DISEASE).
+Started {[meropenem](MEDICATION) [1 g](DOSAGE)} IV every 8 hours.
+Patient [Ananya Ghosh](PATIENT) denies [vomiting](SYMPTOM|neg) but reports [abdominal pain](SYMPTOM) and [bloating](SYMPTOM).
+Possible [appendicitis](DISEASE|hyp); surgical consult requested.
+[George Miller](PATIENT) has [glaucoma](DISEASE) and [cataract](DISEASE) in the right eye.
+[Harish Yadav](PATIENT) presented with [seizures](SYMPTOM) and [confusion](SYMPTOM); started on [phenytoin](MEDICATION) [300 mg](DOSAGE) daily.
+[Sophia Nguyen](PATIENT) has [sickle cell disease](DISEASE) and presented with severe [back pain](SYMPTOM).
+Received {[morphine](MEDICATION) [4 mg](DOSAGE)} IV for pain control.
+[Varun Malhotra](PATIENT) has [ulcerative colitis](DISEASE) with [diarrhea](SYMPTOM) and [weight loss](SYMPTOM); treated with [infliximab](MEDICATION) [5 mg/kg](DOSAGE).
+[Karan Oberoi](PATIENT) was treated for [cellulitis](DISEASE) of the left leg with {[cefazolin](MEDICATION) [1 g](DOSAGE)} IV every 8 hours.
+[Elizabeth Moore](PATIENT) has [chronic kidney disease](DISEASE) and [hyperkalemia](DISEASE); no [palpitations](SYMPTOM|neg) reported.
+# ---- hard subset (notes 101-150): vocabulary outside the curated lexicons, brand names, typos, lowercase ----
+[Arvind Krishnan](PATIENT) was diagnosed with [sarcoidosis](DISEASE) after presenting with [exertional breathlessness](SYMPTOM) and [erythema nodosum](SYMPTOM).
+started on {[Lasix](MEDICATION) [20mg](DOSAGE)} po qd for [fluid overload](SYMPTOM).
+[Bethany Cole](PATIENT) took two tablets of [Tylenol](MEDICATION) for her [toothache](SYMPTOM).
+pt c/o [burning micturition](SYMPTOM) x 2 days, no [flank pain](SYMPTOM|neg).
+[Gurpreet Sandhu](PATIENT) has [bronchiectasis](DISEASE) with recurrent [Pseudomonas infection](DISEASE).
+Given {[tobramycin](MEDICATION) [300 mg](DOSAGE)} nebulised twice a day.
+[Lucia Fernandez](PATIENT) was admitted with [diabetic foot ulcer](DISEASE) and [osteitis](DISEASE).
+Augmentin [625mg](DOSAGE) tds was changed to {[linezolid](MEDICATION) [600 mg](DOSAGE)} bd.
+[Hiroshi Tanaka](PATIENT) reports [haematemesis](SYMPTOM) and [melaena](SYMPTOM) since morning.
+Endoscopy revealed [oesophageal varices](DISEASE); {[terlipressin](MEDICATION) [2 mg](DOSAGE)} IV was started.
+[Zara Ahmed](PATIENT) has [myasthenia gravis](DISEASE) treated with {[pyridostigmine](MEDICATION) [60 mg](DOSAGE)} four times a day.
+she complains of [ptosis](SYMPTOM) and [double vision](SYMPTOM) by evening.
+no h/o [diabetis](DISEASE|neg) or [hypertenshion](DISEASE|neg).
+[Omar Haddad](PATIENT) presented with [haemoptysis](SYMPTOM) and [clubbing](SYMPTOM); biopsy confirmed [squamous cell carcinoma](DISEASE).
+[Keytruda](MEDICATION) [200 mg](DOSAGE) every three weeks was planned.
+[Nisha Pandey](PATIENT) has [Hashimoto's thyroiditis](DISEASE) on {[Eltroxin](MEDICATION) [75 mcg](DOSAGE)}.
+[Peter O'Brien](PATIENT), 81, was found [unresponsive](SYMPTOM) with [pinpoint pupils](SYMPTOM); suspected [opioid overdose](DISEASE|hyp).
+[Narcan](MEDICATION) [0.4mg](DOSAGE) IM was administered by paramedics.
+[Shalini Batra](PATIENT) presented with [amenorrhoea](SYMPTOM) and [galactorrhoea](SYMPTOM); MRI showed a [prolactinoma](DISEASE).
+started {[cabergoline](MEDICATION) [0.5 mg](DOSAGE)} weekly.
+[Marcus Webb](PATIENT) has [ankylosing spondylitis](DISEASE) with [morning stiffness](SYMPTOM) lasting two hours.
+[Etanercept](MEDICATION) [50 mg](DOSAGE) sc weekly was commenced.
+[Ritu Saxena](PATIENT) complains of [heartburn](SYMPTOM) and [regurgitation](SYMPTOM) after meals.
+Rx: {[Nexium](MEDICATION) [40mg](DOSAGE)} od before breakfast.
+[Ivan Petrov](PATIENT) was diagnosed with [Guillain-Barre syndrome](DISEASE) after [ascending weakness](SYMPTOM) and [areflexia](SYMPTOM).
+[IVIG](MEDICATION) [0.4 g/kg](DOSAGE) daily for five days was given.
+[Chloe Dubois](PATIENT) has [cystic fibrosis](DISEASE) and takes [Creon](MEDICATION) with meals.
+[Abdul Rahman](PATIENT) presented with [scrotal swelling](SYMPTOM) and [fever](SYMPTOM); diagnosed with [epididymo-orchitis](DISEASE).
+{[Doxy](MEDICATION) [100mg](DOSAGE)} bd for 14 days advised.
+[Mei Lin](PATIENT) has [lupus nephritis](DISEASE) and was pulsed with {[Solu-Medrol](MEDICATION) [500 mg](DOSAGE)}.
+family hx of [Huntington's disease](DISEASE|fam) in paternal uncle.
+[Rohan Kulkarni](PATIENT) reports [vertigo](SYMPTOM), [tinnitus](SYMPTOM) and [hearing loss](SYMPTOM); likely [Meniere's disease](DISEASE|hyp).
+[Betahistine](MEDICATION) [16 mg](DOSAGE) tds started.
+[Fiona Walsh](PATIENT) was treated for [scabies](DISEASE) with [permethrin](MEDICATION) cream.
+[Tariq Mahmood](PATIENT) has [alcohol use disorder](DISEASE) and presented with [tremulousness](SYMPTOM) and [hallucinations](SYMPTOM).
+CIWA protocol with {[chlordiazepoxide](MEDICATION) [25 mg](DOSAGE)} qid.
+[Elena Popescu](PATIENT) was found to have [thrombocytopenia](DISEASE) with [petechiae](SYMPTOM) on both legs.
+denies [epistaxis](SYMPTOM|neg) or [menorrhagia](SYMPTOM|neg).
+[Samuel Osei](PATIENT) has [sickle cell trait](DISEASE) and [G6PD deficiency](DISEASE).
+[Ishita Banerjee](PATIENT) developed [Stevens-Johnson syndrome](DISEASE) after starting [lamotrigine](MEDICATION).
+[Carlos Mendes](PATIENT) presented with [painful vesicles](SYMPTOM) over the lip; [Valtrex](MEDICATION) [1 g](DOSAGE) bd given.
+[Anjali Rao](PATIENT) is on [Glycomet](MEDICATION) [500](DOSAGE) and [Januvia](MEDICATION) [100 mg](DOSAGE) for sugar control.
+[Patrick Doyle](PATIENT) has [aortic stenosis](DISEASE) with [exertional syncope](SYMPTOM).
+possible [infective endocarditis](DISEASE|hyp); blood cultures x3 drawn.
+[Yusuf Celik](PATIENT) reports [floaters](SYMPTOM) and [flashes of light](SYMPTOM) in the left eye.
+[Naveen Reddy](PATIENT) has [leptospirosis](DISEASE) with [conjunctival suffusion](SYMPTOM) and [calf tenderness](SYMPTOM).
+{[Crystalline penicillin](MEDICATION) [1.5 million units](DOSAGE)} IV q6h started.
+[Emma Johansson](PATIENT) presented with [hyperemesis gravidarum](DISEASE) and was given {[Zofran](MEDICATION) [4mg](DOSAGE)} IV.
+[Leila Haddad](PATIENT) has [Takayasu arteritis](DISEASE) with [claudication](SYMPTOM) of the arms; on {[Wysolone](MEDICATION) [30 mg](DOSAGE)} daily.
+[Dev Anand](PATIENT) was brought in with [snake bite](DISEASE) and [local swelling](SYMPTOM); [anti-snake venom](MEDICATION) [10 vials](DOSAGE) given.

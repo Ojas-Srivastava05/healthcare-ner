@@ -1,0 +1,44 @@
+{
+  "test_maccrobat": {
+    "rule": {
+      "precision": 0.881,
+      "recall": 0.894,
+      "f1": 0.887,
+      "n_gold": 66
+    },
+    "learned_gbm": {
+      "precision": 0.91,
+      "recall": 0.924,
+      "f1": 0.917,
+      "n_gold": 66
+    }
+  },
+  "test_synthetic": {
+    "rule": {
+      "precision": 0.842,
+      "recall": 1.0,
+      "f1": 0.914,
+      "n_gold": 229
+    },
+    "learned_gbm": {
+      "precision": 0.842,
+      "recall": 1.0,
+      "f1": 0.914,
+      "n_gold": 229
+    }
+  },
+  "test_gold": {
+    "rule": {
+      "precision": 0.973,
+      "recall": 1.0,
+      "f1": 0.986,
+      "n_gold": 73
+    },
+    "learned_gbm": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "n_gold": 73
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+mlruns/
+data/raw/
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+kaggle/_build/
+kaggle/_outputs/
+.DS_Store
+HOD_Meeting_Assignments.pdf

@@ -1,0 +1,65 @@
+{
+  "spec": {
+    "run_name": "L4-pubmedbert-qlora-r8-f100",
+    "model_name": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "method": "qlora",
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "epochs": 5,
+    "lr": 0.0005,
+    "batch_size": 16,
+    "max_length": 192,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "seed": 13,
+    "train_fraction": 1.0,
+    "train_sources": [
+      "maccrobat",
+      "bc5cdr",
+      "synthetic"
+    ],
+    "synthetic_mix": null,
+    "mix_total": 4000,
+    "extra_train_file": null,
+    "multi_head": false,
+    "save_model": false,
+    "dev_limit": 3000,
+    "test_limit": null
+  },
+  "level": 4,
+  "family": "transformer",
+  "n_train_sentences": 11340,
+  "total_params": 66736150,
+  "trainable_params": 303371,
+  "train_time_sec": 305.5,
+  "throughput_sents_per_sec": 547.0,
+  "peak_gpu_mem_gb": 1.7,
+  "best_dev_f1": 0.8626,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.5306716350673032,
+      "dev_f1": 0.8262
+    },
+    {
+      "epoch": 2,
+      "loss": 0.1235253994572482,
+      "dev_f1": 0.8437
+    },
+    {
+      "epoch": 3,
+      "loss": 0.10079481265650818,
+      "dev_f1": 0.8566
+    },
+    {
+      "epoch": 4,
+      "loss": 0.08800740041395673,
+      "dev_f1": 0.857
+    },
+    {
+      "epoch": 5,
+      "loss": 0.07983212681731527,
+      "dev_f1": 0.8626
+    }
+  ]
+}

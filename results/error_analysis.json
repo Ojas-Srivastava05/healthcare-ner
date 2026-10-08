@@ -1,0 +1,394 @@
+{
+  "maccrobat": {
+    "counts": {
+      "correct": 609,
+      "boundary": 81,
+      "missed": 188,
+      "boundary_and_type": 20,
+      "wrong_type": 67,
+      "false_positive": 138
+    },
+    "share_of_errors": {
+      "boundary": 0.164,
+      "missed": 0.381,
+      "boundary_and_type": 0.04,
+      "wrong_type": 0.136,
+      "false_positive": 0.279
+    },
+    "type_confusion": {
+      "SYMPTOM->DISEASE": 61,
+      "DISEASE->SYMPTOM": 26
+    },
+    "examples": {
+      "boundary": [
+        {
+          "sentence": "A 30 - year - old female ( 65 kg ) underwent rhinoplasty under general anaesthesia , which was induced using a combination of a bolus of Remifentanyl ( 0.5 \u03bcg / kg ) and Propofol 2 mg / kg .",
+          "pred": "\u03bcg / kg [DOSAGE]",
+          "gold": "0.5 \u03bcg / kg [DOSAGE]"
+        },
+        {
+          "sentence": "A 30 - year - old female ( 65 kg ) underwent rhinoplasty under general anaesthesia , which was induced using a combination of a bolus of Remifentanyl ( 0.5 \u03bcg / kg ) and Propofol 2 mg / kg .",
+          "pred": "/ kg [DOSAGE]",
+          "gold": "2 mg / kg [DOSAGE]"
+        },
+        {
+          "sentence": "N 2 O was not used for inhalation anaesthesia .",
+          "pred": "N [MEDICATION]",
+          "gold": "N 2 O [MEDICATION]"
+        },
+        {
+          "sentence": "Examination revealed deviation of the tongue to the right side and vocal cord paralysis , expression of hypoglossal and recurrent laryngeal nerve injury without local oedema or haematoma .",
+          "pred": "injury [DISEASE]",
+          "gold": "nerve injury [DISEASE]"
+        },
+        {
+          "sentence": "A flexible sigmoidoscopy was performed under conscious sedation .",
+          "pred": "conscious [MEDICATION]",
+          "gold": "conscious sedation [MEDICATION]"
+        },
+        {
+          "sentence": "A flexible sigmoidoscopy was performed under conscious sedation .",
+          "pred": "sedation [MEDICATION]",
+          "gold": "conscious sedation [MEDICATION]"
+        },
+        {
+          "sentence": "Therefore , she then initiated standard daily dosing of erlotinib ( 150 mg ) and her disease responded .",
+          "pred": "standard daily dosing [DOSAGE]",
+          "gold": "daily dosing [DOSAGE]"
+        },
+        {
+          "sentence": "One month later , progressive intra - thoracic disease led to initiation of cetixumab and erlotinib was continued but changed to low dose ( 100 mg ) daily .",
+          "pred": "disease [DISEASE]",
+          "gold": "intra - thoracic disease [DISEASE]"
+        }
+      ],
+      "missed": [
+        {
+          "sentence": "A 30 - year - old female ( 65 kg ) underwent rhinoplasty under general anaesthesia , which was induced using a combination of a bolus of Remifentanyl ( 0.5 \u03bcg / kg ) and Propofol 2 mg / kg .",
+          "pred": null,
+          "gold": "general anaesthesia [MEDICATION]"
+        },
+        {
+          "sentence": "No problems were encountered during laryngoscopy and intubation .",
+          "pred": null,
+          "gold": "problems [DISEASE]"
+        },
+        {
+          "sentence": "General anaesthesia was maintained with Sevofluorane in oxygen / air and Remifentanyl in continuous infusion 0.25 \u03bcg / kg / min .",
+          "pred": null,
+          "gold": "General anaesthesia [MEDICATION]"
+        },
+        {
+          "sentence": "Meticulous neurological examination , including also magnetic resonance imaging ( MRN ) revealed no other evidence of central or cranial nerve involvement .",
+          "pred": null,
+          "gold": "nerve involvement [SYMPTOM]"
+        },
+        {
+          "sentence": "A plain abdominal radiograph ( Figure 1 ) showed the container in the rectosigmoid region .",
+          "pred": null,
+          "gold": "container [SYMPTOM]"
+        },
+        {
+          "sentence": "The object was located just above the rectosigmoid junction .",
+          "pred": null,
+          "gold": "object [SYMPTOM]"
+        },
+        {
+          "sentence": "Following further progression through an experimental angiogenesis inhibitor , she initiated pemetrexed and resumed standard dose erlotinib .",
+          "pred": null,
+          "gold": "angiogenesis inhibitor [MEDICATION]"
+        },
+        {
+          "sentence": "DNA was extracted from biopsy of a progressing lung lesion and examined using established techniques for analysis of EGFR mutations [ 5 ] .",
+          "pred": null,
+          "gold": "lesion [DISEASE]"
+        }
+      ],
+      "boundary_and_type": [
+        {
+          "sentence": "Moderate arterial hypotension was maintained with a cuff systolic artery pressure of approximately 90 mmHg .",
+          "pred": "hypotension [DISEASE]",
+          "gold": "arterial hypotension [SYMPTOM]"
+        },
+        {
+          "sentence": "She initiated empiric temozolomide plus standard dose erlotinib ( 150 mg daily ) for presumed CNS disease , but after one cycle her headaches worsened , and she developed nausea and vomiting concerning for CNS metastases",
+          "pred": "metastases [SYMPTOM]",
+          "gold": "CNS metastases [DISEASE]"
+        },
+        {
+          "sentence": "Endocrinological investigations were performed that initially revealed borderline values for growth hormone ( GH ) deficiency and he was therefore treated for a period with GH without any beneficiary effect on his growth",
+          "pred": "growth [DISEASE]",
+          "gold": "growth hormone ( GH ) deficiency [SYMPTOM]"
+        },
+        {
+          "sentence": "Endocrinological investigations were performed that initially revealed borderline values for growth hormone ( GH ) deficiency and he was therefore treated for a period with GH without any beneficiary effect on his growth",
+          "pred": "GH [DISEASE]",
+          "gold": "growth hormone ( GH ) deficiency [SYMPTOM]"
+        },
+        {
+          "sentence": "Endocrinological investigations were performed that initially revealed borderline values for growth hormone ( GH ) deficiency and he was therefore treated for a period with GH without any beneficiary effect on his growth",
+          "pred": "deficiency [DISEASE]",
+          "gold": "growth hormone ( GH ) deficiency [SYMPTOM]"
+        },
+        {
+          "sentence": "A year later , photophobia and bilateral cataracts were developed .",
+          "pred": "cataracts [DISEASE]",
+          "gold": "bilateral cataracts [SYMPTOM]"
+        },
+        {
+          "sentence": "At 15 years of age , he had an unprovoked epileptic seizure and he has since then been treated with levetiracetam .",
+          "pred": "seizure [DISEASE]",
+          "gold": "epileptic seizure [SYMPTOM]"
+        },
+        {
+          "sentence": "Bilateral pleural effusions and interstitial thickening were present in the lung bases .",
+          "pred": "effusions [SYMPTOM]",
+          "gold": "pleural effusions [DISEASE]"
+        }
+      ],
+      "wrong_type": [
+        {
+          "sentence": "The patient was extubated , after removal of the throat pack without problems .",
+          "pred": "problems [SYMPTOM]",
+          "gold": "problems [DISEASE]"
+        },
+        {
+          "sentence": "She also developed headaches and there was a high clinical suspicion of CNS metastases despite negative imaging ( not shown ) .",
+          "pred": "metastases [SYMPTOM]",
+          "gold": "metastases [DISEASE]"
+        },
+        {
+          "sentence": "However , hydrocephalus and persistent symptoms referable to increased intracranial pressure led to a VP shunt and whole - brain radiation therapy , after which she resumed treatment with 1500 mg weekly erlotinib .",
+          "pred": "hydrocephalus [SYMPTOM]",
+          "gold": "hydrocephalus [DISEASE]"
+        },
+        {
+          "sentence": "The 12 \u2013 lead electrocardiogram revealed atrial fibrillation , inferior ischemia .",
+          "pred": "ischemia [DISEASE]",
+          "gold": "ischemia [SYMPTOM]"
+        },
+        {
+          "sentence": "The conclusion was that the mass must have been a thrombus that has melted away .",
+          "pred": "thrombus [DISEASE]",
+          "gold": "thrombus [SYMPTOM]"
+        },
+        {
+          "sentence": "The Avalon cannula was found to have perforated the apex of the right ventricle .",
+          "pred": "perforated [SYMPTOM]",
+          "gold": "perforated [DISEASE]"
+        },
+        {
+          "sentence": "Ophthalmological investigations at 10 years of age showed pigmentary retinopathy and optic atrophy .",
+          "pred": "pigmentary retinopathy [DISEASE]",
+          "gold": "pigmentary retinopathy [SYMPTOM]"
+        },
+        {
+          "sentence": "Ophthalmological investigations at 10 years of age showed pigmentary retinopathy and optic atrophy .",
+          "pred": "optic atrophy [DISEASE]",
+          "gold": "optic atrophy [SYMPTOM]"
+        }
+      ],
+      "false_positive": [
+        {
+          "sentence": "Examination revealed deviation of the tongue to the right side and vocal cord paralysis , expression of hypoglossal and recurrent laryngeal nerve injury without local oedema or haematoma .",
+          "pred": "of [DISEASE]",
+          "gold": null
+        },
+        {
+          "sentence": "Examination revealed deviation of the tongue to the right side and vocal cord paralysis , expression of hypoglossal and recurrent laryngeal nerve injury without local oedema or haematoma .",
+          "pred": "the [SYMPTOM]",
+          "gold": null
+        },
+        {
+          "sentence": "The sigmoidoscope could be passed alongside the foreign body to its proximal end .",
+          "pred": "body [SYMPTOM]",
+          "gold": null
+        },
+        {
+          "sentence": "Subsequently , a 40 mm pneumatic dilatation balloon ( Rigiflex \u00ae , Boston Scientific ) , normally used in achalasia patients , was inserted over the guide wire and inflated just above the container ( Figure 2 ) .",
+          "pred": "achalasia [DISEASE]",
+          "gold": null
+        },
+        {
+          "sentence": "Therefore , she then initiated standard daily dosing of erlotinib ( 150 mg ) and her disease responded .",
+          "pred": "150 mg [DOSAGE]",
+          "gold": null
+        },
+        {
+          "sentence": "Following further progression through an experimental angiogenesis inhibitor , she initiated pemetrexed and resumed standard dose erlotinib .",
+          "pred": "dose [DOSAGE]",
+          "gold": null
+        },
+        {
+          "sentence": "Following further progression through an experimental angiogenesis inhibitor , she initiated pemetrexed and resumed standard dose erlotinib .",
+          "pred": "erlotinib [MEDICATION]",
+          "gold": null
+        },
+        {
+          "sentence": "Direct sequencing of exons 18 \u2013 21 encoding the kinase domain of EGFR revealed the L 858 R mutation associated with EGFR TKI sensitivity ( Fig . 1 ) [ 2 ] .",
+          "pred": "858 [SYMPTOM]",
+          "gold": null
+        }
+      ]
+    }
+  },
+  "gold": {
+    "counts": {
+      "correct": 415,
+      "false_positive": 4,
+      "boundary": 23,
+      "wrong_type": 8,
+      "boundary_and_type": 1,
+      "missed": 4
+    },
+    "share_of_errors": {
+      "false_positive": 0.1,
+      "boundary": 0.575,
+      "wrong_type": 0.2,
+      "boundary_and_type": 0.025,
+      "missed": 0.1
+    },
+    "type_confusion": {
+      "DISEASE->SYMPTOM": 4,
+      "SYMPTOM->DISEASE": 4,
+      "DISEASE->MEDICATION": 1
+    },
+    "examples": {
+      "false_positive": [
+        {
+          "sentence": "Pt denies chest pain and shortness of breath .",
+          "pred": "Pt [PATIENT]",
+          "gold": null
+        },
+        {
+          "sentence": "Lakshmi Iyer , 68 , with CKD stage 3 , presents with leg swelling and fatigue .",
+          "pred": "3 [DISEASE]",
+          "gold": null
+        },
+        {
+          "sentence": "Furosemide 40 mg IV was given with good diuresis .",
+          "pred": "diuresis [SYMPTOM]",
+          "gold": null
+        },
+        {
+          "sentence": "Augmentin 625 mg tds was changed to linezolid 600 mg bd .",
+          "pred": "Augmentin [MEDICATION]",
+          "gold": null
+        }
+      ],
+      "boundary": [
+        {
+          "sentence": "Known case of HTN and DM 2 on metformin 500 mg BD .",
+          "pred": "DM [DISEASE]",
+          "gold": "DM 2 [DISEASE]"
+        },
+        {
+          "sentence": "Lakshmi Iyer , 68 , with CKD stage 3 , presents with leg swelling and fatigue .",
+          "pred": "swelling [SYMPTOM]",
+          "gold": "leg swelling [SYMPTOM]"
+        },
+        {
+          "sentence": "There is no history of tuberculosis or HIV infection .",
+          "pred": "HIV [DISEASE]",
+          "gold": "HIV infection [DISEASE]"
+        },
+        {
+          "sentence": "Vikram Singh , 59 M , known CAD , presented with chest pain radiating to the left arm .",
+          "pred": "pain [SYMPTOM]",
+          "gold": "chest pain [SYMPTOM]"
+        },
+        {
+          "sentence": "Robert Garcia was diagnosed with gout after an episode of acute joint pain in the big toe .",
+          "pred": "pain [SYMPTOM]",
+          "gold": "joint pain [SYMPTOM]"
+        },
+        {
+          "sentence": "Rule out deep vein thrombosis given unilateral leg swelling .",
+          "pred": "swelling [SYMPTOM]",
+          "gold": "leg swelling [SYMPTOM]"
+        },
+        {
+          "sentence": "Sophia Nguyen has sickle cell disease and presented with severe back pain .",
+          "pred": "severe back pain [SYMPTOM]",
+          "gold": "back pain [SYMPTOM]"
+        },
+        {
+          "sentence": "Arvind Krishnan was diagnosed with sarcoidosis after presenting with exertional breathlessness and erythema nodosum .",
+          "pred": "breathlessness [SYMPTOM]",
+          "gold": "exertional breathlessness [SYMPTOM]"
+        }
+      ],
+      "wrong_type": [
+        {
+          "sentence": "Mr . Ramesh Gupta was started on amlodipine 5 mg once daily for hypertension .",
+          "pred": "hypertension [SYMPTOM]",
+          "gold": "hypertension [DISEASE]"
+        },
+        {
+          "sentence": "Meera Joshi has generalized anxiety disorder and insomnia .",
+          "pred": "insomnia [DISEASE]",
+          "gold": "insomnia [SYMPTOM]"
+        },
+        {
+          "sentence": "William Brown , 72 , with Parkinson's disease , reports increased tremor .",
+          "pred": "tremor [DISEASE]",
+          "gold": "tremor [SYMPTOM]"
+        },
+        {
+          "sentence": "He denies suicidal ideation .",
+          "pred": "suicidal ideation [DISEASE]",
+          "gold": "suicidal ideation [SYMPTOM]"
+        },
+        {
+          "sentence": "Elizabeth Moore has chronic kidney disease and hyperkalemia ; no palpitations reported .",
+          "pred": "hyperkalemia [SYMPTOM]",
+          "gold": "hyperkalemia [DISEASE]"
+        },
+        {
+          "sentence": "no h / o diabetis or hypertenshion .",
+          "pred": "hypertenshion [MEDICATION]",
+          "gold": "hypertenshion [DISEASE]"
+        },
+        {
+          "sentence": "Rohan Kulkarni reports vertigo , tinnitus and hearing loss ; likely Meniere's disease .",
+          "pred": "hearing loss [DISEASE]",
+          "gold": "hearing loss [SYMPTOM]"
+        },
+        {
+          "sentence": "Elena Popescu was found to have thrombocytopenia with petechiae on both legs .",
+          "pred": "thrombocytopenia [SYMPTOM]",
+          "gold": "thrombocytopenia [DISEASE]"
+        }
+      ],
+      "boundary_and_type": [
+        {
+          "sentence": "Endoscopy revealed oesophageal varices ; terlipressin 2 mg IV was started .",
+          "pred": "varices [SYMPTOM]",
+          "gold": "oesophageal varices [DISEASE]"
+        }
+      ],
+      "missed": [
+        {
+          "sentence": "Peter O'Brien , 81 , was found unresponsive with pinpoint pupils ; suspected opioid overdose .",
+          "pred": null,
+          "gold": "pinpoint pupils [SYMPTOM]"
+        },
+        {
+          "sentence": "Chloe Dubois has cystic fibrosis and takes Creon with meals .",
+          "pred": null,
+          "gold": "Creon [MEDICATION]"
+        },
+        {
+          "sentence": "CIWA protocol with chlordiazepoxide 25 mg qid .",
+          "pred": null,
+          "gold": "25 mg [DOSAGE]"
+        },
+        {
+          "sentence": "Anjali Rao is on Glycomet 500 and Januvia 100 mg for sugar control .",
+          "pred": null,
+          "gold": "500 [DOSAGE]"
+        }
+      ]
+    }
+  }
+}

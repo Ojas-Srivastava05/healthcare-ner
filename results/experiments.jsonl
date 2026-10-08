@@ -1,0 +1,2 @@
+{"run": "L2-crf", "params": {"c1": 0.05, "c2": 0.05, "max_iterations": 150}, "metrics": {"f1_maccrobat": 0.4698, "f1_bc5cdr": 0.7899, "f1_ncbi": 0.4174, "f1_synthetic": 0.8588, "f1_gold": 0.8551}, "started": "2026-10-08T13:30:51", "duration_sec": 40.45}
+{"run": "L2-crf", "params": {"c1": 0.05, "c2": 0.05, "max_iterations": 150}, "metrics": {"f1_maccrobat": 0.4698, "f1_bc5cdr": 0.7899, "f1_ncbi": 0.4174, "f1_synthetic": 0.8588, "f1_gold": 0.8551}, "started": "2026-10-08T13:31:07", "duration_sec": 41.45}

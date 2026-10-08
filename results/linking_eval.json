@@ -1,0 +1,113 @@
+{
+ "DISEASE": {
+  "n": 95,
+  "linked": 1.0,
+  "exact_alias_top1": 0.968,
+  "examples": [
+   [
+    "influenza",
+    "C0021400",
+    "influenza",
+    1.0
+   ],
+   [
+    "pneumonia",
+    "C0032285",
+    "pneumonia",
+    1.0
+   ],
+   [
+    "community-acquired pneumonia",
+    "C0206171",
+    "community-acquired infection",
+    0.796
+   ],
+   [
+    "type 2 diabetes mellitus",
+    "C0011860",
+    "type 2 diabetes mellitus",
+    1.0
+   ],
+   [
+    "type 1 diabetes",
+    "C0011854",
+    "type 1 diabetes",
+    1.0
+   ]
+  ]
+ },
+ "SYMPTOM": {
+  "n": 67,
+  "linked": 0.896,
+  "exact_alias_top1": 0.657,
+  "examples": [
+   [
+    "fever",
+    "C0015967",
+    "fever",
+    1.0
+   ],
+   [
+    "chills",
+    "C0085593",
+    "chills",
+    1.0
+   ],
+   [
+    "headache",
+    "C0018681",
+    "headache",
+    1.0
+   ],
+   [
+    "severe headache",
+    "C0018681",
+    "headache",
+    0.773
+   ],
+   [
+    "cough",
+    "C0010200",
+    "cough",
+    1.0
+   ]
+  ]
+ },
+ "MEDICATION": {
+  "n": 99,
+  "linked": 1.0,
+  "exact_alias_top1": 0.98,
+  "examples": [
+   [
+    "ibuprofen",
+    "C0020740",
+    "ibuprofen",
+    1.0
+   ],
+   [
+    "acetaminophen",
+    "C0000970",
+    "acetaminophen",
+    1.0
+   ],
+   [
+    "paracetamol",
+    "C0000970",
+    "paracetamol",
+    1.0
+   ],
+   [
+    "aspirin",
+    "C0004057",
+    "aspirin",
+    1.0
+   ],
+   [
+    "metformin",
+    "C0025598",
+    "metformin",
+    1.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "data": {
+      "text": "John Doe was diagnosed with influenza and prescribed ibuprofen 400 mg every 6 hours.",
+      "gold_id": "gold-0"
+    }
+  },
+  {
+    "data": {
+      "text": "Priya Nair, 34F, presents with fever, cough and myalgia for 3 days.",
+      "gold_id": "gold-1"
+    }
+  },
+  {
+    "data": {
+      "text": "Pt denies chest pain and shortness of breath.",
+      "gold_id": "gold-2"
+    }
+  },
+  {
+    "data": {
+      "text": "Known case of HTN and DM2 on metformin 500 mg BD.",
+      "gold_id": "gold-3"
+    }
+  },
+  {
+    "data": {
+      "text": "Mr. Ramesh Gupta was started on amlodipine 5 mg once daily for hypertension.",
+      "gold_id": "gold-4"
+    }
+  },
+  {
+    "data": {
+      "text": "No evidence of pneumonia on chest X-ray.",
+      "gold_id": "gold-5"
+    }
+  },
+  {
+    "data": {
+      "text": "Mother had breast cancer at age 52.",
+      "gold_id": "gold-6"
+    }
+  },
+  {
+    "data": {
+      "text": "Anita Sharma complains of headache, photophobia and neck stiffness; rule out meningitis.",
+      "gold_id": "gold-7"
+    }
+  },
+  {
+    "data": {
+      "text": "Given ceftriaxone 2 g IV stat in the ED.",
+      "gold_id": "gold-8"
+    }
+  },
+  {
+    "data": {
+      "text": "Sarah Thompson has a long history of asthma and uses salbutamol 100 mcg as needed.",
+      "gold_id": "gold-9"
+    }
+  },
+  {
+    "data": {
+      "text": "She developed a rash after taking amoxicillin.",
+      "gold_id": "gold-10"
+    }
+  },
+  {
+    "data": {
+      "text": "Mohammed Ali was admitted with diabetic ketoacidosis and treated with an insulin infusion.",
+      "gold_id": "gold-11"
+    }
+  },
+  {
+    "data": {
+      "text": "Impression: community-acquired pneumonia. Plan: azithromycin 500 mg daily for 3 days.",
+      "gold_id": "gold-12"
+    }
+  },
+  {
+    "data": {
+      "text": "The patient reports nausea and vomiting since last night but no diarrhea.",
+      "gold_id": "gold-13"
+    }
+  },
+  {
+    "data": {
+      "text": "Kavya Reddy is a 27-year-old woman with migraine treated with sumatriptan 50 mg.",
+      "gold_id": "gold-14"
+    }
+  },
+  {
+    "data": {
+      "text": "Father has coronary artery disease and type 2 diabetes.",
+      "gold_id": "gold-15"
+    }
+  },
+  {
+    "data": {
+      "text": "Atorvastatin was increased to 40 mg at night due to hyperlipidemia.",
+      "gold_id": "gold-16"
+    }
+  },
+  {
+    "data": {
+      "text": "Patient James Wilson reports palpitations and dizziness; ECG shows atrial fibrillation.",
+      "gold_id": "gold-17"
+    }
+  },
+  {
+    "data": {
+      "text": "Started on apixaban 5 mg twice daily and metoprolol 25 mg twice daily.",
+      "gold_id": "gold-18"
+    }
+  },
+  {
+    "data": {
+      "text": "Negative for COVID-19 on RT-PCR.",
+      "gold_id": "gold-19"
+    }
+  },
+  {
+    "data": {
+      "text": "Lakshmi Iyer, 68, with CKD stage 3, presents with leg swelling and fatigue.",
+      "gold_id": "gold-20"
+    }
+  },
+  {
+    "data": {
+      "text": "Furosemide 40 mg IV was given with good diuresis.",
+      "gold_id": "gold-21"
+    }
+  },
+  {
+    "data": {
+      "text": "Suspected urinary tract infection; urine culture sent.",
+      "gold_id": "gold-22"
+    }
+  },
+  {
+    "data": {
+      "text": "Daniel Kim took acetaminophen 1 g for fever before arrival.",
+      "gold_id": "gold-23"
+    }
+  },
+  {
+    "data": {
+      "text": "There is no history of tuberculosis or HIV infection.",
+      "gold_id": "gold-24"
+    }
+  },
+  {
+    "data": {
+      "text": "Rahul Verma was diagnosed with dengue fever after presenting with high-grade fever and joint pain.",
+      "gold_id": "gold-25"
+    }
+  },
+  {
+    "data": {
+      "text": "Advised paracetamol 500 mg every 8 hours and avoid ibuprofen.",
+      "gold_id": "gold-26"
+    }
+  },
+  {
+    "data": {
+      "text": "Emily Clark has hypothyroidism on levothyroxine 50 mcg every morning.",
+      "gold_id": "gold-27"
+    }
+  },
+  {
+    "data": {
+      "text": "She reports weight gain, cold intolerance and hair loss.",
+      "gold_id": "gold-28"
+    }
+  },
+  {
+    "data": {
+      "text": "Arjun Mehta presented with epigastric pain and was diagnosed with peptic ulcer disease.",
+      "gold_id": "gold-29"
+    }
+  },
+  {
+    "data": {
+      "text": "Started pantoprazole 40 mg before breakfast.",
+      "gold_id": "gold-30"
+    }
+  },
+  {
+    "data": {
+      "text": "Concern for pulmonary embolism; CT angiogram ordered.",
+      "gold_id": "gold-31"
+    }
+  },
+  {
+    "data": {
+      "text": "Enoxaparin 1 mg/kg subcutaneously every 12 hours was initiated.",
+      "gold_id": "gold-32"
+    }
+  },
+  {
+    "data": {
+      "text": "Grace Lee is a 45-year-old with rheumatoid arthritis on methotrexate 15 mg weekly and folic acid.",
+      "gold_id": "gold-33"
+    }
+  },
+  {
+    "data": {
+      "text": "Denies fever, chills or night sweats.",
+      "gold_id": "gold-34"
+    }
+  },
+  {
+    "data": {
+      "text": "Suresh Pillai has COPD and presented with worsening dyspnea and productive cough.",
+      "gold_id": "gold-35"
+    }
+  },
+  {
+    "data": {
+      "text": "Given nebulized albuterol 2.5 mg and prednisone 40 mg orally.",
+      "gold_id": "gold-36"
+    }
+  },
+  {
+    "data": {
+      "text": "Sister was diagnosed with systemic lupus erythematosus.",
+      "gold_id": "gold-37"
+    }
+  },
+  {
+    "data": {
+      "text": "Olivia Martin was seen for sore throat and fever; diagnosed with pharyngitis.",
+      "gold_id": "gold-38"
+    }
+  },
+  {
+    "data": {
+      "text": "Prescribed amoxicillin 500 mg three times daily for 10 days.",
+      "gold_id": "gold-39"
+    }
+  },
+  {
+    "data": {
+      "text": "Vikram Singh, 59M, known CAD, presented with chest pain radiating to the left arm.",
+      "gold_id": "gold-40"
+    }
+  },
+  {
+    "data": {
+      "text": "Loaded with aspirin 325 mg and clopidogrel 300 mg.",
+      "gold_id": "gold-41"
+    }
+  },
+  {
+    "data": {
+      "text": "Troponin was elevated, consistent with myocardial infarction.",
+      "gold_id": "gold-42"
+    }
+  },
+  {
+    "data": {
+      "text": "Meera Joshi has generalized anxiety disorder and insomnia.",
+      "gold_id": "gold-43"
+    }
+  },
+  {
+    "data": {
+      "text": "She was started on sertraline 50 mg daily.",
+      "gold_id": "gold-44"
+    }
+  },
+  {
+    "data": {
+      "text": "William Brown, 72, with Parkinson's disease, reports increased tremor.",
+      "gold_id": "gold-45"
+    }
+  },
+  {
+    "data": {
+      "text": "No seizures were witnessed.",
+      "gold_id": "gold-46"
+    }
+  },
+  {
+    "data": {
+      "text": "Possible stroke; MRI brain requested.",
+      "gold_id": "gold-47"
+    }
+  },
+  {
+    "data": {
+      "text": "Fatima Khan is a 30-year-old with iron deficiency anemia, presenting with fatigue and pallor.",
+      "gold_id": "gold-48"
+    }
+  },
+  {
+    "data": {
+      "text": "Iron sucrose 200 mg IV was administered.",
+      "gold_id": "gold-49"
+    }
+  },
+  {
+    "data": {
+      "text": "Robert Garcia was diagnosed with gout after an episode of acute joint pain in the big toe.",
+      "gold_id": "gold-50"
+    }
+  },
+  {
+    "data": {
+      "text": "Treated with colchicine 0.5 mg and later allopurinol 100 mg.",
+      "gold_id": "gold-51"
+    }
+  },
+  {
+    "data": {
+      "text": "Neha Kapoor reports dysuria and frequent urination.",
+      "gold_id": "gold-52"
+    }
+  },
+  {
+    "data": {
+      "text": "Diagnosed with cystitis and given nitrofurantoin 100 mg twice daily.",
+      "gold_id": "gold-53"
+    }
+  },
+  {
+    "data": {
+      "text": "Her brother has epilepsy.",
+      "gold_id": "gold-54"
+    }
+  },
+  {
+    "data": {
+      "text": "Thomas Anderson has epilepsy controlled on levetiracetam 500 mg twice daily.",
+      "gold_id": "gold-55"
+    }
+  },
+  {
+    "data": {
+      "text": "Sunita Rao presented with jaundice, pruritus and abdominal pain.",
+      "gold_id": "gold-56"
+    }
+  },
+  {
+    "data": {
+      "text": "Ultrasound showed cholecystitis; no pancreatitis.",
+      "gold_id": "gold-57"
+    }
+  },
+  {
+    "data": {
+      "text": "Started on piperacillin-tazobactam 4.5 g IV every 8 hours.",
+      "gold_id": "gold-58"
+    }
+  },
+  {
+    "data": {
+      "text": "Kevin Patel has major depressive disorder on escitalopram 10 mg.",
+      "gold_id": "gold-59"
+    }
+  },
+  {
+    "data": {
+      "text": "He denies suicidal ideation.",
+      "gold_id": "gold-60"
+    }
+  },
+  {
+    "data": {
+      "text": "Aisha Begum, 25, at 34 weeks gestation, presented with headache and blurred vision; suspected preeclampsia.",
+      "gold_id": "gold-61"
+    }
+  },
+  {
+    "data": {
+      "text": "Magnesium sulfate 4 g IV loading dose was given.",
+      "gold_id": "gold-62"
+    }
+  },
+  {
+    "data": {
+      "text": "Christopher Davis has psoriasis and was started on adalimumab 40 mg every two weeks.",
+      "gold_id": "gold-63"
+    }
+  },
+  {
+    "data": {
+      "text": "Deepak Chauhan reports loss of smell and loss of taste; tested positive for COVID-19.",
+      "gold_id": "gold-64"
+    }
+  },
+  {
+    "data": {
+      "text": "Given dexamethasone 6 mg daily and remdesivir 200 mg on day one.",
+      "gold_id": "gold-65"
+    }
+  },
+  {
+    "data": {
+      "text": "Jennifer White has osteoporosis and takes vitamin D 1000 IU daily.",
+      "gold_id": "gold-66"
+    }
+  },
+  {
+    "data": {
+      "text": "No fractures were seen on imaging.",
+      "gold_id": "gold-67"
+    }
+  },
+  {
+    "data": {
+      "text": "Manoj Kumar, a 50-year-old farmer, presented with fever with chills; blood smear confirmed malaria.",
+      "gold_id": "gold-68"
+    }
+  },
+  {
+    "data": {
+      "text": "Pooja Desai has polycystic ovary syndrome and obesity.",
+      "gold_id": "gold-69"
+    }
+  },
+  {
+    "data": {
+      "text": "Started metformin 850 mg once daily.",
+      "gold_id": "gold-70"
+    }
+  },
+  {
+    "data": {
+      "text": "Michael Johnson has heart failure with edema and orthopnea.",
+      "gold_id": "gold-71"
+    }
+  },
+  {
+    "data": {
+      "text": "Continue spironolactone 25 mg and losartan 50 mg.",
+      "gold_id": "gold-72"
+    }
+  },
+  {
+    "data": {
+      "text": "Divya Menon was seen for atopic dermatitis with severe pruritus.",
+      "gold_id": "gold-73"
+    }
+  },
+  {
+    "data": {
+      "text": "Prescribed cetirizine 10 mg at bedtime.",
+      "gold_id": "gold-74"
+    }
+  },
+  {
+    "data": {
+      "text": "Rule out deep vein thrombosis given unilateral leg swelling.",
+      "gold_id": "gold-75"
+    }
+  },
+  {
+    "data": {
+      "text": "Hannah Scott presented with anaphylaxis after a bee sting and received epinephrine 0.5 mg IM.",
+      "gold_id": "gold-76"
+    }
+  },
+  {
+    "data": {
+      "text": "Rajesh Nair has hepatitis B on tenofovir 300 mg daily.",
+      "gold_id": "gold-77"
+    }
+  },
+  {
+    "data": {
+      "text": "Grandfather had Alzheimer's disease.",
+      "gold_id": "gold-78"
+    }
+  },
+  {
+    "data": {
+      "text": "Nikhil Bose reports back pain and numbness in both legs.",
+      "gold_id": "gold-79"
+    }
+  },
+  {
+    "data": {
+      "text": "Prescribed gabapentin 300 mg at night and diclofenac as needed.",
+      "gold_id": "gold-80"
+    }
+  },
+  {
+    "data": {
+      "text": "Laura Martinez was diagnosed with Graves' disease after presenting with palpitations and weight loss.",
+      "gold_id": "gold-81"
+    }
+  },
+  {
+    "data": {
+      "text": "Propranolol 40 mg twice daily was started for symptom control.",
+      "gold_id": "gold-82"
+    }
+  },
+  {
+    "data": {
+      "text": "Ajay Thakur, 64, has prostate cancer and benign prostatic hyperplasia.",
+      "gold_id": "gold-83"
+    }
+  },
+  {
+    "data": {
+      "text": "Takes tamsulosin 0.4 mg nightly.",
+      "gold_id": "gold-84"
+    }
+  },
+  {
+    "data": {
+      "text": "No hematuria reported.",
+      "gold_id": "gold-85"
+    }
+  },
+  {
+    "data": {
+      "text": "Isabella Rossi presented with ear pain and fever; diagnosed with otitis media.",
+      "gold_id": "gold-86"
+    }
+  },
+  {
+    "data": {
+      "text": "Sanjay Mishra has tuberculosis on isoniazid 300 mg and rifampicin 600 mg daily.",
+      "gold_id": "gold-87"
+    }
+  },
+  {
+    "data": {
+      "text": "He reports night sweats and hemoptysis.",
+      "gold_id": "gold-88"
+    }
+  },
+  {
+    "data": {
+      "text": "Rebecca Taylor was admitted with sepsis secondary to pyelonephritis.",
+      "gold_id": "gold-89"
+    }
+  },
+  {
+    "data": {
+      "text": "Started meropenem 1 g IV every 8 hours.",
+      "gold_id": "gold-90"
+    }
+  },
+  {
+    "data": {
+      "text": "Patient Ananya Ghosh denies vomiting but reports abdominal pain and bloating.",
+      "gold_id": "gold-91"
+    }
+  },
+  {
+    "data": {
+      "text": "Possible appendicitis; surgical consult requested.",
+      "gold_id": "gold-92"
+    }
+  },
+  {
+    "data": {
+      "text": "George Miller has glaucoma and cataract in the right eye.",
+      "gold_id": "gold-93"
+    }
+  },
+  {
+    "data": {
+      "text": "Harish Yadav presented with seizures and confusion; started on phenytoin 300 mg daily.",
+      "gold_id": "gold-94"
+    }
+  },
+  {
+    "data": {
+      "text": "Sophia Nguyen has sickle cell disease and presented with severe back pain.",
+      "gold_id": "gold-95"
+    }
+  },
+  {
+    "data": {
+      "text": "Received morphine 4 mg IV for pain control.",
+      "gold_id": "gold-96"
+    }
+  },
+  {
+    "data": {
+      "text": "Varun Malhotra has ulcerative colitis with diarrhea and weight loss; treated with infliximab 5 mg/kg.",
+      "gold_id": "gold-97"
+    }
+  },
+  {
+    "data": {
+      "text": "Karan Oberoi was treated for cellulitis of the left leg with cefazolin 1 g IV every 8 hours.",
+      "gold_id": "gold-98"
+    }
+  },
+  {
+    "data": {
+      "text": "Elizabeth Moore has chronic kidney disease and hyperkalemia; no palpitations reported.",
+      "gold_id": "gold-99"
+    }
+  },
+  {
+    "data": {
+      "text": "Arvind Krishnan was diagnosed with sarcoidosis after presenting with exertional breathlessness and erythema nodosum.",
+      "gold_id": "gold-100"
+    }
+  },
+  {
+    "data": {
+      "text": "started on Lasix 20mg po qd for fluid overload.",
+      "gold_id": "gold-101"
+    }
+  },
+  {
+    "data": {
+      "text": "Bethany Cole took two tablets of Tylenol for her toothache.",
+      "gold_id": "gold-102"
+    }
+  },
+  {
+    "data": {
+      "text": "pt c/o burning micturition x 2 days, no flank pain.",
+      "gold_id": "gold-103"
+    }
+  },
+  {
+    "data": {
+      "text": "Gurpreet Sandhu has bronchiectasis with recurrent Pseudomonas infection.",
+      "gold_id": "gold-104"
+    }
+  },
+  {
+    "data": {
+      "text": "Given tobramycin 300 mg nebulised twice a day.",
+      "gold_id": "gold-105"
+    }
+  },
+  {
+    "data": {
+      "text": "Lucia Fernandez was admitted with diabetic foot ulcer and osteitis.",
+      "gold_id": "gold-106"
+    }
+  },
+  {
+    "data": {
+      "text": "Augmentin 625mg tds was changed to linezolid 600 mg bd.",
+      "gold_id": "gold-107"
+    }
+  },
+  {
+    "data": {
+      "text": "Hiroshi Tanaka reports haematemesis and melaena since morning.",
+      "gold_id": "gold-108"
+    }
+  },
+  {
+    "data": {
+      "text": "Endoscopy revealed oesophageal varices; terlipressin 2 mg IV was started.",
+      "gold_id": "gold-109"
+    }
+  },
+  {
+    "data": {
+      "text": "Zara Ahmed has myasthenia gravis treated with pyridostigmine 60 mg four times a day.",
+      "gold_id": "gold-110"
+    }
+  },
+  {
+    "data": {
+      "text": "she complains of ptosis and double vision by evening.",
+      "gold_id": "gold-111"
+    }
+  },
+  {
+    "data": {
+      "text": "no h/o diabetis or hypertenshion.",
+      "gold_id": "gold-112"
+    }
+  },
+  {
+    "data": {
+      "text": "Omar Haddad presented with haemoptysis and clubbing; biopsy confirmed squamous cell carcinoma.",
+      "gold_id": "gold-113"
+    }
+  },
+  {
+    "data": {
+      "text": "Keytruda 200 mg every three weeks was planned.",
+      "gold_id": "gold-114"
+    }
+  },
+  {
+    "data": {
+      "text": "Nisha Pandey has Hashimoto's thyroiditis on Eltroxin 75 mcg.",
+      "gold_id": "gold-115"
+    }
+  },
+  {
+    "data": {
+      "text": "Peter O'Brien, 81, was found unresponsive with pinpoint pupils; suspected opioid overdose.",
+      "gold_id": "gold-116"
+    }
+  },
+  {
+    "data": {
+      "text": "Narcan 0.4mg IM was administered by paramedics.",
+      "gold_id": "gold-117"
+    }
+  },
+  {
+    "data": {
+      "text": "Shalini Batra presented with amenorrhoea and galactorrhoea; MRI showed a prolactinoma.",
+      "gold_id": "gold-118"
+    }
+  },
+  {
+    "data": {
+      "text": "started cabergoline 0.5 mg weekly.",
+      "gold_id": "gold-119"
+    }
+  },
+  {
+    "data": {
+      "text": "Marcus Webb has ankylosing spondylitis with morning stiffness lasting two hours.",
+      "gold_id": "gold-120"
+    }
+  },
+  {
+    "data": {
+      "text": "Etanercept 50 mg sc weekly was commenced.",
+      "gold_id": "gold-121"
+    }
+  },
+  {
+    "data": {
+      "text": "Ritu Saxena complains of heartburn and regurgitation after meals.",
+      "gold_id": "gold-122"
+    }
+  },
+  {
+    "data": {
+      "text": "Rx: Nexium 40mg od before breakfast.",
+      "gold_id": "gold-123"
+    }
+  },
+  {
+    "data": {
+      "text": "Ivan Petrov was diagnosed with Guillain-Barre syndrome after ascending weakness and areflexia.",
+      "gold_id": "gold-124"
+    }
+  },
+  {
+    "data": {
+      "text": "IVIG 0.4 g/kg daily for five days was given.",
+      "gold_id": "gold-125"
+    }
+  },
+  {
+    "data": {
+      "text": "Chloe Dubois has cystic fibrosis and takes Creon with meals.",
+      "gold_id": "gold-126"
+    }
+  },
+  {
+    "data": {
+      "text": "Abdul Rahman presented with scrotal swelling and fever; diagnosed with epididymo-orchitis.",
+      "gold_id": "gold-127"
+    }
+  },
+  {
+    "data": {
+      "text": "Doxy 100mg bd for 14 days advised.",
+      "gold_id": "gold-128"
+    }
+  },
+  {
+    "data": {
+      "text": "Mei Lin has lupus nephritis and was pulsed with Solu-Medrol 500 mg.",
+      "gold_id": "gold-129"
+    }
+  },
+  {
+    "data": {
+      "text": "family hx of Huntington's disease in paternal uncle.",
+      "gold_id": "gold-130"
+    }
+  },
+  {
+    "data": {
+      "text": "Rohan Kulkarni reports vertigo, tinnitus and hearing loss; likely Meniere's disease.",
+      "gold_id": "gold-131"
+    }
+  },
+  {
+    "data": {
+      "text": "Betahistine 16 mg tds started.",
+      "gold_id": "gold-132"
+    }
+  },
+  {
+    "data": {
+      "text": "Fiona Walsh was treated for scabies with permethrin cream.",
+      "gold_id": "gold-133"
+    }
+  },
+  {
+    "data": {
+      "text": "Tariq Mahmood has alcohol use disorder and presented with tremulousness and hallucinations.",
+      "gold_id": "gold-134"
+    }
+  },
+  {
+    "data": {
+      "text": "CIWA protocol with chlordiazepoxide 25 mg qid.",
+      "gold_id": "gold-135"
+    }
+  },
+  {
+    "data": {
+      "text": "Elena Popescu was found to have thrombocytopenia with petechiae on both legs.",
+      "gold_id": "gold-136"
+    }
+  },
+  {
+    "data": {
+      "text": "denies epistaxis or menorrhagia.",
+      "gold_id": "gold-137"
+    }
+  },
+  {
+    "data": {
+      "text": "Samuel Osei has sickle cell trait and G6PD deficiency.",
+      "gold_id": "gold-138"
+    }
+  },
+  {
+    "data": {
+      "text": "Ishita Banerjee developed Stevens-Johnson syndrome after starting lamotrigine.",
+      "gold_id": "gold-139"
+    }
+  },
+  {
+    "data": {
+      "text": "Carlos Mendes presented with painful vesicles over the lip; Valtrex 1 g bd given.",
+      "gold_id": "gold-140"
+    }
+  },
+  {
+    "data": {
+      "text": "Anjali Rao is on Glycomet 500 and Januvia 100 mg for sugar control.",
+      "gold_id": "gold-141"
+    }
+  },
+  {
+    "data": {
+      "text": "Patrick Doyle has aortic stenosis with exertional syncope.",
+      "gold_id": "gold-142"
+    }
+  },
+  {
+    "data": {
+      "text": "possible infective endocarditis; blood cultures x3 drawn.",
+      "gold_id": "gold-143"
+    }
+  },
+  {
+    "data": {
+      "text": "Yusuf Celik reports floaters and flashes of light in the left eye.",
+      "gold_id": "gold-144"
+    }
+  },
+  {
+    "data": {
+      "text": "Naveen Reddy has leptospirosis with conjunctival suffusion and calf tenderness.",
+      "gold_id": "gold-145"
+    }
+  },
+  {
+    "data": {
+      "text": "Crystalline penicillin 1.5 million units IV q6h started.",
+      "gold_id": "gold-146"
+    }
+  },
+  {
+    "data": {
+      "text": "Emma Johansson presented with hyperemesis gravidarum and was given Zofran 4mg IV.",
+      "gold_id": "gold-147"
+    }
+  },
+  {
+    "data": {
+      "text": "Leila Haddad has Takayasu arteritis with claudication of the arms; on Wysolone 30 mg daily.",
+      "gold_id": "gold-148"
+    }
+  },
+  {
+    "data": {
+      "text": "Dev Anand was brought in with snake bite and local swelling; anti-snake venom 10 vials given.",
+      "gold_id": "gold-149"
+    }
+  }
+]

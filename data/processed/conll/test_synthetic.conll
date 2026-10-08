@@ -1,0 +1,7923 @@
+# id = synthetic-test-0
+We	O
+gave	O
+Sathvik	B-PATIENT
+Boyd	I-PATIENT
+25	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Losartan	B-MEDICATION
+intravenously	O
+.	O
+
+# id = synthetic-test-1
+Eric	B-PATIENT
+Apte	I-PATIENT
+,	O
+36	O
+,	O
+came	O
+in	O
+with	O
+weight	B-SYMPTOM
+gain	I-SYMPTOM
+after	O
+two	O
+weeks	O
+of	O
+tachycardia	B-SYMPTOM
+.	O
+
+# id = synthetic-test-2
+A	O
+sibling	O
+of	O
+Brian	B-PATIENT
+Verma	I-PATIENT
+has	O
+Graves	B-DISEASE
+'	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-3
+History	O
+notable	O
+for	O
+malaria	B-DISEASE
+;	O
+currently	O
+on	O
+ondansetron	B-MEDICATION
+.	O
+
+# id = synthetic-test-4
+Tammy	B-PATIENT
+Bansal	I-PATIENT
+Morgan	I-PATIENT
+took	O
+150	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Amiodarone	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-5
+Smith	B-PATIENT
+took	O
+250	B-DOSAGE
+mg	I-DOSAGE
+of	O
+naproxen	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-6
+Suspected	O
+epilepsy	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+osteoporosis	B-DISEASE
+.	O
+
+# id = synthetic-test-7
+Diagnosis	O
+today	O
+:	O
+influenza	B-DISEASE
+.	O
+Prescription	O
+:	O
+spironolactone	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+every	O
+morning	O
+for	O
+a	O
+month	O
+.	O
+
+# id = synthetic-test-8
+Fitzgerald	B-PATIENT
+took	O
+500	B-DOSAGE
+mg	I-DOSAGE
+of	O
+valproate	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-9
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Tammy	B-PATIENT
+Moore	I-PATIENT
+Downs	I-PATIENT
+for	O
+osteoporosis	B-DISEASE
+and	O
+reduced	O
+Haloperidol	B-MEDICATION
+to	O
+10	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-10
+Absence	O
+of	O
+glaucoma	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-11
+Suspected	O
+multiple	B-DISEASE
+sclerosis	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+hyperthyroidism	B-DISEASE
+.	O
+
+# id = synthetic-test-12
+History	O
+notable	O
+for	O
+atrial	B-DISEASE
+fibrillation	I-DISEASE
+;	O
+currently	O
+on	O
+Rifampicin	B-MEDICATION
+.	O
+
+# id = synthetic-test-13
+Suspected	O
+COVID	B-DISEASE
+-	I-DISEASE
+19	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+tuberculosis	B-DISEASE
+.	O
+
+# id = synthetic-test-14
+Concern	O
+for	O
+ulcerative	B-DISEASE
+colitis	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-15
+Diagnosis	O
+today	O
+:	O
+influenza	B-DISEASE
+.	O
+Prescription	O
+:	O
+salbutamol	B-MEDICATION
+2.5	B-DOSAGE
+mg	I-DOSAGE
+at	O
+bedtime	O
+for	O
+two	O
+weeks	O
+.	O
+
+# id = synthetic-test-16
+Nakul	B-PATIENT
+Khare	I-PATIENT
+has	O
+no	O
+swelling	B-SYMPTOM
+and	O
+no	O
+seizures	B-SYMPTOM
+.	O
+
+# id = synthetic-test-17
+Diagnosis	O
+today	O
+:	O
+benign	B-DISEASE
+prostatic	I-DISEASE
+hyperplasia	I-DISEASE
+.	O
+Prescription	O
+:	O
+prednisone	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+at	O
+bedtime	O
+for	O
+48	O
+hours	O
+.	O
+
+# id = synthetic-test-18
+A	O
+sibling	O
+of	O
+Andre	B-PATIENT
+Suarez	I-PATIENT
+Badal	I-PATIENT
+has	O
+bipolar	B-DISEASE
+disorder	I-DISEASE
+.	O
+
+# id = synthetic-test-19
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Erin	B-PATIENT
+Smith	I-PATIENT
+Bhakta	I-PATIENT
+for	O
+pneumonia	B-DISEASE
+and	O
+reduced	O
+Pregabalin	B-MEDICATION
+to	O
+60	B-DOSAGE
+mg	I-DOSAGE
+/	I-DOSAGE
+m	I-DOSAGE
+2	I-DOSAGE
+.	O
+
+# id = synthetic-test-20
+Concern	O
+for	O
+acute	B-DISEASE
+pancreatitis	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-21
+Fitzgerald	B-PATIENT
+,	O
+29	O
+,	O
+came	O
+in	O
+with	O
+syncope	B-SYMPTOM
+after	O
+5	O
+days	O
+of	O
+hemoptysis	B-SYMPTOM
+.	O
+
+# id = synthetic-test-22
+Treatment	O
+with	O
+ceftriaxone	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+was	O
+started	O
+for	O
+systemic	B-DISEASE
+lupus	I-DISEASE
+erythematosus	I-DISEASE
+.	O
+
+# id = synthetic-test-23
+Absence	O
+of	O
+asthma	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-24
+Suspected	O
+systemic	B-DISEASE
+lupus	I-DISEASE
+erythematosus	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+congestive	B-DISEASE
+heart	I-DISEASE
+failure	I-DISEASE
+.	O
+
+# id = synthetic-test-25
+Eric	B-PATIENT
+Downs	I-PATIENT
+returned	O
+with	O
+worsening	O
+sore	B-SYMPTOM
+throat	I-SYMPTOM
+despite	O
+spironolactone	B-MEDICATION
+.	O
+
+# id = synthetic-test-26
+We	O
+gave	O
+Murray	B-PATIENT
+4.5	B-DOSAGE
+g	I-DOSAGE
+of	O
+piperacillin	B-MEDICATION
+-	I-MEDICATION
+tazobactam	I-MEDICATION
+subcutaneously	O
+.	O
+
+# id = synthetic-test-27
+Medication	O
+list	O
+for	O
+Meredith	B-PATIENT
+Smith	I-PATIENT
+:	O
+Levothyroxine	B-MEDICATION
+100	B-DOSAGE
+mcg	I-DOSAGE
+,	O
+oseltamivir	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-28
+Absence	O
+of	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-29
+History	O
+notable	O
+for	O
+herpes	B-DISEASE
+zoster	I-DISEASE
+;	O
+currently	O
+on	O
+valproate	B-MEDICATION
+.	O
+
+# id = synthetic-test-30
+Suspected	O
+septic	B-DISEASE
+shock	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+sepsis	B-DISEASE
+.	O
+
+# id = synthetic-test-31
+Zoe	B-PATIENT
+Suarez	I-PATIENT
+Maldonado	I-PATIENT
+took	O
+200	B-DOSAGE
+mg	I-DOSAGE
+of	O
+remdesivir	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-32
+Tracy	B-PATIENT
+Gonzalez	I-PATIENT
+took	O
+200	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Remdesivir	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-33
+We	O
+gave	O
+Manan	B-PATIENT
+Mitchell	I-PATIENT
+50	B-DOSAGE
+mg	I-DOSAGE
+of	O
+sildenafil	B-MEDICATION
+intravenously	O
+.	O
+
+# id = synthetic-test-34
+Medication	O
+list	O
+for	O
+Meredith	B-PATIENT
+Pillai	I-PATIENT
+:	O
+propranolol	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Potassium	B-MEDICATION
+chloride	I-MEDICATION
+20	B-DOSAGE
+mEq	I-DOSAGE
+.	O
+
+# id = synthetic-test-35
+Suspected	O
+leukemia	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+pharyngitis	B-DISEASE
+.	O
+
+# id = synthetic-test-36
+Suspected	O
+lymphoma	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+lung	B-DISEASE
+cancer	I-DISEASE
+.	O
+
+# id = synthetic-test-37
+Diagnosis	O
+today	O
+:	O
+multiple	B-DISEASE
+sclerosis	I-DISEASE
+.	O
+Prescription	O
+:	O
+sertraline	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+5	O
+days	O
+.	O
+
+# id = synthetic-test-38
+A	O
+sibling	O
+of	O
+Patricia	B-PATIENT
+Cooke	I-PATIENT
+has	O
+peptic	B-DISEASE
+ulcer	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-39
+Absence	O
+of	O
+type	B-DISEASE
+2	I-DISEASE
+diabetes	I-DISEASE
+mellitus	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-40
+Absence	O
+of	O
+asthma	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-41
+Absence	O
+of	O
+anaphylaxis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-42
+Concern	O
+for	O
+pulmonary	B-DISEASE
+embolism	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-43
+Charles	B-PATIENT
+Allen	I-PATIENT
+,	O
+37	O
+,	O
+came	O
+in	O
+with	O
+runny	B-SYMPTOM
+nose	I-SYMPTOM
+after	O
+one	O
+week	O
+of	O
+fever	B-SYMPTOM
+.	O
+
+# id = synthetic-test-44
+Absence	O
+of	O
+generalized	B-DISEASE
+anxiety	I-DISEASE
+disorder	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-45
+Allen	B-PATIENT
+returned	O
+with	O
+worsening	O
+dyspnea	B-SYMPTOM
+despite	O
+prednisolone	B-MEDICATION
+.	O
+
+# id = synthetic-test-46
+Khatri	B-PATIENT
+returned	O
+with	O
+worsening	O
+tachycardia	B-SYMPTOM
+despite	O
+adalimumab	B-MEDICATION
+.	O
+
+# id = synthetic-test-47
+Absence	O
+of	O
+sickle	B-DISEASE
+cell	I-DISEASE
+disease	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-48
+Suspected	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+hepatitis	B-DISEASE
+C	I-DISEASE
+.	O
+
+# id = synthetic-test-49
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Jackson	B-PATIENT
+Morgan	I-PATIENT
+Young	I-PATIENT
+for	O
+encephalitis	B-DISEASE
+and	O
+reduced	O
+acetaminophen	B-MEDICATION
+to	O
+1	B-DOSAGE
+g	I-DOSAGE
+.	O
+
+# id = synthetic-test-50
+Jean	B-PATIENT
+Nigam	I-PATIENT
+,	O
+34	O
+,	O
+came	O
+in	O
+with	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+after	O
+a	O
+month	O
+of	O
+dizziness	B-SYMPTOM
+.	O
+
+# id = synthetic-test-51
+Juan	B-PATIENT
+Morgan	I-PATIENT
+,	O
+92	O
+,	O
+came	O
+in	O
+with	O
+rash	B-SYMPTOM
+after	O
+5	O
+days	O
+of	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-52
+Medication	O
+list	O
+for	O
+Jean	B-PATIENT
+Baker	I-PATIENT
+:	O
+diclofenac	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Escitalopram	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-53
+A	O
+sibling	O
+of	O
+Juan	B-PATIENT
+Todd	I-PATIENT
+has	O
+gout	B-DISEASE
+.	O
+
+# id = synthetic-test-54
+A	O
+sibling	O
+of	O
+Jeremy	B-PATIENT
+Baker	I-PATIENT
+has	O
+epilepsy	B-DISEASE
+.	O
+
+# id = synthetic-test-55
+Symptoms	O
+included	O
+confusion	B-SYMPTOM
+,	O
+weight	B-SYMPTOM
+gain	I-SYMPTOM
+and	O
+mild	O
+abdominal	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-56
+Unnati	B-PATIENT
+Rhodes	I-PATIENT
+returned	O
+with	O
+worsening	O
+leg	B-SYMPTOM
+swelling	I-SYMPTOM
+despite	O
+metoprolol	B-MEDICATION
+.	O
+
+# id = synthetic-test-57
+Jeremy	B-PATIENT
+Hodge	I-PATIENT
+has	O
+no	O
+nasal	B-SYMPTOM
+congestion	I-SYMPTOM
+and	O
+no	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+appetite	I-SYMPTOM
+.	O
+
+# id = synthetic-test-58
+Mary	B-PATIENT
+Mitchell	I-PATIENT
+took	O
+25	B-DOSAGE
+mg	I-DOSAGE
+of	O
+losartan	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-59
+Shannon	B-PATIENT
+Blackburn	I-PATIENT
+,	O
+69	O
+,	O
+came	O
+in	O
+with	O
+confusion	B-SYMPTOM
+after	O
+3	O
+days	O
+of	O
+chills	B-SYMPTOM
+.	O
+
+# id = synthetic-test-60
+Absence	O
+of	O
+endometriosis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-61
+Treatment	O
+with	O
+Dexamethasone	B-MEDICATION
+6	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+influenza	B-DISEASE
+.	O
+
+# id = synthetic-test-62
+Absence	O
+of	O
+coronary	B-DISEASE
+artery	I-DISEASE
+disease	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-63
+Concern	O
+for	O
+encephalitis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-64
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Ishani	B-PATIENT
+Baxter	I-PATIENT
+for	O
+Addison's	B-DISEASE
+disease	I-DISEASE
+and	O
+reduced	O
+quetiapine	B-MEDICATION
+to	O
+5000	B-DOSAGE
+units	I-DOSAGE
+.	O
+
+# id = synthetic-test-65
+Medication	O
+list	O
+for	O
+Lauren	B-PATIENT
+Walker	I-PATIENT
+Mason	I-PATIENT
+:	O
+valproate	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+,	O
+rituximab	B-MEDICATION
+375	B-DOSAGE
+mg	I-DOSAGE
+/	I-DOSAGE
+m	I-DOSAGE
+2	I-DOSAGE
+.	O
+
+# id = synthetic-test-66
+We	O
+gave	O
+Buckley	B-PATIENT
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+diazepam	B-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-67
+Diagnosis	O
+today	O
+:	O
+Addison's	B-DISEASE
+disease	I-DISEASE
+.	O
+Prescription	O
+:	O
+fluconazole	B-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+as	O
+needed	O
+for	O
+10	O
+days	O
+.	O
+
+# id = synthetic-test-68
+Ashley	B-PATIENT
+Dixon	I-PATIENT
+Mand	I-PATIENT
+has	O
+no	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+no	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+taste	I-SYMPTOM
+.	O
+
+# id = synthetic-test-69
+Diagnosis	O
+today	O
+:	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+.	O
+Prescription	O
+:	O
+amitriptyline	B-MEDICATION
+25	B-DOSAGE
+mg	I-DOSAGE
+three	O
+times	O
+daily	O
+for	O
+10	O
+days	O
+.	O
+
+# id = synthetic-test-70
+Jesse	B-PATIENT
+Hodge	I-PATIENT
+took	O
+500	B-DOSAGE
+mg	I-DOSAGE
+of	O
+valproate	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-71
+Treatment	O
+with	O
+albuterol	B-MEDICATION
+90	B-DOSAGE
+mcg	I-DOSAGE
+was	O
+started	O
+for	O
+osteoarthritis	B-DISEASE
+.	O
+
+# id = synthetic-test-72
+Concern	O
+for	O
+cataract	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-73
+We	O
+gave	O
+Bishop	B-PATIENT
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+morphine	B-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-74
+Medication	O
+list	O
+for	O
+Cook	B-PATIENT
+:	O
+diclofenac	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+,	O
+phenytoin	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-75
+A	O
+sibling	O
+of	O
+Stanley	B-PATIENT
+Barnes	I-PATIENT
+Baxter	I-PATIENT
+has	O
+acute	B-DISEASE
+pancreatitis	I-DISEASE
+.	O
+
+# id = synthetic-test-76
+A	O
+sibling	O
+of	O
+Montgomery	B-PATIENT
+has	O
+COVID	B-DISEASE
+-	I-DISEASE
+19	I-DISEASE
+.	O
+
+# id = synthetic-test-77
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Lauren	B-PATIENT
+Miller	I-PATIENT
+for	O
+sinusitis	B-DISEASE
+and	O
+reduced	O
+doxorubicin	B-MEDICATION
+to	O
+50	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-78
+Walker	B-PATIENT
+has	O
+no	O
+hematuria	B-SYMPTOM
+and	O
+no	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+.	O
+
+# id = synthetic-test-79
+We	O
+gave	O
+Lauren	B-PATIENT
+Cunningham	I-PATIENT
+100	B-DOSAGE
+mg	I-DOSAGE
+of	O
+sumatriptan	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-80
+We	O
+gave	O
+English	B-PATIENT
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Propranolol	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-81
+Medication	O
+list	O
+for	O
+Buckley	B-PATIENT
+:	O
+apixaban	B-MEDICATION
+5	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Metformin	B-MEDICATION
+1000	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-82
+Michael	B-PATIENT
+Thomas	I-PATIENT
+,	O
+25	O
+,	O
+came	O
+in	O
+with	O
+muscle	B-SYMPTOM
+aches	I-SYMPTOM
+after	O
+3	O
+days	O
+of	O
+seizures	B-SYMPTOM
+.	O
+
+# id = synthetic-test-83
+Suspected	O
+malaria	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+COPD	B-DISEASE
+.	O
+
+# id = synthetic-test-84
+Manya	B-PATIENT
+Hudson	I-PATIENT
+returned	O
+with	O
+worsening	O
+dysuria	B-SYMPTOM
+despite	O
+tenofovir	B-MEDICATION
+.	O
+
+# id = synthetic-test-85
+Medication	O
+list	O
+for	O
+William	B-PATIENT
+Hall	I-PATIENT
+:	O
+pantoprazole	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+,	O
+pregabalin	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-86
+Concern	O
+for	O
+Addison's	B-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-87
+Diagnosis	O
+today	O
+:	O
+nephrotic	B-DISEASE
+syndrome	I-DISEASE
+.	O
+Prescription	O
+:	O
+diazepam	B-MEDICATION
+2	B-DOSAGE
+mg	I-DOSAGE
+once	O
+daily	O
+for	O
+5	O
+days	O
+.	O
+
+# id = synthetic-test-88
+Lall	B-PATIENT
+,	O
+86	O
+,	O
+came	O
+in	O
+with	O
+bloating	B-SYMPTOM
+after	O
+a	O
+month	O
+of	O
+night	B-SYMPTOM
+sweats	I-SYMPTOM
+.	O
+
+# id = synthetic-test-89
+We	O
+gave	O
+Stanley	B-PATIENT
+Conrad	I-PATIENT
+5	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Lisinopril	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-90
+History	O
+notable	O
+for	O
+cholecystitis	B-DISEASE
+;	O
+currently	O
+on	O
+Sildenafil	B-MEDICATION
+.	O
+
+# id = synthetic-test-91
+Robert	B-PATIENT
+Jacobs	I-PATIENT
+returned	O
+with	O
+worsening	O
+chills	B-SYMPTOM
+despite	O
+allopurinol	B-MEDICATION
+.	O
+
+# id = synthetic-test-92
+Treatment	O
+with	O
+phenytoin	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+lymphoma	B-DISEASE
+.	O
+
+# id = synthetic-test-93
+Absence	O
+of	O
+acute	B-DISEASE
+kidney	I-DISEASE
+injury	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-94
+We	O
+gave	O
+Padmanabhan	B-PATIENT
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+phenytoin	B-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-95
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Christian	B-PATIENT
+Wyatt	I-PATIENT
+for	O
+anaphylaxis	B-DISEASE
+and	O
+reduced	O
+doxycycline	B-MEDICATION
+to	O
+875	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-96
+Vanessa	B-PATIENT
+Brewer	I-PATIENT
+Cunningham	I-PATIENT
+took	O
+100	B-DOSAGE
+mg	I-DOSAGE
+of	O
+sertraline	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-97
+A	O
+sibling	O
+of	O
+Karnik	B-PATIENT
+has	O
+breast	B-DISEASE
+cancer	I-DISEASE
+.	O
+
+# id = synthetic-test-98
+Diagnosis	O
+today	O
+:	O
+pneumonia	B-DISEASE
+.	O
+Prescription	O
+:	O
+tamsulosin	B-MEDICATION
+0.4	B-DOSAGE
+mg	I-DOSAGE
+every	O
+8	O
+hours	O
+for	O
+10	O
+days	O
+.	O
+
+# id = synthetic-test-99
+Treatment	O
+with	O
+tamoxifen	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+psoriasis	B-DISEASE
+.	O
+
+# id = synthetic-test-100
+Medication	O
+list	O
+for	O
+Michael	B-PATIENT
+Edwards	I-PATIENT
+:	O
+adalimumab	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+,	O
+lithium	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-101
+Symptoms	O
+included	O
+tingling	B-SYMPTOM
+,	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+smell	I-SYMPTOM
+and	O
+mild	O
+confusion	B-SYMPTOM
+.	O
+
+# id = synthetic-test-102
+Richard	B-PATIENT
+Boyer	I-PATIENT
+Long	I-PATIENT
+has	O
+no	O
+tachycardia	B-SYMPTOM
+and	O
+no	O
+vomiting	B-SYMPTOM
+.	O
+
+# id = synthetic-test-103
+History	O
+notable	O
+for	O
+irritable	B-DISEASE
+bowel	I-DISEASE
+syndrome	I-DISEASE
+;	O
+currently	O
+on	O
+Warfarin	B-MEDICATION
+.	O
+
+# id = synthetic-test-104
+Craig	B-PATIENT
+Jhaveri	I-PATIENT
+Carney	I-PATIENT
+has	O
+no	O
+tremor	B-SYMPTOM
+and	O
+no	O
+bloating	B-SYMPTOM
+.	O
+
+# id = synthetic-test-105
+Isha	B-PATIENT
+Munshi	I-PATIENT
+has	O
+no	O
+productive	B-SYMPTOM
+cough	I-SYMPTOM
+and	O
+no	O
+bruising	B-SYMPTOM
+.	O
+
+# id = synthetic-test-106
+Ashley	B-PATIENT
+Conrad	I-PATIENT
+has	O
+no	O
+constipation	B-SYMPTOM
+and	O
+no	O
+weight	B-SYMPTOM
+gain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-107
+Concern	O
+for	O
+polycystic	B-DISEASE
+ovary	I-DISEASE
+syndrome	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-108
+Treatment	O
+with	O
+gabapentin	B-MEDICATION
+600	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+osteomyelitis	B-DISEASE
+.	O
+
+# id = synthetic-test-109
+Henry	B-PATIENT
+,	O
+76	O
+,	O
+came	O
+in	O
+with	O
+shortness	B-SYMPTOM
+of	I-SYMPTOM
+breath	I-SYMPTOM
+after	O
+48	O
+hours	O
+of	O
+polyuria	B-SYMPTOM
+.	O
+
+# id = synthetic-test-110
+Absence	O
+of	O
+otitis	B-DISEASE
+media	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-111
+Kapoor	B-PATIENT
+has	O
+no	O
+severe	B-SYMPTOM
+headache	I-SYMPTOM
+and	O
+no	O
+cold	B-SYMPTOM
+intolerance	I-SYMPTOM
+.	O
+
+# id = synthetic-test-112
+Treatment	O
+with	O
+allopurinol	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+endometriosis	B-DISEASE
+.	O
+
+# id = synthetic-test-113
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Cowan	B-PATIENT
+for	O
+community	B-DISEASE
+-	I-DISEASE
+acquired	I-DISEASE
+pneumonia	I-DISEASE
+and	O
+reduced	O
+Oseltamivir	B-MEDICATION
+to	O
+10	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-114
+Absence	O
+of	O
+anaphylaxis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-115
+Diagnosis	O
+today	O
+:	O
+rheumatoid	B-DISEASE
+arthritis	I-DISEASE
+.	O
+Prescription	O
+:	O
+fluoxetine	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+5	O
+days	O
+.	O
+
+# id = synthetic-test-116
+Concern	O
+for	O
+Graves	B-DISEASE
+'	I-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-117
+We	O
+gave	O
+Sierra	B-PATIENT
+Mody	I-PATIENT
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+clopidogrel	B-MEDICATION
+by	O
+mouth	O
+.	O
+
+# id = synthetic-test-118
+Brewer	B-PATIENT
+returned	O
+with	O
+worsening	O
+bruising	B-SYMPTOM
+despite	O
+spironolactone	B-MEDICATION
+.	O
+
+# id = synthetic-test-119
+Medication	O
+list	O
+for	O
+Andrew	B-PATIENT
+Taylor	I-PATIENT
+:	O
+Omeprazole	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+,	O
+montelukast	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-120
+Joseph	B-PATIENT
+Vaidya	I-PATIENT
+returned	O
+with	O
+worsening	O
+runny	B-SYMPTOM
+nose	I-SYMPTOM
+despite	O
+amlodipine	B-MEDICATION
+.	O
+
+# id = synthetic-test-121
+Diagnosis	O
+today	O
+:	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+.	O
+Prescription	O
+:	O
+ivermectin	B-MEDICATION
+12	B-DOSAGE
+mg	I-DOSAGE
+three	O
+times	O
+daily	O
+for	O
+48	O
+hours	O
+.	O
+
+# id = synthetic-test-122
+History	O
+notable	O
+for	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+;	O
+currently	O
+on	O
+atorvastatin	B-MEDICATION
+.	O
+
+# id = synthetic-test-123
+A	O
+sibling	O
+of	O
+Richard	B-PATIENT
+Boyer	I-PATIENT
+has	O
+hypothyroidism	B-DISEASE
+.	O
+
+# id = synthetic-test-124
+Osha	B-PATIENT
+Owens	I-PATIENT
+returned	O
+with	O
+worsening	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+despite	O
+tamsulosin	B-MEDICATION
+.	O
+
+# id = synthetic-test-125
+A	O
+sibling	O
+of	O
+Vihaan	B-PATIENT
+Jones	I-PATIENT
+has	O
+systemic	B-DISEASE
+lupus	I-DISEASE
+erythematosus	I-DISEASE
+.	O
+
+# id = synthetic-test-126
+Medication	O
+list	O
+for	O
+Wanda	B-PATIENT
+Shah	I-PATIENT
+:	O
+Adalimumab	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+4	B-DOSAGE
+g	I-DOSAGE
+.	O
+
+# id = synthetic-test-127
+Concern	O
+for	O
+urinary	B-DISEASE
+tract	I-DISEASE
+infection	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-128
+Suspected	O
+schizophrenia	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+hepatitis	B-DISEASE
+B	I-DISEASE
+.	O
+
+# id = synthetic-test-129
+A	O
+sibling	O
+of	O
+Bauer	B-PATIENT
+has	O
+Crohn's	B-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-130
+Diagnosis	O
+today	O
+:	O
+typhoid	B-DISEASE
+fever	I-DISEASE
+.	O
+Prescription	O
+:	O
+vancomycin	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+3	O
+days	O
+.	O
+
+# id = synthetic-test-131
+Medication	O
+list	O
+for	O
+Gerald	B-PATIENT
+Saini	I-PATIENT
+:	O
+Sildenafil	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Haloperidol	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-132
+Symptoms	O
+included	O
+back	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+shortness	B-SYMPTOM
+of	I-SYMPTOM
+breath	I-SYMPTOM
+and	O
+mild	O
+dysuria	B-SYMPTOM
+.	O
+
+# id = synthetic-test-133
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Vrishti	B-PATIENT
+Henry	I-PATIENT
+for	O
+pyelonephritis	B-DISEASE
+and	O
+reduced	O
+olanzapine	B-MEDICATION
+to	O
+200	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-134
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Farhan	B-PATIENT
+Richardson	I-PATIENT
+for	O
+schizophrenia	B-DISEASE
+and	O
+reduced	O
+budesonide	B-MEDICATION
+to	O
+250	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-135
+Triya	B-PATIENT
+Hurley	I-PATIENT
+has	O
+no	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+and	O
+no	O
+rash	B-SYMPTOM
+.	O
+
+# id = synthetic-test-136
+Symptoms	O
+included	O
+high	B-SYMPTOM
+-	I-SYMPTOM
+grade	I-SYMPTOM
+fever	I-SYMPTOM
+,	O
+nasal	B-SYMPTOM
+congestion	I-SYMPTOM
+and	O
+mild	O
+tremor	B-SYMPTOM
+.	O
+
+# id = synthetic-test-137
+Jagvi	B-PATIENT
+Landry	I-PATIENT
+took	O
+1	B-DOSAGE
+mg	I-DOSAGE
+of	O
+folic	B-MEDICATION
+acid	I-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-138
+Sarna	B-PATIENT
+,	O
+82	O
+,	O
+came	O
+in	O
+with	O
+frequent	B-SYMPTOM
+urination	I-SYMPTOM
+after	O
+one	O
+week	O
+of	O
+chills	B-SYMPTOM
+.	O
+
+# id = synthetic-test-139
+Divya	B-PATIENT
+Vaughn	I-PATIENT
+returned	O
+with	O
+worsening	O
+insomnia	B-SYMPTOM
+despite	O
+apixaban	B-MEDICATION
+.	O
+
+# id = synthetic-test-140
+Jennifer	B-PATIENT
+Mitchell	I-PATIENT
+returned	O
+with	O
+worsening	O
+bleeding	B-SYMPTOM
+gums	I-SYMPTOM
+despite	O
+prednisolone	B-MEDICATION
+.	O
+
+# id = synthetic-test-141
+Concern	O
+for	O
+sickle	B-DISEASE
+cell	I-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-142
+Troy	B-PATIENT
+Seshadri	I-PATIENT
+took	O
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+adalimumab	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-143
+We	O
+gave	O
+Paige	B-PATIENT
+Henderson	I-PATIENT
+Garcia	I-PATIENT
+500	B-DOSAGE
+mg	I-DOSAGE
+of	O
+paracetamol	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-144
+Nidhi	B-PATIENT
+Hayes	I-PATIENT
+took	O
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+diazepam	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-145
+Wilson	B-PATIENT
+,	O
+25	O
+,	O
+came	O
+in	O
+with	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+taste	I-SYMPTOM
+after	O
+5	O
+days	O
+of	O
+joint	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-146
+Concern	O
+for	O
+type	B-DISEASE
+2	I-DISEASE
+diabetes	I-DISEASE
+mellitus	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-147
+Absence	O
+of	O
+dengue	B-DISEASE
+fever	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-148
+Absence	O
+of	O
+systemic	B-DISEASE
+lupus	I-DISEASE
+erythematosus	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-149
+Diagnosis	O
+today	O
+:	O
+cellulitis	B-DISEASE
+.	O
+Prescription	O
+:	O
+allopurinol	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+two	O
+weeks	O
+.	O
+
+# id = synthetic-test-150
+We	O
+gave	O
+Dominic	B-PATIENT
+Caldwell	I-PATIENT
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+simvastatin	B-MEDICATION
+subcutaneously	O
+.	O
+
+# id = synthetic-test-151
+History	O
+notable	O
+for	O
+Parkinson's	B-DISEASE
+disease	I-DISEASE
+;	O
+currently	O
+on	O
+escitalopram	B-MEDICATION
+.	O
+
+# id = synthetic-test-152
+We	O
+gave	O
+Salazar	B-PATIENT
+0.4	B-DOSAGE
+mg	I-DOSAGE
+of	O
+nitroglycerin	B-MEDICATION
+subcutaneously	O
+.	O
+
+# id = synthetic-test-153
+Brandon	B-PATIENT
+Harrison	I-PATIENT
+took	O
+200	B-DOSAGE
+mg	I-DOSAGE
+of	O
+iron	B-MEDICATION
+sucrose	I-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-154
+Treatment	O
+with	O
+meropenem	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+was	O
+started	O
+for	O
+lymphoma	B-DISEASE
+.	O
+
+# id = synthetic-test-155
+A	O
+sibling	O
+of	O
+Rogers	B-PATIENT
+has	O
+Graves	B-DISEASE
+'	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-156
+History	O
+notable	O
+for	O
+type	B-DISEASE
+1	I-DISEASE
+diabetes	I-DISEASE
+;	O
+currently	O
+on	O
+spironolactone	B-MEDICATION
+.	O
+
+# id = synthetic-test-157
+A	O
+sibling	O
+of	O
+Mary	B-PATIENT
+Smith	I-PATIENT
+has	O
+encephalitis	B-DISEASE
+.	O
+
+# id = synthetic-test-158
+History	O
+notable	O
+for	O
+otitis	B-DISEASE
+media	I-DISEASE
+;	O
+currently	O
+on	O
+tamoxifen	B-MEDICATION
+.	O
+
+# id = synthetic-test-159
+Absence	O
+of	O
+influenza	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-160
+Angela	B-PATIENT
+Morales	I-PATIENT
+Shaw	I-PATIENT
+returned	O
+with	O
+worsening	O
+back	B-SYMPTOM
+pain	I-SYMPTOM
+despite	O
+tramadol	B-MEDICATION
+.	O
+
+# id = synthetic-test-161
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Harold	B-PATIENT
+Martin	I-PATIENT
+Taylor	I-PATIENT
+for	O
+multiple	B-DISEASE
+sclerosis	I-DISEASE
+and	O
+reduced	O
+infliximab	B-MEDICATION
+to	O
+4	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-162
+Medication	O
+list	O
+for	O
+Stacy	B-PATIENT
+Gomez	I-PATIENT
+:	O
+quetiapine	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+,	O
+colchicine	B-MEDICATION
+0.6	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-163
+A	O
+sibling	O
+of	O
+Gerald	B-PATIENT
+Young	I-PATIENT
+has	O
+polycystic	B-DISEASE
+ovary	I-DISEASE
+syndrome	I-DISEASE
+.	O
+
+# id = synthetic-test-164
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Jason	B-PATIENT
+Swaminathan	I-PATIENT
+for	O
+peptic	B-DISEASE
+ulcer	I-DISEASE
+disease	I-DISEASE
+and	O
+reduced	O
+fluoxetine	B-MEDICATION
+to	O
+850	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-165
+Concern	O
+for	O
+congestive	B-DISEASE
+heart	I-DISEASE
+failure	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-166
+Anirudh	B-PATIENT
+Collins	I-PATIENT
+has	O
+no	O
+weight	B-SYMPTOM
+loss	I-SYMPTOM
+and	O
+no	O
+vomiting	B-SYMPTOM
+.	O
+
+# id = synthetic-test-167
+Treatment	O
+with	O
+doxycycline	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+encephalitis	B-DISEASE
+.	O
+
+# id = synthetic-test-168
+Dominguez	B-PATIENT
+,	O
+19	O
+,	O
+came	O
+in	O
+with	O
+edema	B-SYMPTOM
+after	O
+one	O
+week	O
+of	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-169
+Concern	O
+for	O
+benign	B-DISEASE
+prostatic	I-DISEASE
+hyperplasia	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-170
+Suspected	O
+herpes	B-DISEASE
+zoster	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+sickle	B-DISEASE
+cell	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-171
+Medication	O
+list	O
+for	O
+Sharon	B-PATIENT
+Vaughn	I-PATIENT
+Bryan	I-PATIENT
+:	O
+ondansetron	B-MEDICATION
+4	B-DOSAGE
+mg	I-DOSAGE
+,	O
+amoxicillin	B-MEDICATION
+-	I-MEDICATION
+clavulanate	I-MEDICATION
+875	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-172
+Jennifer	B-PATIENT
+Hayre	I-PATIENT
+has	O
+no	O
+photophobia	B-SYMPTOM
+and	O
+no	O
+malaise	B-SYMPTOM
+.	O
+
+# id = synthetic-test-173
+A	O
+sibling	O
+of	O
+Mitchell	B-PATIENT
+has	O
+benign	B-DISEASE
+prostatic	I-DISEASE
+hyperplasia	I-DISEASE
+.	O
+
+# id = synthetic-test-174
+Lucas	B-PATIENT
+Torres	I-PATIENT
+,	O
+83	O
+,	O
+came	O
+in	O
+with	O
+frequent	B-SYMPTOM
+urination	I-SYMPTOM
+after	O
+3	O
+days	O
+of	O
+bloating	B-SYMPTOM
+.	O
+
+# id = synthetic-test-175
+Symptoms	O
+included	O
+swelling	B-SYMPTOM
+,	O
+weakness	B-SYMPTOM
+and	O
+mild	O
+dry	B-SYMPTOM
+cough	I-SYMPTOM
+.	O
+
+# id = synthetic-test-176
+Treatment	O
+with	O
+amiodarone	B-MEDICATION
+150	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+.	O
+
+# id = synthetic-test-177
+Logan	B-PATIENT
+Simpson	I-PATIENT
+Walla	I-PATIENT
+returned	O
+with	O
+worsening	O
+neck	B-SYMPTOM
+stiffness	I-SYMPTOM
+despite	O
+Hydroxychloroquine	B-MEDICATION
+.	O
+
+# id = synthetic-test-178
+Absence	O
+of	O
+polycystic	B-DISEASE
+ovary	I-DISEASE
+syndrome	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-179
+Symptoms	O
+included	O
+diarrhea	B-SYMPTOM
+,	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+mild	O
+constipation	B-SYMPTOM
+.	O
+
+# id = synthetic-test-180
+Paige	B-PATIENT
+Garcia	I-PATIENT
+took	O
+12.5	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Hydrochlorothiazide	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-181
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Orinder	B-PATIENT
+Conway	I-PATIENT
+for	O
+schizophrenia	B-DISEASE
+and	O
+reduced	O
+montelukast	B-MEDICATION
+to	O
+200	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-182
+A	O
+sibling	O
+of	O
+Anay	B-PATIENT
+Mangat	I-PATIENT
+has	O
+acute	B-DISEASE
+kidney	I-DISEASE
+injury	I-DISEASE
+.	O
+
+# id = synthetic-test-183
+Matthew	B-PATIENT
+Rios	I-PATIENT
+returned	O
+with	O
+worsening	O
+muscle	B-SYMPTOM
+aches	I-SYMPTOM
+despite	O
+Quetiapine	B-MEDICATION
+.	O
+
+# id = synthetic-test-184
+A	O
+sibling	O
+of	O
+Warda	B-PATIENT
+Alexander	I-PATIENT
+has	O
+migraine	B-DISEASE
+.	O
+
+# id = synthetic-test-185
+Symptoms	O
+included	O
+ear	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+fatigue	B-SYMPTOM
+and	O
+mild	O
+severe	B-SYMPTOM
+headache	I-SYMPTOM
+.	O
+
+# id = synthetic-test-186
+Treatment	O
+with	O
+sildenafil	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+rheumatoid	B-DISEASE
+arthritis	I-DISEASE
+.	O
+
+# id = synthetic-test-187
+A	O
+sibling	O
+of	O
+Charles	B-PATIENT
+Doshi	I-PATIENT
+has	O
+sepsis	B-DISEASE
+.	O
+
+# id = synthetic-test-188
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Wilson	B-PATIENT
+for	O
+hypertension	B-DISEASE
+and	O
+reduced	O
+metronidazole	B-MEDICATION
+to	O
+1	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-189
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Rebecca	B-PATIENT
+Hogan	I-PATIENT
+for	O
+psoriasis	B-DISEASE
+and	O
+reduced	O
+gabapentin	B-MEDICATION
+to	O
+5	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-190
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Thomas	B-PATIENT
+Wilson	I-PATIENT
+for	O
+schizophrenia	B-DISEASE
+and	O
+reduced	O
+carbamazepine	B-MEDICATION
+to	O
+2.5	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-191
+Chaudhry	B-PATIENT
+returned	O
+with	O
+worsening	O
+jaundice	B-SYMPTOM
+despite	O
+levothyroxine	B-MEDICATION
+.	O
+
+# id = synthetic-test-192
+Concern	O
+for	O
+rheumatoid	B-DISEASE
+arthritis	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-193
+Treatment	O
+with	O
+enoxaparin	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+gout	B-DISEASE
+.	O
+
+# id = synthetic-test-194
+Brandon	B-PATIENT
+Vasquez	I-PATIENT
+has	O
+no	O
+bleeding	B-SYMPTOM
+gums	I-SYMPTOM
+and	O
+no	O
+tachycardia	B-SYMPTOM
+.	O
+
+# id = synthetic-test-195
+Harrison	B-PATIENT
+returned	O
+with	O
+worsening	O
+cold	B-SYMPTOM
+intolerance	I-SYMPTOM
+despite	O
+haloperidol	B-MEDICATION
+.	O
+
+# id = synthetic-test-196
+Treatment	O
+with	O
+colchicine	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+ulcerative	B-DISEASE
+colitis	I-DISEASE
+.	O
+
+# id = synthetic-test-197
+A	O
+sibling	O
+of	O
+Mary	B-PATIENT
+Bennett	I-PATIENT
+has	O
+cataract	B-DISEASE
+.	O
+
+# id = synthetic-test-198
+We	O
+gave	O
+Angela	B-PATIENT
+Morales	I-PATIENT
+25	B-DOSAGE
+mg	I-DOSAGE
+of	O
+losartan	B-MEDICATION
+intravenously	O
+.	O
+
+# id = synthetic-test-199
+Kim	B-PATIENT
+Larsen	I-PATIENT
+took	O
+5	B-DOSAGE
+mg	I-DOSAGE
+of	O
+warfarin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-200
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Jackson	B-PATIENT
+Rana	I-PATIENT
+for	O
+preeclampsia	B-DISEASE
+and	O
+reduced	O
+Diclofenac	B-MEDICATION
+to	O
+8	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-201
+Harold	B-PATIENT
+Shaw	I-PATIENT
+has	O
+no	O
+numbness	B-SYMPTOM
+and	O
+no	O
+chills	B-SYMPTOM
+.	O
+
+# id = synthetic-test-202
+Harold	B-PATIENT
+Batta	I-PATIENT
+took	O
+2	B-DOSAGE
+g	I-DOSAGE
+of	O
+magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-203
+Diagnosis	O
+today	O
+:	O
+systemic	B-DISEASE
+lupus	I-DISEASE
+erythematosus	I-DISEASE
+.	O
+Prescription	O
+:	O
+Lorazepam	B-MEDICATION
+2	B-DOSAGE
+mg	I-DOSAGE
+weekly	O
+for	O
+a	O
+month	O
+.	O
+
+# id = synthetic-test-204
+Ethan	B-PATIENT
+Reilly	I-PATIENT
+returned	O
+with	O
+worsening	O
+cough	B-SYMPTOM
+despite	O
+propranolol	B-MEDICATION
+.	O
+
+# id = synthetic-test-205
+Absence	O
+of	O
+sinusitis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-206
+Stacy	B-PATIENT
+Figueroa	I-PATIENT
+has	O
+no	O
+swelling	B-SYMPTOM
+and	O
+no	O
+tingling	B-SYMPTOM
+.	O
+
+# id = synthetic-test-207
+Diagnosis	O
+today	O
+:	O
+schizophrenia	B-DISEASE
+.	O
+Prescription	O
+:	O
+tamoxifen	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+every	O
+8	O
+hours	O
+for	O
+a	O
+month	O
+.	O
+
+# id = synthetic-test-208
+Upadhriti	B-PATIENT
+Merchant	I-PATIENT
+has	O
+no	O
+dyspnea	B-SYMPTOM
+and	O
+no	O
+ear	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-209
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Justin	B-PATIENT
+Gomez	I-PATIENT
+for	O
+osteoporosis	B-DISEASE
+and	O
+reduced	O
+propranolol	B-MEDICATION
+to	O
+850	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-210
+Neelima	B-PATIENT
+Thakkar	I-PATIENT
+returned	O
+with	O
+worsening	O
+malaise	B-SYMPTOM
+despite	O
+lithium	B-MEDICATION
+.	O
+
+# id = synthetic-test-211
+Treatment	O
+with	O
+ivermectin	B-MEDICATION
+12	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+migraine	B-DISEASE
+.	O
+
+# id = synthetic-test-212
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Joe	B-PATIENT
+Shepherd	I-PATIENT
+for	O
+COPD	B-DISEASE
+and	O
+reduced	O
+lorazepam	B-MEDICATION
+to	O
+875	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-213
+Diagnosis	O
+today	O
+:	O
+atrial	B-DISEASE
+fibrillation	I-DISEASE
+.	O
+Prescription	O
+:	O
+Escitalopram	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+every	O
+6	O
+hours	O
+for	O
+10	O
+days	O
+.	O
+
+# id = synthetic-test-214
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Green	B-PATIENT
+for	O
+peptic	B-DISEASE
+ulcer	I-DISEASE
+disease	I-DISEASE
+and	O
+reduced	O
+sildenafil	B-MEDICATION
+to	O
+625	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-215
+Symptoms	O
+included	O
+pallor	B-SYMPTOM
+,	O
+hemoptysis	B-SYMPTOM
+and	O
+mild	O
+muscle	B-SYMPTOM
+aches	I-SYMPTOM
+.	O
+
+# id = synthetic-test-216
+Jeffrey	B-PATIENT
+Collins	I-PATIENT
+took	O
+200	B-DOSAGE
+mcg	I-DOSAGE
+of	O
+budesonide	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-217
+Treatment	O
+with	O
+magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+2	B-DOSAGE
+g	I-DOSAGE
+was	O
+started	O
+for	O
+Addison's	B-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-218
+Medication	O
+list	O
+for	O
+Blake	B-PATIENT
+Bryan	I-PATIENT
+:	O
+hydrocortisone	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+,	O
+gabapentin	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-219
+Concern	O
+for	O
+sickle	B-DISEASE
+cell	I-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-220
+Treatment	O
+with	O
+Cetirizine	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+Parkinson's	B-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-221
+Symptoms	O
+included	O
+edema	B-SYMPTOM
+,	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+mild	O
+pallor	B-SYMPTOM
+.	O
+
+# id = synthetic-test-222
+A	O
+sibling	O
+of	O
+Flores	B-PATIENT
+has	O
+COVID	B-DISEASE
+-	I-DISEASE
+19	I-DISEASE
+.	O
+
+# id = synthetic-test-223
+Rebecca	B-PATIENT
+Rogers	I-PATIENT
+took	O
+0.25	B-DOSAGE
+mg	I-DOSAGE
+of	O
+digoxin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-224
+Treatment	O
+with	O
+Methotrexate	B-MEDICATION
+7.5	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+multiple	B-DISEASE
+sclerosis	I-DISEASE
+.	O
+
+# id = synthetic-test-225
+A	O
+sibling	O
+of	O
+Alexander	B-PATIENT
+has	O
+generalized	B-DISEASE
+anxiety	I-DISEASE
+disorder	I-DISEASE
+.	O
+
+# id = synthetic-test-226
+Medication	O
+list	O
+for	O
+Shannon	B-PATIENT
+:	O
+Carbamazepine	B-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+,	O
+albuterol	B-MEDICATION
+2.5	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-227
+Concern	O
+for	O
+COPD	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-228
+Diagnosis	O
+today	O
+:	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+.	O
+Prescription	O
+:	O
+colchicine	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+10	O
+days	O
+.	O
+
+# id = synthetic-test-229
+Diagnosis	O
+today	O
+:	O
+HIV	B-DISEASE
+infection	I-DISEASE
+.	O
+Prescription	O
+:	O
+omeprazole	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+three	O
+times	O
+daily	O
+for	O
+a	O
+month	O
+.	O
+
+# id = synthetic-test-230
+Symptoms	O
+included	O
+back	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+dry	B-SYMPTOM
+cough	I-SYMPTOM
+and	O
+mild	O
+chills	B-SYMPTOM
+.	O
+
+# id = synthetic-test-231
+History	O
+notable	O
+for	O
+hepatitis	B-DISEASE
+C	I-DISEASE
+;	O
+currently	O
+on	O
+Doxorubicin	B-MEDICATION
+.	O
+
+# id = synthetic-test-232
+Symptoms	O
+included	O
+tachycardia	B-SYMPTOM
+,	O
+dyspnea	B-SYMPTOM
+and	O
+mild	O
+night	B-SYMPTOM
+sweats	I-SYMPTOM
+.	O
+
+# id = synthetic-test-233
+Shirley	B-PATIENT
+Mccall	I-PATIENT
+returned	O
+with	O
+worsening	O
+tremor	B-SYMPTOM
+despite	O
+lisinopril	B-MEDICATION
+.	O
+
+# id = synthetic-test-234
+Suspected	O
+breast	B-DISEASE
+cancer	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+epilepsy	B-DISEASE
+.	O
+
+# id = synthetic-test-235
+Treatment	O
+with	O
+losartan	B-MEDICATION
+25	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+congestive	B-DISEASE
+heart	I-DISEASE
+failure	I-DISEASE
+.	O
+
+# id = synthetic-test-236
+Moore	B-PATIENT
+took	O
+50	B-DOSAGE
+mg	I-DOSAGE
+of	O
+sumatriptan	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-237
+Vincent	B-PATIENT
+Porter	I-PATIENT
+returned	O
+with	O
+worsening	O
+pruritus	B-SYMPTOM
+despite	O
+Pregabalin	B-MEDICATION
+.	O
+
+# id = synthetic-test-238
+Treatment	O
+with	O
+acetaminophen	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+was	O
+started	O
+for	O
+gastroesophageal	B-DISEASE
+reflux	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-239
+Emily	B-PATIENT
+Gola	I-PATIENT
+Castillo	I-PATIENT
+took	O
+5000	B-DOSAGE
+units	I-DOSAGE
+of	O
+heparin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-240
+Xiti	B-PATIENT
+Brown	I-PATIENT
+took	O
+20	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Tamoxifen	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-241
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Williams	B-PATIENT
+for	O
+tuberculosis	B-DISEASE
+and	O
+reduced	O
+acyclovir	B-MEDICATION
+to	O
+100	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-242
+A	O
+sibling	O
+of	O
+Tiffany	B-PATIENT
+Williams	I-PATIENT
+Jones	I-PATIENT
+has	O
+sinusitis	B-DISEASE
+.	O
+
+# id = synthetic-test-243
+History	O
+notable	O
+for	O
+stroke	B-DISEASE
+;	O
+currently	O
+on	O
+tramadol	B-MEDICATION
+.	O
+
+# id = synthetic-test-244
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Pandya	B-PATIENT
+for	O
+psoriasis	B-DISEASE
+and	O
+reduced	O
+Tacrolimus	B-MEDICATION
+to	O
+100	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-245
+Diagnosis	O
+today	O
+:	O
+myocardial	B-DISEASE
+infarction	I-DISEASE
+.	O
+Prescription	O
+:	O
+methylprednisolone	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+once	O
+daily	O
+for	O
+a	O
+month	O
+.	O
+
+# id = synthetic-test-246
+Farhan	B-PATIENT
+Solomon	I-PATIENT
+Shepard	I-PATIENT
+has	O
+no	O
+bruising	B-SYMPTOM
+and	O
+no	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+appetite	I-SYMPTOM
+.	O
+
+# id = synthetic-test-247
+History	O
+notable	O
+for	O
+sinusitis	B-DISEASE
+;	O
+currently	O
+on	O
+apixaban	B-MEDICATION
+.	O
+
+# id = synthetic-test-248
+We	O
+gave	O
+Michael	B-PATIENT
+Hogan	I-PATIENT
+Gonzales	I-PATIENT
+1	B-DOSAGE
+mg	I-DOSAGE
+of	O
+lorazepam	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-249
+Dustin	B-PATIENT
+Brown	I-PATIENT
+took	O
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+allopurinol	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-250
+A	O
+sibling	O
+of	O
+Megan	B-PATIENT
+Keer	I-PATIENT
+has	O
+sickle	B-DISEASE
+cell	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-251
+Absence	O
+of	O
+cholecystitis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-252
+History	O
+notable	O
+for	O
+Alzheimer's	B-DISEASE
+disease	I-DISEASE
+;	O
+currently	O
+on	O
+dexamethasone	B-MEDICATION
+.	O
+
+# id = synthetic-test-253
+Diagnosis	O
+today	O
+:	O
+melanoma	B-DISEASE
+.	O
+Prescription	O
+:	O
+Rifampicin	B-MEDICATION
+600	B-DOSAGE
+mg	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+two	O
+weeks	O
+.	O
+
+# id = synthetic-test-254
+Diagnosis	O
+today	O
+:	O
+pneumonia	B-DISEASE
+.	O
+Prescription	O
+:	O
+Azithromycin	B-MEDICATION
+250	B-DOSAGE
+mg	I-DOSAGE
+every	O
+morning	O
+for	O
+six	O
+weeks	O
+.	O
+
+# id = synthetic-test-255
+Mukherjee	B-PATIENT
+took	O
+875	B-DOSAGE
+mg	I-DOSAGE
+of	O
+amoxicillin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-256
+Deepa	B-PATIENT
+Hudson	I-PATIENT
+Gala	I-PATIENT
+has	O
+no	O
+hemoptysis	B-SYMPTOM
+and	O
+no	O
+leg	B-SYMPTOM
+swelling	I-SYMPTOM
+.	O
+
+# id = synthetic-test-257
+Nadkarni	B-PATIENT
+has	O
+no	O
+seizures	B-SYMPTOM
+and	O
+no	O
+malaise	B-SYMPTOM
+.	O
+
+# id = synthetic-test-258
+History	O
+notable	O
+for	O
+endometriosis	B-DISEASE
+;	O
+currently	O
+on	O
+digoxin	B-MEDICATION
+.	O
+
+# id = synthetic-test-259
+Treatment	O
+with	O
+clopidogrel	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+myocardial	B-DISEASE
+infarction	I-DISEASE
+.	O
+
+# id = synthetic-test-260
+Steven	B-PATIENT
+Wells	I-PATIENT
+returned	O
+with	O
+worsening	O
+polydipsia	B-SYMPTOM
+despite	O
+heparin	B-MEDICATION
+.	O
+
+# id = synthetic-test-261
+Kimberly	B-PATIENT
+Martinez	I-PATIENT
+has	O
+no	O
+constipation	B-SYMPTOM
+and	O
+no	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-262
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Ram	B-PATIENT
+for	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+and	O
+reduced	O
+acetaminophen	B-MEDICATION
+to	O
+8	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-263
+Absence	O
+of	O
+hepatitis	B-DISEASE
+B	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-264
+Absence	O
+of	O
+lung	B-DISEASE
+cancer	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-265
+Suspected	O
+pneumonia	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+hypothyroidism	B-DISEASE
+.	O
+
+# id = synthetic-test-266
+We	O
+gave	O
+Brittney	B-PATIENT
+Wilson	I-PATIENT
+75	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Diclofenac	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-267
+Suspected	O
+nephrotic	B-DISEASE
+syndrome	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+type	B-DISEASE
+2	I-DISEASE
+diabetes	I-DISEASE
+mellitus	I-DISEASE
+.	O
+
+# id = synthetic-test-268
+Absence	O
+of	O
+atrial	B-DISEASE
+fibrillation	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-269
+Travis	B-PATIENT
+Wiley	I-PATIENT
+returned	O
+with	O
+worsening	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+despite	O
+ceftriaxone	B-MEDICATION
+.	O
+
+# id = synthetic-test-270
+We	O
+gave	O
+Vamakshi	B-PATIENT
+Sanchez	I-PATIENT
+1	B-DOSAGE
+g	I-DOSAGE
+of	O
+acetaminophen	B-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-271
+Schwartz	B-PATIENT
+took	O
+12	B-DOSAGE
+mg	I-DOSAGE
+of	O
+ivermectin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-272
+Gayathri	B-PATIENT
+Scott	I-PATIENT
+Bennett	I-PATIENT
+took	O
+15	B-DOSAGE
+mg	I-DOSAGE
+/	I-DOSAGE
+kg	I-DOSAGE
+of	O
+Vancomycin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-273
+Symptoms	O
+included	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+,	O
+ear	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+mild	O
+high	B-SYMPTOM
+-	I-SYMPTOM
+grade	I-SYMPTOM
+fever	I-SYMPTOM
+.	O
+
+# id = synthetic-test-274
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Colleen	B-PATIENT
+Miller	I-PATIENT
+for	O
+polycystic	B-DISEASE
+ovary	I-DISEASE
+syndrome	I-DISEASE
+and	O
+reduced	O
+metformin	B-MEDICATION
+to	O
+50	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-275
+Medication	O
+list	O
+for	O
+Riya	B-PATIENT
+Dennis	I-PATIENT
+:	O
+Amlodipine	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+,	O
+azithromycin	B-MEDICATION
+250	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-276
+Suspected	O
+pulmonary	B-DISEASE
+embolism	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+herpes	B-DISEASE
+zoster	I-DISEASE
+.	O
+
+# id = synthetic-test-277
+Medication	O
+list	O
+for	O
+Mary	B-PATIENT
+Borah	I-PATIENT
+:	O
+cisplatin	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+/	I-DOSAGE
+m	I-DOSAGE
+2	I-DOSAGE
+,	O
+imatinib	B-MEDICATION
+400	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-278
+Treatment	O
+with	O
+Folic	B-MEDICATION
+acid	I-MEDICATION
+1	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+rheumatoid	B-DISEASE
+arthritis	I-DISEASE
+.	O
+
+# id = synthetic-test-279
+Magar	B-PATIENT
+,	O
+64	O
+,	O
+came	O
+in	O
+with	O
+weight	B-SYMPTOM
+gain	I-SYMPTOM
+after	O
+two	O
+weeks	O
+of	O
+numbness	B-SYMPTOM
+.	O
+
+# id = synthetic-test-280
+Urvi	B-PATIENT
+Garcia	I-PATIENT
+Reilly	I-PATIENT
+returned	O
+with	O
+worsening	O
+productive	B-SYMPTOM
+cough	I-SYMPTOM
+despite	O
+ondansetron	B-MEDICATION
+.	O
+
+# id = synthetic-test-281
+Lucky	B-PATIENT
+D	I-PATIENT
+’	I-PATIENT
+Alia	I-PATIENT
+Tailor	I-PATIENT
+returned	O
+with	O
+worsening	O
+fatigue	B-SYMPTOM
+despite	O
+Montelukast	B-MEDICATION
+.	O
+
+# id = synthetic-test-282
+Absence	O
+of	O
+osteoarthritis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-283
+Symptoms	O
+included	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+,	O
+fever	B-SYMPTOM
+and	O
+mild	O
+palpitations	B-SYMPTOM
+.	O
+
+# id = synthetic-test-284
+History	O
+notable	O
+for	O
+anaphylaxis	B-DISEASE
+;	O
+currently	O
+on	O
+pregabalin	B-MEDICATION
+.	O
+
+# id = synthetic-test-285
+We	O
+gave	O
+Figueroa	B-PATIENT
+12.5	B-DOSAGE
+mg	I-DOSAGE
+of	O
+hydrochlorothiazide	B-MEDICATION
+orally	O
+.	O
+
+# id = synthetic-test-286
+We	O
+gave	O
+Alan	B-PATIENT
+Ramakrishnan	I-PATIENT
+800	B-DOSAGE
+mg	I-DOSAGE
+of	O
+acyclovir	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-287
+Treatment	O
+with	O
+Nitroglycerin	B-MEDICATION
+0.4	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+gastroesophageal	B-DISEASE
+reflux	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-288
+Treatment	O
+with	O
+levothyroxine	B-MEDICATION
+25	B-DOSAGE
+mcg	I-DOSAGE
+was	O
+started	O
+for	O
+myocardial	B-DISEASE
+infarction	I-DISEASE
+.	O
+
+# id = synthetic-test-289
+History	O
+notable	O
+for	O
+liver	B-DISEASE
+cirrhosis	I-DISEASE
+;	O
+currently	O
+on	O
+cetirizine	B-MEDICATION
+.	O
+
+# id = synthetic-test-290
+We	O
+gave	O
+Cook	B-PATIENT
+150	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Amiodarone	B-MEDICATION
+orally	O
+.	O
+
+# id = synthetic-test-291
+Krisha	B-PATIENT
+Taylor	I-PATIENT
+has	O
+no	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+and	O
+no	O
+high	B-SYMPTOM
+-	I-SYMPTOM
+grade	I-SYMPTOM
+fever	I-SYMPTOM
+.	O
+
+# id = synthetic-test-292
+History	O
+notable	O
+for	O
+malaria	B-DISEASE
+;	O
+currently	O
+on	O
+metformin	B-MEDICATION
+.	O
+
+# id = synthetic-test-293
+Yolanda	B-PATIENT
+Mitchell	I-PATIENT
+took	O
+2	B-DOSAGE
+mg	I-DOSAGE
+of	O
+warfarin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-294
+Medication	O
+list	O
+for	O
+Wong	B-PATIENT
+:	O
+haloperidol	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+,	O
+quetiapine	B-MEDICATION
+25	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-295
+We	O
+gave	O
+Timothy	B-PATIENT
+Aurora	I-PATIENT
+Williams	I-PATIENT
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+furosemide	B-MEDICATION
+orally	O
+.	O
+
+# id = synthetic-test-296
+History	O
+notable	O
+for	O
+hypertension	B-DISEASE
+;	O
+currently	O
+on	O
+dexamethasone	B-MEDICATION
+.	O
+
+# id = synthetic-test-297
+Symptoms	O
+included	O
+severe	B-SYMPTOM
+headache	I-SYMPTOM
+,	O
+weakness	B-SYMPTOM
+and	O
+mild	O
+headache	B-SYMPTOM
+.	O
+
+# id = synthetic-test-298
+Concern	O
+for	O
+congestive	B-DISEASE
+heart	I-DISEASE
+failure	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-299
+Concern	O
+for	O
+coronary	B-DISEASE
+artery	I-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-300
+Jessica	B-PATIENT
+James	I-PATIENT
+returned	O
+with	O
+worsening	O
+fatigue	B-SYMPTOM
+despite	O
+metoprolol	B-MEDICATION
+.	O
+
+# id = synthetic-test-301
+Suspected	O
+stroke	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+thalassemia	B-DISEASE
+.	O
+
+# id = synthetic-test-302
+Concern	O
+for	O
+meningitis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-303
+Concern	O
+for	O
+typhoid	B-DISEASE
+fever	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-304
+Treatment	O
+with	O
+Levetiracetam	B-MEDICATION
+1000	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+hepatitis	B-DISEASE
+B	I-DISEASE
+.	O
+
+# id = synthetic-test-305
+Whitney	B-PATIENT
+Shannon	I-PATIENT
+,	O
+34	O
+,	O
+came	O
+in	O
+with	O
+nausea	B-SYMPTOM
+after	O
+48	O
+hours	O
+of	O
+hematuria	B-SYMPTOM
+.	O
+
+# id = synthetic-test-306
+Abha	B-PATIENT
+Chanda	I-PATIENT
+Reed	I-PATIENT
+,	O
+52	O
+,	O
+came	O
+in	O
+with	O
+chills	B-SYMPTOM
+after	O
+one	O
+week	O
+of	O
+runny	B-SYMPTOM
+nose	I-SYMPTOM
+.	O
+
+# id = synthetic-test-307
+Shirley	B-PATIENT
+Montgomery	I-PATIENT
+returned	O
+with	O
+worsening	O
+blurred	B-SYMPTOM
+vision	I-SYMPTOM
+despite	O
+furosemide	B-MEDICATION
+.	O
+
+# id = synthetic-test-308
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Janet	B-PATIENT
+Moore	I-PATIENT
+Larson	I-PATIENT
+for	O
+encephalitis	B-DISEASE
+and	O
+reduced	O
+Ceftriaxone	B-MEDICATION
+to	O
+40	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-309
+A	O
+sibling	O
+of	O
+Douglas	B-PATIENT
+Mani	I-PATIENT
+has	O
+asthma	B-DISEASE
+.	O
+
+# id = synthetic-test-310
+Absence	O
+of	O
+multiple	B-DISEASE
+sclerosis	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-311
+Concern	O
+for	O
+sleep	B-DISEASE
+apnea	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-312
+Davis	B-PATIENT
+,	O
+63	O
+,	O
+came	O
+in	O
+with	O
+hemoptysis	B-SYMPTOM
+after	O
+a	O
+month	O
+of	O
+chills	B-SYMPTOM
+.	O
+
+# id = synthetic-test-313
+Concern	O
+for	O
+malaria	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-314
+Suspected	O
+gastroesophageal	B-DISEASE
+reflux	I-DISEASE
+disease	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+rheumatoid	B-DISEASE
+arthritis	I-DISEASE
+.	O
+
+# id = synthetic-test-315
+A	O
+sibling	O
+of	O
+Devansh	B-PATIENT
+Collins	I-PATIENT
+has	O
+anaphylaxis	B-DISEASE
+.	O
+
+# id = synthetic-test-316
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Benjamin	B-PATIENT
+Porter	I-PATIENT
+for	O
+stroke	B-DISEASE
+and	O
+reduced	O
+Metformin	B-MEDICATION
+to	O
+0.4	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-317
+History	O
+notable	O
+for	O
+systemic	B-DISEASE
+lupus	I-DISEASE
+erythematosus	I-DISEASE
+;	O
+currently	O
+on	O
+fluoxetine	B-MEDICATION
+.	O
+
+# id = synthetic-test-318
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Ryan	B-PATIENT
+Seshadri	I-PATIENT
+Serrano	I-PATIENT
+for	O
+cellulitis	B-DISEASE
+and	O
+reduced	O
+hydrochlorothiazide	B-MEDICATION
+to	O
+2	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-319
+Lydia	B-PATIENT
+Bhargava	I-PATIENT
+Owen	I-PATIENT
+has	O
+no	O
+pallor	B-SYMPTOM
+and	O
+no	O
+diarrhea	B-SYMPTOM
+.	O
+
+# id = synthetic-test-320
+Absence	O
+of	O
+tuberculosis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-321
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Patricia	B-PATIENT
+Carroll	I-PATIENT
+for	O
+irritable	B-DISEASE
+bowel	I-DISEASE
+syndrome	I-DISEASE
+and	O
+reduced	O
+cyclophosphamide	B-MEDICATION
+to	O
+500	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-322
+Medication	O
+list	O
+for	O
+Karen	B-PATIENT
+Kumer	I-PATIENT
+:	O
+fluconazole	B-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Valproate	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-323
+History	O
+notable	O
+for	O
+bronchitis	B-DISEASE
+;	O
+currently	O
+on	O
+Omeprazole	B-MEDICATION
+.	O
+
+# id = synthetic-test-324
+Stephanie	B-PATIENT
+Stafford	I-PATIENT
+returned	O
+with	O
+worsening	O
+shortness	B-SYMPTOM
+of	I-SYMPTOM
+breath	I-SYMPTOM
+despite	O
+methotrexate	B-MEDICATION
+.	O
+
+# id = synthetic-test-325
+Diagnosis	O
+today	O
+:	O
+osteoarthritis	B-DISEASE
+.	O
+Prescription	O
+:	O
+carbamazepine	B-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+3	O
+days	O
+.	O
+
+# id = synthetic-test-326
+History	O
+notable	O
+for	O
+hypothyroidism	B-DISEASE
+;	O
+currently	O
+on	O
+tamsulosin	B-MEDICATION
+.	O
+
+# id = synthetic-test-327
+Medication	O
+list	O
+for	O
+Timothy	B-PATIENT
+Dutt	I-PATIENT
+Smith	I-PATIENT
+:	O
+dexamethasone	B-MEDICATION
+4	B-DOSAGE
+mg	I-DOSAGE
+,	O
+paracetamol	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+.	O
+
+# id = synthetic-test-328
+Concern	O
+for	O
+heart	B-DISEASE
+failure	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-329
+Treatment	O
+with	O
+atorvastatin	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+encephalitis	B-DISEASE
+.	O
+
+# id = synthetic-test-330
+Concern	O
+for	O
+myocardial	B-DISEASE
+infarction	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-331
+Diagnosis	O
+today	O
+:	O
+meningitis	B-DISEASE
+.	O
+Prescription	O
+:	O
+Folic	B-MEDICATION
+acid	I-MEDICATION
+5	B-DOSAGE
+mg	I-DOSAGE
+at	O
+bedtime	O
+for	O
+six	O
+weeks	O
+.	O
+
+# id = synthetic-test-332
+Elizabeth	B-PATIENT
+Benton	I-PATIENT
+took	O
+0.4	B-DOSAGE
+mg	I-DOSAGE
+of	O
+tamsulosin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-333
+Suspected	O
+Graves	B-DISEASE
+'	I-DISEASE
+disease	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+herpes	B-DISEASE
+zoster	I-DISEASE
+.	O
+
+# id = synthetic-test-334
+Treatment	O
+with	O
+morphine	B-MEDICATION
+2	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+psoriasis	B-DISEASE
+.	O
+
+# id = synthetic-test-335
+We	O
+gave	O
+Paul	B-PATIENT
+Anderson	I-PATIENT
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+montelukast	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-336
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Tiffany	B-PATIENT
+Williams	I-PATIENT
+for	O
+meningitis	B-DISEASE
+and	O
+reduced	O
+quetiapine	B-MEDICATION
+to	O
+20	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-337
+Diagnosis	O
+today	O
+:	O
+COPD	B-DISEASE
+.	O
+Prescription	O
+:	O
+Colchicine	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+three	O
+times	O
+daily	O
+for	O
+a	O
+month	O
+.	O
+
+# id = synthetic-test-338
+Bryan	B-PATIENT
+Anthony	I-PATIENT
+returned	O
+with	O
+worsening	O
+numbness	B-SYMPTOM
+despite	O
+levetiracetam	B-MEDICATION
+.	O
+
+# id = synthetic-test-339
+Ashley	B-PATIENT
+Bailey	I-PATIENT
+returned	O
+with	O
+worsening	O
+myalgia	B-SYMPTOM
+despite	O
+amoxicillin	B-MEDICATION
+.	O
+
+# id = synthetic-test-340
+Treatment	O
+with	O
+insulin	B-MEDICATION
+glargine	I-MEDICATION
+10	B-DOSAGE
+units	I-DOSAGE
+was	O
+started	O
+for	O
+leukemia	B-DISEASE
+.	O
+
+# id = synthetic-test-341
+Concern	O
+for	O
+type	B-DISEASE
+2	I-DISEASE
+diabetes	I-DISEASE
+mellitus	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-342
+Concern	O
+for	O
+acute	B-DISEASE
+kidney	I-DISEASE
+injury	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-343
+Xalak	B-PATIENT
+Patton	I-PATIENT
+took	O
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+phenytoin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-344
+Ford	B-PATIENT
+returned	O
+with	O
+worsening	O
+confusion	B-SYMPTOM
+despite	O
+Amitriptyline	B-MEDICATION
+.	O
+
+# id = synthetic-test-345
+Medication	O
+list	O
+for	O
+Price	B-PATIENT
+:	O
+doxorubicin	B-MEDICATION
+60	B-DOSAGE
+mg	I-DOSAGE
+/	I-DOSAGE
+m	I-DOSAGE
+2	I-DOSAGE
+,	O
+Pantoprazole	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-346
+Kimberly	B-PATIENT
+Holmes	I-PATIENT
+has	O
+no	O
+hematuria	B-SYMPTOM
+and	O
+no	O
+fatigue	B-SYMPTOM
+.	O
+
+# id = synthetic-test-347
+Thomas	B-PATIENT
+took	O
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Fluoxetine	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-348
+Brittney	B-PATIENT
+Srivastava	I-PATIENT
+,	O
+35	O
+,	O
+came	O
+in	O
+with	O
+bloating	B-SYMPTOM
+after	O
+two	O
+weeks	O
+of	O
+cough	B-SYMPTOM
+.	O
+
+# id = synthetic-test-349
+History	O
+notable	O
+for	O
+benign	B-DISEASE
+prostatic	I-DISEASE
+hyperplasia	I-DISEASE
+;	O
+currently	O
+on	O
+clopidogrel	B-MEDICATION
+.	O
+
+# id = synthetic-test-350
+We	O
+gave	O
+Schwartz	B-PATIENT
+500	B-DOSAGE
+mg	I-DOSAGE
+of	O
+levetiracetam	B-MEDICATION
+orally	O
+.	O
+
+# id = synthetic-test-351
+Diagnosis	O
+today	O
+:	O
+Addison's	B-DISEASE
+disease	I-DISEASE
+.	O
+Prescription	O
+:	O
+Hydrochlorothiazide	B-MEDICATION
+12.5	B-DOSAGE
+mg	I-DOSAGE
+at	O
+bedtime	O
+for	O
+six	O
+weeks	O
+.	O
+
+# id = synthetic-test-352
+Wright	B-PATIENT
+,	O
+43	O
+,	O
+came	O
+in	O
+with	O
+frequent	B-SYMPTOM
+urination	I-SYMPTOM
+after	O
+48	O
+hours	O
+of	O
+nausea	B-SYMPTOM
+.	O
+
+# id = synthetic-test-353
+Suspected	O
+preeclampsia	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+malaria	B-DISEASE
+.	O
+
+# id = synthetic-test-354
+Concern	O
+for	O
+melanoma	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-355
+Diagnosis	O
+today	O
+:	O
+celiac	B-DISEASE
+disease	I-DISEASE
+.	O
+Prescription	O
+:	O
+remdesivir	B-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+every	O
+12	O
+hours	O
+for	O
+two	O
+weeks	O
+.	O
+
+# id = synthetic-test-356
+Medication	O
+list	O
+for	O
+Scott	B-PATIENT
+:	O
+Potassium	B-MEDICATION
+chloride	I-MEDICATION
+20	B-DOSAGE
+mEq	I-DOSAGE
+,	O
+quetiapine	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-357
+Medication	O
+list	O
+for	O
+Wishi	B-PATIENT
+Wood	I-PATIENT
+:	O
+amitriptyline	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+,	O
+aspirin	B-MEDICATION
+325	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-358
+Treatment	O
+with	O
+methylprednisolone	B-MEDICATION
+125	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+psoriasis	B-DISEASE
+.	O
+
+# id = synthetic-test-359
+We	O
+gave	O
+Caleb	B-PATIENT
+Andersen	I-PATIENT
+0.25	B-DOSAGE
+mg	I-DOSAGE
+of	O
+digoxin	B-MEDICATION
+by	O
+mouth	O
+.	O
+
+# id = synthetic-test-360
+Christopher	B-PATIENT
+Smith	I-PATIENT
+Smith	I-PATIENT
+,	O
+72	O
+,	O
+came	O
+in	O
+with	O
+edema	B-SYMPTOM
+after	O
+10	O
+days	O
+of	O
+joint	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-361
+Symptoms	O
+included	O
+fever	B-SYMPTOM
+,	O
+photophobia	B-SYMPTOM
+and	O
+mild	O
+numbness	B-SYMPTOM
+.	O
+
+# id = synthetic-test-362
+Michael	B-PATIENT
+Barrett	I-PATIENT
+returned	O
+with	O
+worsening	O
+bloating	B-SYMPTOM
+despite	O
+amlodipine	B-MEDICATION
+.	O
+
+# id = synthetic-test-363
+Medication	O
+list	O
+for	O
+Xiti	B-PATIENT
+Cook	I-PATIENT
+Smith	I-PATIENT
+:	O
+atorvastatin	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+,	O
+apixaban	B-MEDICATION
+5	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-364
+Diagnosis	O
+today	O
+:	O
+hyperthyroidism	B-DISEASE
+.	O
+Prescription	O
+:	O
+diclofenac	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+as	O
+needed	O
+for	O
+3	O
+days	O
+.	O
+
+# id = synthetic-test-365
+Treatment	O
+with	O
+levothyroxine	B-MEDICATION
+25	B-DOSAGE
+mcg	I-DOSAGE
+was	O
+started	O
+for	O
+pharyngitis	B-DISEASE
+.	O
+
+# id = synthetic-test-366
+Concern	O
+for	O
+Alzheimer's	B-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-367
+David	B-PATIENT
+Som	I-PATIENT
+took	O
+150	B-DOSAGE
+mg	I-DOSAGE
+of	O
+pregabalin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-368
+Treatment	O
+with	O
+Magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+4	B-DOSAGE
+g	I-DOSAGE
+was	O
+started	O
+for	O
+epilepsy	B-DISEASE
+.	O
+
+# id = synthetic-test-369
+Medication	O
+list	O
+for	O
+Elizabeth	B-PATIENT
+Wong	I-PATIENT
+:	O
+Lisinopril	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+,	O
+tamoxifen	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-370
+We	O
+gave	O
+Bumb	B-PATIENT
+500	B-DOSAGE
+mg	I-DOSAGE
+of	O
+paracetamol	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-371
+History	O
+notable	O
+for	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+;	O
+currently	O
+on	O
+lithium	B-MEDICATION
+.	O
+
+# id = synthetic-test-372
+Suspected	O
+endometriosis	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+acute	B-DISEASE
+pancreatitis	I-DISEASE
+.	O
+
+# id = synthetic-test-373
+A	O
+sibling	O
+of	O
+Noah	B-PATIENT
+Frazier	I-PATIENT
+has	O
+multiple	B-DISEASE
+sclerosis	I-DISEASE
+.	O
+
+# id = synthetic-test-374
+A	O
+sibling	O
+of	O
+Michael	B-PATIENT
+Shere	I-PATIENT
+has	O
+rheumatoid	B-DISEASE
+arthritis	I-DISEASE
+.	O
+
+# id = synthetic-test-375
+Paige	B-PATIENT
+Kata	I-PATIENT
+,	O
+52	O
+,	O
+came	O
+in	O
+with	O
+bleeding	B-SYMPTOM
+gums	I-SYMPTOM
+after	O
+48	O
+hours	O
+of	O
+swelling	B-SYMPTOM
+.	O
+
+# id = synthetic-test-376
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Gregory	B-PATIENT
+Montgomery	I-PATIENT
+Sen	I-PATIENT
+for	O
+osteomyelitis	B-DISEASE
+and	O
+reduced	O
+Propranolol	B-MEDICATION
+to	O
+100	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-377
+Diagnosis	O
+today	O
+:	O
+cataract	B-DISEASE
+.	O
+Prescription	O
+:	O
+ibuprofen	B-MEDICATION
+600	B-DOSAGE
+mg	I-DOSAGE
+every	O
+morning	O
+for	O
+10	O
+days	O
+.	O
+
+# id = synthetic-test-378
+Suspected	O
+anaphylaxis	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+pneumonia	B-DISEASE
+.	O
+
+# id = synthetic-test-379
+A	O
+sibling	O
+of	O
+Aadhya	B-PATIENT
+Rivera	I-PATIENT
+has	O
+myocardial	B-DISEASE
+infarction	I-DISEASE
+.	O
+
+# id = synthetic-test-380
+Janet	B-PATIENT
+Chad	I-PATIENT
+has	O
+no	O
+dry	B-SYMPTOM
+cough	I-SYMPTOM
+and	O
+no	O
+weakness	B-SYMPTOM
+.	O
+
+# id = synthetic-test-381
+Treatment	O
+with	O
+Diclofenac	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+colorectal	B-DISEASE
+cancer	I-DISEASE
+.	O
+
+# id = synthetic-test-382
+Andra	B-PATIENT
+returned	O
+with	O
+worsening	O
+ear	B-SYMPTOM
+pain	I-SYMPTOM
+despite	O
+tenofovir	B-MEDICATION
+.	O
+
+# id = synthetic-test-383
+Medication	O
+list	O
+for	O
+Daksh	B-PATIENT
+Rodgers	I-PATIENT
+:	O
+acyclovir	B-MEDICATION
+400	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Methylprednisolone	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+.	O
+
+# id = synthetic-test-384
+History	O
+notable	O
+for	O
+bipolar	B-DISEASE
+disorder	I-DISEASE
+;	O
+currently	O
+on	O
+amoxicillin	B-MEDICATION
+-	I-MEDICATION
+clavulanate	I-MEDICATION
+.	O
+
+# id = synthetic-test-385
+David	B-PATIENT
+Ryan	I-PATIENT
+,	O
+37	O
+,	O
+came	O
+in	O
+with	O
+myalgia	B-SYMPTOM
+after	O
+six	O
+weeks	O
+of	O
+vomiting	B-SYMPTOM
+.	O
+
+# id = synthetic-test-386
+Gauri	B-PATIENT
+Hawkins	I-PATIENT
+returned	O
+with	O
+worsening	O
+tingling	B-SYMPTOM
+despite	O
+Rifampicin	B-MEDICATION
+.	O
+
+# id = synthetic-test-387
+Caitlin	B-PATIENT
+Raghavan	I-PATIENT
+has	O
+no	O
+dyspnea	B-SYMPTOM
+and	O
+no	O
+abdominal	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-388
+Saraf	B-PATIENT
+returned	O
+with	O
+worsening	O
+diarrhea	B-SYMPTOM
+despite	O
+Diazepam	B-MEDICATION
+.	O
+
+# id = synthetic-test-389
+Larry	B-PATIENT
+Price	I-PATIENT
+took	O
+15	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Methotrexate	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-390
+Williams	B-PATIENT
+returned	O
+with	O
+worsening	O
+swelling	B-SYMPTOM
+despite	O
+insulin	B-MEDICATION
+glargine	I-MEDICATION
+.	O
+
+# id = synthetic-test-391
+A	O
+sibling	O
+of	O
+Idika	B-PATIENT
+Bhalla	I-PATIENT
+has	O
+hepatitis	B-DISEASE
+C	I-DISEASE
+.	O
+
+# id = synthetic-test-392
+A	O
+sibling	O
+of	O
+Underwood	B-PATIENT
+has	O
+anaphylaxis	B-DISEASE
+.	O
+
+# id = synthetic-test-393
+Chasmum	B-PATIENT
+Sehgal	I-PATIENT
+,	O
+33	O
+,	O
+came	O
+in	O
+with	O
+rash	B-SYMPTOM
+after	O
+48	O
+hours	O
+of	O
+palpitations	B-SYMPTOM
+.	O
+
+# id = synthetic-test-394
+Suspected	O
+sepsis	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+generalized	B-DISEASE
+anxiety	I-DISEASE
+disorder	I-DISEASE
+.	O
+
+# id = synthetic-test-395
+We	O
+gave	O
+Lauren	B-PATIENT
+Muni	I-PATIENT
+Pena	I-PATIENT
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+tenofovir	B-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-396
+History	O
+notable	O
+for	O
+sepsis	B-DISEASE
+;	O
+currently	O
+on	O
+Furosemide	B-MEDICATION
+.	O
+
+# id = synthetic-test-397
+Absence	O
+of	O
+dengue	B-DISEASE
+fever	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-398
+Fisher	B-PATIENT
+,	O
+81	O
+,	O
+came	O
+in	O
+with	O
+edema	B-SYMPTOM
+after	O
+two	O
+weeks	O
+of	O
+rash	B-SYMPTOM
+.	O
+
+# id = synthetic-test-399
+Azaan	B-PATIENT
+Durham	I-PATIENT
+has	O
+no	O
+cough	B-SYMPTOM
+and	O
+no	O
+nausea	B-SYMPTOM
+.	O
+
+# id = synthetic-test-400
+Gabrielle	B-PATIENT
+Espinoza	I-PATIENT
+has	O
+no	O
+bleeding	B-SYMPTOM
+gums	I-SYMPTOM
+and	O
+no	O
+rash	B-SYMPTOM
+.	O
+
+# id = synthetic-test-401
+History	O
+notable	O
+for	O
+sepsis	B-DISEASE
+;	O
+currently	O
+on	O
+Levetiracetam	B-MEDICATION
+.	O
+
+# id = synthetic-test-402
+We	O
+gave	O
+Leslie	B-PATIENT
+Sankar	I-PATIENT
+25	B-DOSAGE
+mg	I-DOSAGE
+of	O
+losartan	B-MEDICATION
+by	O
+mouth	O
+.	O
+
+# id = synthetic-test-403
+Lucas	B-PATIENT
+Barry	I-PATIENT
+Rajan	I-PATIENT
+took	O
+0.4	B-DOSAGE
+mg	I-DOSAGE
+of	O
+naloxone	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-404
+Aurora	B-PATIENT
+has	O
+no	O
+severe	B-SYMPTOM
+headache	I-SYMPTOM
+and	O
+no	O
+palpitations	B-SYMPTOM
+.	O
+
+# id = synthetic-test-405
+Cassidy	B-PATIENT
+Pall	I-PATIENT
+,	O
+35	O
+,	O
+came	O
+in	O
+with	O
+rash	B-SYMPTOM
+after	O
+10	O
+days	O
+of	O
+shortness	B-SYMPTOM
+of	I-SYMPTOM
+breath	I-SYMPTOM
+.	O
+
+# id = synthetic-test-406
+History	O
+notable	O
+for	O
+pharyngitis	B-DISEASE
+;	O
+currently	O
+on	O
+allopurinol	B-MEDICATION
+.	O
+
+# id = synthetic-test-407
+Treatment	O
+with	O
+sertraline	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+essential	B-DISEASE
+hypertension	I-DISEASE
+.	O
+
+# id = synthetic-test-408
+Absence	O
+of	O
+dengue	B-DISEASE
+fever	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-409
+Stafford	B-PATIENT
+took	O
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Gabapentin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-410
+Suspected	O
+lymphoma	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+lymphoma	B-DISEASE
+.	O
+
+# id = synthetic-test-411
+Alexis	B-PATIENT
+Phillips	I-PATIENT
+Rama	I-PATIENT
+,	O
+52	O
+,	O
+came	O
+in	O
+with	O
+weight	B-SYMPTOM
+gain	I-SYMPTOM
+after	O
+two	O
+weeks	O
+of	O
+bleeding	B-SYMPTOM
+gums	I-SYMPTOM
+.	O
+
+# id = synthetic-test-412
+History	O
+notable	O
+for	O
+encephalitis	B-DISEASE
+;	O
+currently	O
+on	O
+remdesivir	B-MEDICATION
+.	O
+
+# id = synthetic-test-413
+A	O
+sibling	O
+of	O
+Jacqueline	B-PATIENT
+Caldwell	I-PATIENT
+has	O
+major	B-DISEASE
+depressive	I-DISEASE
+disorder	I-DISEASE
+.	O
+
+# id = synthetic-test-414
+Matthew	B-PATIENT
+Bailey	I-PATIENT
+has	O
+no	O
+syncope	B-SYMPTOM
+and	O
+no	O
+constipation	B-SYMPTOM
+.	O
+
+# id = synthetic-test-415
+Brian	B-PATIENT
+Jackson	I-PATIENT
+,	O
+76	O
+,	O
+came	O
+in	O
+with	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+after	O
+six	O
+weeks	O
+of	O
+hemoptysis	B-SYMPTOM
+.	O
+
+# id = synthetic-test-416
+Suspected	O
+hyperlipidemia	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+preeclampsia	B-DISEASE
+.	O
+
+# id = synthetic-test-417
+Michelle	B-PATIENT
+Daniel	I-PATIENT
+Rodriguez	I-PATIENT
+took	O
+1	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Tacrolimus	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-418
+Zarna	B-PATIENT
+Agate	I-PATIENT
+Price	I-PATIENT
+has	O
+no	O
+chills	B-SYMPTOM
+and	O
+no	O
+blurred	B-SYMPTOM
+vision	I-SYMPTOM
+.	O
+
+# id = synthetic-test-419
+We	O
+gave	O
+Mary	B-PATIENT
+Holmes	I-PATIENT
+Thomas	I-PATIENT
+25	B-DOSAGE
+mg	I-DOSAGE
+of	O
+spironolactone	B-MEDICATION
+by	O
+mouth	O
+.	O
+
+# id = synthetic-test-420
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Wright	B-PATIENT
+for	O
+ulcerative	B-DISEASE
+colitis	I-DISEASE
+and	O
+reduced	O
+valproate	B-MEDICATION
+to	O
+4	B-DOSAGE
+g	I-DOSAGE
+.	O
+
+# id = synthetic-test-421
+Absence	O
+of	O
+Graves	B-DISEASE
+'	I-DISEASE
+disease	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-422
+Symptoms	O
+included	O
+pruritus	B-SYMPTOM
+,	O
+malaise	B-SYMPTOM
+and	O
+mild	O
+sore	B-SYMPTOM
+throat	I-SYMPTOM
+.	O
+
+# id = synthetic-test-423
+A	O
+sibling	O
+of	O
+Valerie	B-PATIENT
+Watson	I-PATIENT
+has	O
+hypertension	B-DISEASE
+.	O
+
+# id = synthetic-test-424
+Medication	O
+list	O
+for	O
+Barbara	B-PATIENT
+Cook	I-PATIENT
+:	O
+Metronidazole	B-MEDICATION
+400	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Doxycycline	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-425
+History	O
+notable	O
+for	O
+celiac	B-DISEASE
+disease	I-DISEASE
+;	O
+currently	O
+on	O
+Olanzapine	B-MEDICATION
+.	O
+
+# id = synthetic-test-426
+Treatment	O
+with	O
+vitamin	B-MEDICATION
+D	I-MEDICATION
+1000	B-DOSAGE
+IU	I-DOSAGE
+was	O
+started	O
+for	O
+epilepsy	B-DISEASE
+.	O
+
+# id = synthetic-test-427
+Absence	O
+of	O
+Graves	B-DISEASE
+'	I-DISEASE
+disease	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-428
+Mark	B-PATIENT
+Dhawan	I-PATIENT
+has	O
+no	O
+weight	B-SYMPTOM
+loss	I-SYMPTOM
+and	O
+no	O
+fever	B-SYMPTOM
+.	O
+
+# id = synthetic-test-429
+We	O
+gave	O
+Patricia	B-PATIENT
+Taylor	I-PATIENT
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Simvastatin	B-MEDICATION
+intravenously	O
+.	O
+
+# id = synthetic-test-430
+David	B-PATIENT
+Durham	I-PATIENT
+Wu	I-PATIENT
+has	O
+no	O
+anxiety	B-SYMPTOM
+and	O
+no	O
+runny	B-SYMPTOM
+nose	I-SYMPTOM
+.	O
+
+# id = synthetic-test-431
+We	O
+gave	O
+Corey	B-PATIENT
+Krishnamurthy	I-PATIENT
+0.5	B-DOSAGE
+mg	I-DOSAGE
+of	O
+lorazepam	B-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-432
+History	O
+notable	O
+for	O
+Alzheimer's	B-DISEASE
+disease	I-DISEASE
+;	O
+currently	O
+on	O
+atorvastatin	B-MEDICATION
+.	O
+
+# id = synthetic-test-433
+Gabrielle	B-PATIENT
+Cooper	I-PATIENT
+took	O
+2	B-DOSAGE
+g	I-DOSAGE
+of	O
+ceftriaxone	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-434
+Rojas	B-PATIENT
+has	O
+no	O
+dizziness	B-SYMPTOM
+and	O
+no	O
+sore	B-SYMPTOM
+throat	I-SYMPTOM
+.	O
+
+# id = synthetic-test-435
+Zaid	B-PATIENT
+Kelley	I-PATIENT
+took	O
+100	B-DOSAGE
+mg	I-DOSAGE
+of	O
+doxycycline	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-436
+We	O
+gave	O
+Leslie	B-PATIENT
+Tara	I-PATIENT
+Vala	I-PATIENT
+875	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Amoxicillin	B-MEDICATION
+-	I-MEDICATION
+clavulanate	I-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-437
+Concern	O
+for	O
+thalassemia	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-438
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Parsons	B-PATIENT
+for	O
+gout	B-DISEASE
+and	O
+reduced	O
+cisplatin	B-MEDICATION
+to	O
+200	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-439
+Symptoms	O
+included	O
+high	B-SYMPTOM
+-	I-SYMPTOM
+grade	I-SYMPTOM
+fever	I-SYMPTOM
+,	O
+headache	B-SYMPTOM
+and	O
+mild	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-440
+Diagnosis	O
+today	O
+:	O
+bronchitis	B-DISEASE
+.	O
+Prescription	O
+:	O
+Amoxicillin	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+every	O
+morning	O
+for	O
+two	O
+weeks	O
+.	O
+
+# id = synthetic-test-441
+A	O
+sibling	O
+of	O
+Ganga	B-PATIENT
+Flores	I-PATIENT
+has	O
+influenza	B-DISEASE
+.	O
+
+# id = synthetic-test-442
+Cassidy	B-PATIENT
+Washington	I-PATIENT
+,	O
+40	O
+,	O
+came	O
+in	O
+with	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+after	O
+two	O
+weeks	O
+of	O
+severe	B-SYMPTOM
+headache	I-SYMPTOM
+.	O
+
+# id = synthetic-test-443
+Grant	B-PATIENT
+Knox	I-PATIENT
+took	O
+250	B-DOSAGE
+mg	I-DOSAGE
+of	O
+azithromycin	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-444
+A	O
+sibling	O
+of	O
+Thomas	B-PATIENT
+Park	I-PATIENT
+has	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+.	O
+
+# id = synthetic-test-445
+Absence	O
+of	O
+dengue	B-DISEASE
+fever	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-446
+Suspected	O
+bipolar	B-DISEASE
+disorder	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+deep	B-DISEASE
+vein	I-DISEASE
+thrombosis	I-DISEASE
+.	O
+
+# id = synthetic-test-447
+A	O
+sibling	O
+of	O
+Ekta	B-PATIENT
+Long	I-PATIENT
+has	O
+sickle	B-DISEASE
+cell	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-448
+Concern	O
+for	O
+psoriasis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-449
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Day	B-PATIENT
+for	O
+Parkinson's	B-DISEASE
+disease	I-DISEASE
+and	O
+reduced	O
+Haloperidol	B-MEDICATION
+to	O
+850	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-450
+Absence	O
+of	O
+peptic	B-DISEASE
+ulcer	I-DISEASE
+disease	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-451
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Jesse	B-PATIENT
+Peterson	I-PATIENT
+for	O
+gout	B-DISEASE
+and	O
+reduced	O
+Remdesivir	B-MEDICATION
+to	O
+300	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-452
+Concern	O
+for	O
+Addison's	B-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-453
+We	O
+gave	O
+Kristin	B-PATIENT
+Kohli	I-PATIENT
+20	B-DOSAGE
+mg	I-DOSAGE
+of	O
+sildenafil	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-454
+We	O
+gave	O
+Murty	B-PATIENT
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+fluoxetine	B-MEDICATION
+subcutaneously	O
+.	O
+
+# id = synthetic-test-455
+Suspected	O
+urinary	B-DISEASE
+tract	I-DISEASE
+infection	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+benign	B-DISEASE
+prostatic	I-DISEASE
+hyperplasia	I-DISEASE
+.	O
+
+# id = synthetic-test-456
+Brian	B-PATIENT
+Bender	I-PATIENT
+returned	O
+with	O
+worsening	O
+pallor	B-SYMPTOM
+despite	O
+iron	B-MEDICATION
+sucrose	I-MEDICATION
+.	O
+
+# id = synthetic-test-457
+We	O
+gave	O
+Vyanjana	B-PATIENT
+Smith	I-PATIENT
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Oxycodone	B-MEDICATION
+subcutaneously	O
+.	O
+
+# id = synthetic-test-458
+A	O
+sibling	O
+of	O
+Nagar	B-PATIENT
+has	O
+stroke	B-DISEASE
+.	O
+
+# id = synthetic-test-459
+Rebecca	B-PATIENT
+Brooks	I-PATIENT
+,	O
+23	O
+,	O
+came	O
+in	O
+with	O
+polyuria	B-SYMPTOM
+after	O
+10	O
+days	O
+of	O
+frequent	B-SYMPTOM
+urination	I-SYMPTOM
+.	O
+
+# id = synthetic-test-460
+Symptoms	O
+included	O
+joint	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+weakness	B-SYMPTOM
+and	O
+mild	O
+myalgia	B-SYMPTOM
+.	O
+
+# id = synthetic-test-461
+We	O
+gave	O
+Aarnav	B-PATIENT
+Smith	I-PATIENT
+Leblanc	I-PATIENT
+20	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Fluoxetine	B-MEDICATION
+by	O
+mouth	O
+.	O
+
+# id = synthetic-test-462
+Logan	B-PATIENT
+took	O
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+clopidogrel	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-463
+Symptoms	O
+included	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+malaise	B-SYMPTOM
+and	O
+mild	O
+severe	B-SYMPTOM
+headache	I-SYMPTOM
+.	O
+
+# id = synthetic-test-464
+Absence	O
+of	O
+melanoma	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-465
+Suspected	O
+Alzheimer's	B-DISEASE
+disease	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+sinusitis	B-DISEASE
+.	O
+
+# id = synthetic-test-466
+Treatment	O
+with	O
+ciprofloxacin	B-MEDICATION
+750	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+meningitis	B-DISEASE
+.	O
+
+# id = synthetic-test-467
+A	O
+sibling	O
+of	O
+Eric	B-PATIENT
+Pant	I-PATIENT
+has	O
+gastroesophageal	B-DISEASE
+reflux	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-468
+Symptoms	O
+included	O
+back	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+runny	B-SYMPTOM
+nose	I-SYMPTOM
+and	O
+mild	O
+dyspnea	B-SYMPTOM
+.	O
+
+# id = synthetic-test-469
+Rios	B-PATIENT
+has	O
+no	O
+dry	B-SYMPTOM
+cough	I-SYMPTOM
+and	O
+no	O
+swelling	B-SYMPTOM
+.	O
+
+# id = synthetic-test-470
+Jackson	B-PATIENT
+took	O
+250	B-DOSAGE
+mg	I-DOSAGE
+of	O
+naproxen	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-471
+Concern	O
+for	O
+osteoarthritis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-472
+History	O
+notable	O
+for	O
+irritable	B-DISEASE
+bowel	I-DISEASE
+syndrome	I-DISEASE
+;	O
+currently	O
+on	O
+pregabalin	B-MEDICATION
+.	O
+
+# id = synthetic-test-473
+We	O
+gave	O
+Michelle	B-PATIENT
+Daniel	I-PATIENT
+Rodriguez	I-PATIENT
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+diazepam	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-474
+Absence	O
+of	O
+appendicitis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-475
+Treatment	O
+with	O
+morphine	B-MEDICATION
+4	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+acute	B-DISEASE
+pancreatitis	I-DISEASE
+.	O
+
+# id = synthetic-test-476
+History	O
+notable	O
+for	O
+melanoma	B-DISEASE
+;	O
+currently	O
+on	O
+simvastatin	B-MEDICATION
+.	O
+
+# id = synthetic-test-477
+Symptoms	O
+included	O
+fatigue	B-SYMPTOM
+,	O
+runny	B-SYMPTOM
+nose	I-SYMPTOM
+and	O
+mild	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+smell	I-SYMPTOM
+.	O
+
+# id = synthetic-test-478
+A	O
+sibling	O
+of	O
+Jones	B-PATIENT
+has	O
+schizophrenia	B-DISEASE
+.	O
+
+# id = synthetic-test-479
+A	O
+sibling	O
+of	O
+Mary	B-PATIENT
+Goodman	I-PATIENT
+has	O
+osteomyelitis	B-DISEASE
+.	O
+
+# id = synthetic-test-480
+Treatment	O
+with	O
+aspirin	B-MEDICATION
+75	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+preeclampsia	B-DISEASE
+.	O
+
+# id = synthetic-test-481
+Umang	B-PATIENT
+Payne	I-PATIENT
+has	O
+no	O
+diarrhea	B-SYMPTOM
+and	O
+no	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+taste	I-SYMPTOM
+.	O
+
+# id = synthetic-test-482
+Suspected	O
+deep	B-DISEASE
+vein	I-DISEASE
+thrombosis	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+liver	B-DISEASE
+cirrhosis	I-DISEASE
+.	O
+
+# id = synthetic-test-483
+Sandra	B-PATIENT
+Thornton	I-PATIENT
+took	O
+20	B-DOSAGE
+mg	I-DOSAGE
+of	O
+fluoxetine	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-484
+Johnny	B-PATIENT
+Oak	I-PATIENT
+took	O
+5	B-DOSAGE
+mg	I-DOSAGE
+of	O
+lisinopril	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-485
+Daniel	B-PATIENT
+Roberson	I-PATIENT
+returned	O
+with	O
+worsening	O
+dry	B-SYMPTOM
+cough	I-SYMPTOM
+despite	O
+insulin	B-MEDICATION
+glargine	I-MEDICATION
+.	O
+
+# id = synthetic-test-486
+Symptoms	O
+included	O
+weakness	B-SYMPTOM
+,	O
+vomiting	B-SYMPTOM
+and	O
+mild	O
+edema	B-SYMPTOM
+.	O
+
+# id = synthetic-test-487
+Medication	O
+list	O
+for	O
+Barbara	B-PATIENT
+Gera	I-PATIENT
+Cook	I-PATIENT
+:	O
+lithium	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Methylprednisolone	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+.	O
+
+# id = synthetic-test-488
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Zamora	B-PATIENT
+for	O
+breast	B-DISEASE
+cancer	I-DISEASE
+and	O
+reduced	O
+Diazepam	B-MEDICATION
+to	O
+4	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-489
+Diana	B-PATIENT
+Tiwari	I-PATIENT
+Chokshi	I-PATIENT
+has	O
+no	O
+malaise	B-SYMPTOM
+and	O
+no	O
+polyuria	B-SYMPTOM
+.	O
+
+# id = synthetic-test-490
+Mohini	B-PATIENT
+Natt	I-PATIENT
+has	O
+no	O
+insomnia	B-SYMPTOM
+and	O
+no	O
+insomnia	B-SYMPTOM
+.	O
+
+# id = synthetic-test-491
+Shannon	B-PATIENT
+returned	O
+with	O
+worsening	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+despite	O
+ibuprofen	B-MEDICATION
+.	O
+
+# id = synthetic-test-492
+David	B-PATIENT
+Riley	I-PATIENT
+,	O
+84	O
+,	O
+came	O
+in	O
+with	O
+palpitations	B-SYMPTOM
+after	O
+3	O
+days	O
+of	O
+diarrhea	B-SYMPTOM
+.	O
+
+# id = synthetic-test-493
+Corey	B-PATIENT
+Hammond	I-PATIENT
+Pierce	I-PATIENT
+,	O
+30	O
+,	O
+came	O
+in	O
+with	O
+tachycardia	B-SYMPTOM
+after	O
+5	O
+days	O
+of	O
+palpitations	B-SYMPTOM
+.	O
+
+# id = synthetic-test-494
+Concern	O
+for	O
+appendicitis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-495
+A	O
+sibling	O
+of	O
+Matthew	B-PATIENT
+Rojas	I-PATIENT
+has	O
+lymphoma	B-DISEASE
+.	O
+
+# id = synthetic-test-496
+Michael	B-PATIENT
+Kim	I-PATIENT
+returned	O
+with	O
+worsening	O
+numbness	B-SYMPTOM
+despite	O
+Magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+.	O
+
+# id = synthetic-test-497
+Suspected	O
+benign	B-DISEASE
+prostatic	I-DISEASE
+hyperplasia	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+pharyngitis	B-DISEASE
+.	O
+
+# id = synthetic-test-498
+Treatment	O
+with	O
+acetaminophen	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+typhoid	B-DISEASE
+fever	I-DISEASE
+.	O
+
+# id = synthetic-test-499
+We	O
+gave	O
+Karen	B-PATIENT
+Dave	I-PATIENT
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+prednisone	B-MEDICATION
+intravenously	O
+.	O
+
+# id = synthetic-test-500
+Symptoms	O
+included	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+taste	I-SYMPTOM
+,	O
+pallor	B-SYMPTOM
+and	O
+mild	O
+tremor	B-SYMPTOM
+.	O
+
+# id = synthetic-test-501
+Suspected	O
+hepatitis	B-DISEASE
+C	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+preeclampsia	B-DISEASE
+.	O
+
+# id = synthetic-test-502
+Concern	O
+for	O
+hepatitis	B-DISEASE
+B	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-503
+History	O
+notable	O
+for	O
+Crohn's	B-DISEASE
+disease	I-DISEASE
+;	O
+currently	O
+on	O
+doxorubicin	B-MEDICATION
+.	O
+
+# id = synthetic-test-504
+Concern	O
+for	O
+bipolar	B-DISEASE
+disorder	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-505
+Concern	O
+for	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-506
+Treatment	O
+with	O
+diazepam	B-MEDICATION
+2	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+sleep	B-DISEASE
+apnea	I-DISEASE
+.	O
+
+# id = synthetic-test-507
+Concern	O
+for	O
+malaria	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-508
+Suspected	O
+sepsis	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+migraine	B-DISEASE
+.	O
+
+# id = synthetic-test-509
+Gautami	B-PATIENT
+Wood	I-PATIENT
+,	O
+84	O
+,	O
+came	O
+in	O
+with	O
+polyuria	B-SYMPTOM
+after	O
+six	O
+weeks	O
+of	O
+swelling	B-SYMPTOM
+.	O
+
+# id = synthetic-test-510
+Absence	O
+of	O
+osteoporosis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-511
+Guneet	B-PATIENT
+Murty	I-PATIENT
+,	O
+55	O
+,	O
+came	O
+in	O
+with	O
+nasal	B-SYMPTOM
+congestion	I-SYMPTOM
+after	O
+10	O
+days	O
+of	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+taste	I-SYMPTOM
+.	O
+
+# id = synthetic-test-512
+Medication	O
+list	O
+for	O
+Hemal	B-PATIENT
+Kelley	I-PATIENT
+:	O
+nitroglycerin	B-MEDICATION
+0.4	B-DOSAGE
+mg	I-DOSAGE
+,	O
+hydrocortisone	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-513
+Symptoms	O
+included	O
+night	B-SYMPTOM
+sweats	I-SYMPTOM
+,	O
+hemoptysis	B-SYMPTOM
+and	O
+mild	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+appetite	I-SYMPTOM
+.	O
+
+# id = synthetic-test-514
+Todd	B-PATIENT
+Hall	I-PATIENT
+Knox	I-PATIENT
+took	O
+15	B-DOSAGE
+mg	I-DOSAGE
+of	O
+methotrexate	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-515
+Casey	B-PATIENT
+has	O
+no	O
+tremor	B-SYMPTOM
+and	O
+no	O
+dizziness	B-SYMPTOM
+.	O
+
+# id = synthetic-test-516
+Angela	B-PATIENT
+Shanker	I-PATIENT
+,	O
+76	O
+,	O
+came	O
+in	O
+with	O
+chills	B-SYMPTOM
+after	O
+one	O
+week	O
+of	O
+severe	B-SYMPTOM
+headache	I-SYMPTOM
+.	O
+
+# id = synthetic-test-517
+Phillip	B-PATIENT
+Sharp	I-PATIENT
+took	O
+20	B-DOSAGE
+mg	I-DOSAGE
+of	O
+tamoxifen	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-518
+Concern	O
+for	O
+lymphoma	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-519
+Diagnosis	O
+today	O
+:	O
+heart	B-DISEASE
+failure	I-DISEASE
+.	O
+Prescription	O
+:	O
+oxycodone	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+as	O
+needed	O
+for	O
+six	O
+weeks	O
+.	O
+
+# id = synthetic-test-520
+Concern	O
+for	O
+ulcerative	B-DISEASE
+colitis	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-521
+Diagnosis	O
+today	O
+:	O
+otitis	B-DISEASE
+media	I-DISEASE
+.	O
+Prescription	O
+:	O
+metformin	B-MEDICATION
+850	B-DOSAGE
+mg	I-DOSAGE
+three	O
+times	O
+daily	O
+for	O
+3	O
+days	O
+.	O
+
+# id = synthetic-test-522
+Diagnosis	O
+today	O
+:	O
+nephrotic	B-DISEASE
+syndrome	I-DISEASE
+.	O
+Prescription	O
+:	O
+enoxaparin	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+every	O
+8	O
+hours	O
+for	O
+a	O
+month	O
+.	O
+
+# id = synthetic-test-523
+History	O
+notable	O
+for	O
+irritable	B-DISEASE
+bowel	I-DISEASE
+syndrome	I-DISEASE
+;	O
+currently	O
+on	O
+apixaban	B-MEDICATION
+.	O
+
+# id = synthetic-test-524
+Suspected	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+.	O
+
+# id = synthetic-test-525
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Farrell	B-PATIENT
+for	O
+hepatitis	B-DISEASE
+B	I-DISEASE
+and	O
+reduced	O
+aspirin	B-MEDICATION
+to	O
+15	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-526
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Abigail	B-PATIENT
+Wilson	I-PATIENT
+Henry	I-PATIENT
+for	O
+epilepsy	B-DISEASE
+and	O
+reduced	O
+atorvastatin	B-MEDICATION
+to	O
+750	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-527
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Gregory	B-PATIENT
+Sule	I-PATIENT
+for	O
+septic	B-DISEASE
+shock	I-DISEASE
+and	O
+reduced	O
+metronidazole	B-MEDICATION
+to	O
+20	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-528
+Concern	O
+for	O
+osteoarthritis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-529
+Moreno	B-PATIENT
+,	O
+68	O
+,	O
+came	O
+in	O
+with	O
+bruising	B-SYMPTOM
+after	O
+two	O
+weeks	O
+of	O
+dizziness	B-SYMPTOM
+.	O
+
+# id = synthetic-test-530
+Steven	B-PATIENT
+Dara	I-PATIENT
+returned	O
+with	O
+worsening	O
+abdominal	B-SYMPTOM
+pain	I-SYMPTOM
+despite	O
+acyclovir	B-MEDICATION
+.	O
+
+# id = synthetic-test-531
+Treatment	O
+with	O
+tamoxifen	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+sinusitis	B-DISEASE
+.	O
+
+# id = synthetic-test-532
+We	O
+gave	O
+Terri	B-PATIENT
+French	I-PATIENT
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+amitriptyline	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-533
+A	O
+sibling	O
+of	O
+Karen	B-PATIENT
+Moore	I-PATIENT
+has	O
+cellulitis	B-DISEASE
+.	O
+
+# id = synthetic-test-534
+Symptoms	O
+included	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+weakness	B-SYMPTOM
+and	O
+mild	O
+chills	B-SYMPTOM
+.	O
+
+# id = synthetic-test-535
+Diagnosis	O
+today	O
+:	O
+transient	B-DISEASE
+ischemic	I-DISEASE
+attack	I-DISEASE
+.	O
+Prescription	O
+:	O
+fluoxetine	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+as	O
+needed	O
+for	O
+10	O
+days	O
+.	O
+
+# id = synthetic-test-536
+Diagnosis	O
+today	O
+:	O
+Parkinson's	B-DISEASE
+disease	I-DISEASE
+.	O
+Prescription	O
+:	O
+ondansetron	B-MEDICATION
+8	B-DOSAGE
+mg	I-DOSAGE
+every	O
+8	O
+hours	O
+for	O
+48	O
+hours	O
+.	O
+
+# id = synthetic-test-537
+Meera	B-PATIENT
+Agrawal	I-PATIENT
+took	O
+10	B-DOSAGE
+mg	I-DOSAGE
+of	O
+propranolol	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-538
+Concern	O
+for	O
+cholecystitis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-539
+Michael	B-PATIENT
+Zimmerman	I-PATIENT
+took	O
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+fluoxetine	B-MEDICATION
+at	O
+home	O
+before	O
+arrival	O
+.	O
+
+# id = synthetic-test-540
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Chaudhry	B-PATIENT
+for	O
+dengue	B-DISEASE
+fever	I-DISEASE
+and	O
+reduced	O
+pregabalin	B-MEDICATION
+to	O
+1	B-DOSAGE
+g	I-DOSAGE
+.	O
+
+# id = synthetic-test-541
+A	O
+sibling	O
+of	O
+Bryan	B-PATIENT
+Dugal	I-PATIENT
+has	O
+hyperthyroidism	B-DISEASE
+.	O
+
+# id = synthetic-test-542
+Kimberly	B-PATIENT
+Shere	I-PATIENT
+returned	O
+with	O
+worsening	O
+dysuria	B-SYMPTOM
+despite	O
+Tramadol	B-MEDICATION
+.	O
+
+# id = synthetic-test-543
+Nathaniel	B-PATIENT
+Hayre	I-PATIENT
+,	O
+88	O
+,	O
+came	O
+in	O
+with	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+after	O
+10	O
+days	O
+of	O
+weight	B-SYMPTOM
+gain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-544
+Concern	O
+for	O
+acute	B-DISEASE
+kidney	I-DISEASE
+injury	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-545
+Symptoms	O
+included	O
+muscle	B-SYMPTOM
+aches	I-SYMPTOM
+,	O
+wheezing	B-SYMPTOM
+and	O
+mild	O
+polydipsia	B-SYMPTOM
+.	O
+
+# id = synthetic-test-546
+History	O
+notable	O
+for	O
+ischemic	B-DISEASE
+stroke	I-DISEASE
+;	O
+currently	O
+on	O
+Paracetamol	B-MEDICATION
+.	O
+
+# id = synthetic-test-547
+Matthew	B-PATIENT
+Nagy	I-PATIENT
+returned	O
+with	O
+worsening	O
+bleeding	B-SYMPTOM
+gums	I-SYMPTOM
+despite	O
+Magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+.	O
+
+# id = synthetic-test-548
+Diagnosis	O
+today	O
+:	O
+COVID	B-DISEASE
+-	I-DISEASE
+19	I-DISEASE
+.	O
+Prescription	O
+:	O
+montelukast	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+twice	O
+daily	O
+for	O
+5	O
+days	O
+.	O
+
+# id = synthetic-test-549
+Adam	B-PATIENT
+Pillay	I-PATIENT
+,	O
+45	O
+,	O
+came	O
+in	O
+with	O
+fever	B-SYMPTOM
+after	O
+a	O
+month	O
+of	O
+fever	B-SYMPTOM
+.	O
+
+# id = synthetic-test-550
+History	O
+notable	O
+for	O
+prostate	B-DISEASE
+cancer	I-DISEASE
+;	O
+currently	O
+on	O
+Digoxin	B-MEDICATION
+.	O
+
+# id = synthetic-test-551
+Concern	O
+for	O
+multiple	B-DISEASE
+sclerosis	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-552
+History	O
+notable	O
+for	O
+acute	B-DISEASE
+pancreatitis	I-DISEASE
+;	O
+currently	O
+on	O
+imatinib	B-MEDICATION
+.	O
+
+# id = synthetic-test-553
+Suspected	O
+thalassemia	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+liver	B-DISEASE
+cirrhosis	I-DISEASE
+.	O
+
+# id = synthetic-test-554
+We	O
+gave	O
+Michelle	B-PATIENT
+Ravi	I-PATIENT
+2	B-DOSAGE
+g	I-DOSAGE
+of	O
+magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+intravenously	O
+.	O
+
+# id = synthetic-test-555
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Anthony	B-PATIENT
+Cordova	I-PATIENT
+for	O
+influenza	B-DISEASE
+and	O
+reduced	O
+pantoprazole	B-MEDICATION
+to	O
+400	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-556
+Concern	O
+for	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-557
+Treatment	O
+with	O
+Paracetamol	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+was	O
+started	O
+for	O
+melanoma	B-DISEASE
+.	O
+
+# id = synthetic-test-558
+We	O
+gave	O
+Scott	B-PATIENT
+200	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Amiodarone	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-559
+Symptoms	O
+included	O
+jaundice	B-SYMPTOM
+,	O
+chills	B-SYMPTOM
+and	O
+mild	O
+back	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = synthetic-test-560
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Krista	B-PATIENT
+Kaur	I-PATIENT
+for	O
+obesity	B-DISEASE
+and	O
+reduced	O
+Fluconazole	B-MEDICATION
+to	O
+0.5	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-561
+Suspected	O
+tuberculosis	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+urinary	B-DISEASE
+tract	I-DISEASE
+infection	I-DISEASE
+.	O
+
+# id = synthetic-test-562
+Treatment	O
+with	O
+pregabalin	B-MEDICATION
+150	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+peptic	B-DISEASE
+ulcer	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = synthetic-test-563
+Miller	B-PATIENT
+has	O
+no	O
+pruritus	B-SYMPTOM
+and	O
+no	O
+pruritus	B-SYMPTOM
+.	O
+
+# id = synthetic-test-564
+We	O
+gave	O
+Eric	B-PATIENT
+Venkatesh	I-PATIENT
+4	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Morphine	B-MEDICATION
+via	O
+nebulizer	O
+.	O
+
+# id = synthetic-test-565
+Symptoms	O
+included	O
+abdominal	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+sore	B-SYMPTOM
+throat	I-SYMPTOM
+and	O
+mild	O
+jaundice	B-SYMPTOM
+.	O
+
+# id = synthetic-test-566
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Vanessa	B-PATIENT
+Rios	I-PATIENT
+for	O
+encephalitis	B-DISEASE
+and	O
+reduced	O
+apixaban	B-MEDICATION
+to	O
+10	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-567
+Symptoms	O
+included	O
+numbness	B-SYMPTOM
+,	O
+dysuria	B-SYMPTOM
+and	O
+mild	O
+malaise	B-SYMPTOM
+.	O
+
+# id = synthetic-test-568
+Absence	O
+of	O
+melanoma	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-569
+We	O
+gave	O
+David	B-PATIENT
+Bates	I-PATIENT
+250	B-DOSAGE
+mg	I-DOSAGE
+of	O
+ciprofloxacin	B-MEDICATION
+by	O
+mouth	O
+.	O
+
+# id = synthetic-test-570
+Suspected	O
+atopic	B-DISEASE
+dermatitis	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+lung	B-DISEASE
+cancer	I-DISEASE
+.	O
+
+# id = synthetic-test-571
+Concern	O
+for	O
+essential	B-DISEASE
+hypertension	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-572
+Concern	O
+for	O
+obesity	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-573
+Suspected	O
+osteoporosis	B-DISEASE
+in	O
+a	O
+patient	O
+with	O
+community	B-DISEASE
+-	I-DISEASE
+acquired	I-DISEASE
+pneumonia	I-DISEASE
+.	O
+
+# id = synthetic-test-574
+We	O
+gave	O
+Jackson	B-PATIENT
+Wagle	I-PATIENT
+5	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Olanzapine	B-MEDICATION
+intramuscularly	O
+.	O
+
+# id = synthetic-test-575
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Russell	B-PATIENT
+for	O
+chronic	B-DISEASE
+kidney	I-DISEASE
+disease	I-DISEASE
+and	O
+reduced	O
+aspirin	B-MEDICATION
+to	O
+40	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-576
+We	O
+gave	O
+Joseph	B-PATIENT
+Anderson	I-PATIENT
+300	B-DOSAGE
+mg	I-DOSAGE
+of	O
+Isoniazid	B-MEDICATION
+orally	O
+.	O
+
+# id = synthetic-test-577
+Jeremy	B-PATIENT
+Nelson	I-PATIENT
+has	O
+no	O
+numbness	B-SYMPTOM
+and	O
+no	O
+dizziness	B-SYMPTOM
+.	O
+
+# id = synthetic-test-578
+Absence	O
+of	O
+bronchitis	B-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-579
+Lutz	B-PATIENT
+returned	O
+with	O
+worsening	O
+bloating	B-SYMPTOM
+despite	O
+enoxaparin	B-MEDICATION
+.	O
+
+# id = synthetic-test-580
+We	O
+gave	O
+Unni	B-PATIENT
+Dugar	I-PATIENT
+40	B-DOSAGE
+mg	I-DOSAGE
+of	O
+propranolol	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-581
+Dr	O
+.	O
+Rao	O
+reviewed	O
+Mary	B-PATIENT
+Nigam	I-PATIENT
+Sharaf	I-PATIENT
+for	O
+melanoma	B-DISEASE
+and	O
+reduced	O
+enoxaparin	B-MEDICATION
+to	O
+300	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-582
+Absence	O
+of	O
+typhoid	B-DISEASE
+fever	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-583
+Concern	O
+for	O
+hypothyroidism	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-584
+History	O
+notable	O
+for	O
+acute	B-DISEASE
+kidney	I-DISEASE
+injury	I-DISEASE
+;	O
+currently	O
+on	O
+Infliximab	B-MEDICATION
+.	O
+
+# id = synthetic-test-585
+Medication	O
+list	O
+for	O
+Diana	B-PATIENT
+Bowers	I-PATIENT
+:	O
+levothyroxine	B-MEDICATION
+25	B-DOSAGE
+mcg	I-DOSAGE
+,	O
+isoniazid	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-586
+Treatment	O
+with	O
+tamoxifen	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+was	O
+started	O
+for	O
+major	B-DISEASE
+depressive	I-DISEASE
+disorder	I-DISEASE
+.	O
+
+# id = synthetic-test-587
+Absence	O
+of	O
+bipolar	B-DISEASE
+disorder	I-DISEASE
+was	O
+confirmed	O
+.	O
+
+# id = synthetic-test-588
+Symptoms	O
+included	O
+tachycardia	B-SYMPTOM
+,	O
+vomiting	B-SYMPTOM
+and	O
+mild	O
+polydipsia	B-SYMPTOM
+.	O
+
+# id = synthetic-test-589
+Suspected	O
+polycystic	B-DISEASE
+ovary	I-DISEASE
+syndrome	I-DISEASE
+in	O
+a	O
+patient	O
+with	O
+irritable	B-DISEASE
+bowel	I-DISEASE
+syndrome	I-DISEASE
+.	O
+
+# id = synthetic-test-590
+A	O
+sibling	O
+of	O
+Brown	B-PATIENT
+has	O
+Cushing's	B-DISEASE
+syndrome	I-DISEASE
+.	O
+
+# id = synthetic-test-591
+We	O
+gave	O
+Hendricks	B-PATIENT
+400	B-DOSAGE
+mg	I-DOSAGE
+of	O
+acyclovir	B-MEDICATION
+IV	O
+.	O
+
+# id = synthetic-test-592
+Concern	O
+for	O
+Parkinson's	B-DISEASE
+disease	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-593
+Diagnosis	O
+today	O
+:	O
+Parkinson's	B-DISEASE
+disease	I-DISEASE
+.	O
+Prescription	O
+:	O
+oxycodone	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+at	O
+bedtime	O
+for	O
+5	O
+days	O
+.	O
+
+# id = synthetic-test-594
+Nikita	B-PATIENT
+Terry	I-PATIENT
+returned	O
+with	O
+worsening	O
+hematuria	B-SYMPTOM
+despite	O
+Ciprofloxacin	B-MEDICATION
+.	O
+
+# id = synthetic-test-595
+Concern	O
+for	O
+endometriosis	B-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-596
+Medication	O
+list	O
+for	O
+Kristen	B-PATIENT
+Garcia	I-PATIENT
+:	O
+lisinopril	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+,	O
+Aspirin	B-MEDICATION
+81	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = synthetic-test-597
+Symptoms	O
+included	O
+abdominal	B-SYMPTOM
+pain	I-SYMPTOM
+,	O
+weakness	B-SYMPTOM
+and	O
+mild	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+taste	I-SYMPTOM
+.	O
+
+# id = synthetic-test-598
+Concern	O
+for	O
+herpes	B-DISEASE
+zoster	I-DISEASE
+,	O
+will	O
+obtain	O
+imaging	O
+.	O
+
+# id = synthetic-test-599
+Absence	O
+of	O
+pneumonia	B-DISEASE
+was	O
+confirmed	O
+.	O
+

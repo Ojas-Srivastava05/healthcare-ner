@@ -1,0 +1,2044 @@
+# id = gold-0
+John	B-PATIENT
+Doe	I-PATIENT
+was	O
+diagnosed	O
+with	O
+influenza	B-DISEASE
+and	O
+prescribed	O
+ibuprofen	B-MEDICATION
+400	B-DOSAGE
+mg	I-DOSAGE
+every	O
+6	O
+hours	O
+.	O
+
+# id = gold-1
+Priya	B-PATIENT
+Nair	I-PATIENT
+,	O
+34	O
+F	O
+,	O
+presents	O
+with	O
+fever	B-SYMPTOM
+,	O
+cough	B-SYMPTOM
+and	O
+myalgia	B-SYMPTOM
+for	O
+3	O
+days	O
+.	O
+
+# id = gold-2
+Pt	O
+denies	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+shortness	B-SYMPTOM
+of	I-SYMPTOM
+breath	I-SYMPTOM
+.	O
+
+# id = gold-3
+Known	O
+case	O
+of	O
+HTN	B-DISEASE
+and	O
+DM	B-DISEASE
+2	I-DISEASE
+on	O
+metformin	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+BD	O
+.	O
+
+# id = gold-4
+Mr	O
+.	O
+Ramesh	B-PATIENT
+Gupta	I-PATIENT
+was	O
+started	O
+on	O
+amlodipine	B-MEDICATION
+5	B-DOSAGE
+mg	I-DOSAGE
+once	O
+daily	O
+for	O
+hypertension	B-DISEASE
+.	O
+
+# id = gold-5
+No	O
+evidence	O
+of	O
+pneumonia	B-DISEASE
+on	O
+chest	O
+X	O
+-	O
+ray	O
+.	O
+
+# id = gold-6
+Mother	O
+had	O
+breast	B-DISEASE
+cancer	I-DISEASE
+at	O
+age	O
+52	O
+.	O
+
+# id = gold-7
+Anita	B-PATIENT
+Sharma	I-PATIENT
+complains	O
+of	O
+headache	B-SYMPTOM
+,	O
+photophobia	B-SYMPTOM
+and	O
+neck	B-SYMPTOM
+stiffness	I-SYMPTOM
+;	O
+rule	O
+out	O
+meningitis	B-DISEASE
+.	O
+
+# id = gold-8
+Given	O
+ceftriaxone	B-MEDICATION
+2	B-DOSAGE
+g	I-DOSAGE
+IV	O
+stat	O
+in	O
+the	O
+ED	O
+.	O
+
+# id = gold-9
+Sarah	B-PATIENT
+Thompson	I-PATIENT
+has	O
+a	O
+long	O
+history	O
+of	O
+asthma	B-DISEASE
+and	O
+uses	O
+salbutamol	B-MEDICATION
+100	B-DOSAGE
+mcg	I-DOSAGE
+as	O
+needed	O
+.	O
+
+# id = gold-10
+She	O
+developed	O
+a	O
+rash	B-SYMPTOM
+after	O
+taking	O
+amoxicillin	B-MEDICATION
+.	O
+
+# id = gold-11
+Mohammed	B-PATIENT
+Ali	I-PATIENT
+was	O
+admitted	O
+with	O
+diabetic	B-DISEASE
+ketoacidosis	I-DISEASE
+and	O
+treated	O
+with	O
+an	O
+insulin	B-MEDICATION
+infusion	O
+.	O
+
+# id = gold-12
+Impression	O
+:	O
+community	B-DISEASE
+-	I-DISEASE
+acquired	I-DISEASE
+pneumonia	I-DISEASE
+.	O
+Plan	O
+:	O
+azithromycin	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+daily	O
+for	O
+3	O
+days	O
+.	O
+
+# id = gold-13
+The	O
+patient	O
+reports	O
+nausea	B-SYMPTOM
+and	O
+vomiting	B-SYMPTOM
+since	O
+last	O
+night	O
+but	O
+no	O
+diarrhea	B-SYMPTOM
+.	O
+
+# id = gold-14
+Kavya	B-PATIENT
+Reddy	I-PATIENT
+is	O
+a	O
+27	O
+-	O
+year	O
+-	O
+old	O
+woman	O
+with	O
+migraine	B-DISEASE
+treated	O
+with	O
+sumatriptan	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = gold-15
+Father	O
+has	O
+coronary	B-DISEASE
+artery	I-DISEASE
+disease	I-DISEASE
+and	O
+type	B-DISEASE
+2	I-DISEASE
+diabetes	I-DISEASE
+.	O
+
+# id = gold-16
+Atorvastatin	B-MEDICATION
+was	O
+increased	O
+to	O
+40	B-DOSAGE
+mg	I-DOSAGE
+at	O
+night	O
+due	O
+to	O
+hyperlipidemia	B-DISEASE
+.	O
+
+# id = gold-17
+Patient	O
+James	B-PATIENT
+Wilson	I-PATIENT
+reports	O
+palpitations	B-SYMPTOM
+and	O
+dizziness	B-SYMPTOM
+;	O
+ECG	O
+shows	O
+atrial	B-DISEASE
+fibrillation	I-DISEASE
+.	O
+
+# id = gold-18
+Started	O
+on	O
+apixaban	B-MEDICATION
+5	B-DOSAGE
+mg	I-DOSAGE
+twice	O
+daily	O
+and	O
+metoprolol	B-MEDICATION
+25	B-DOSAGE
+mg	I-DOSAGE
+twice	O
+daily	O
+.	O
+
+# id = gold-19
+Negative	O
+for	O
+COVID	B-DISEASE
+-	I-DISEASE
+19	I-DISEASE
+on	O
+RT	O
+-	O
+PCR	O
+.	O
+
+# id = gold-20
+Lakshmi	B-PATIENT
+Iyer	I-PATIENT
+,	O
+68	O
+,	O
+with	O
+CKD	B-DISEASE
+stage	O
+3	O
+,	O
+presents	O
+with	O
+leg	B-SYMPTOM
+swelling	I-SYMPTOM
+and	O
+fatigue	B-SYMPTOM
+.	O
+
+# id = gold-21
+Furosemide	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+IV	O
+was	O
+given	O
+with	O
+good	O
+diuresis	O
+.	O
+
+# id = gold-22
+Suspected	O
+urinary	B-DISEASE
+tract	I-DISEASE
+infection	I-DISEASE
+;	O
+urine	O
+culture	O
+sent	O
+.	O
+
+# id = gold-23
+Daniel	B-PATIENT
+Kim	I-PATIENT
+took	O
+acetaminophen	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+for	O
+fever	B-SYMPTOM
+before	O
+arrival	O
+.	O
+
+# id = gold-24
+There	O
+is	O
+no	O
+history	O
+of	O
+tuberculosis	B-DISEASE
+or	O
+HIV	B-DISEASE
+infection	I-DISEASE
+.	O
+
+# id = gold-25
+Rahul	B-PATIENT
+Verma	I-PATIENT
+was	O
+diagnosed	O
+with	O
+dengue	B-DISEASE
+fever	I-DISEASE
+after	O
+presenting	O
+with	O
+high	B-SYMPTOM
+-	I-SYMPTOM
+grade	I-SYMPTOM
+fever	I-SYMPTOM
+and	O
+joint	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = gold-26
+Advised	O
+paracetamol	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+every	O
+8	O
+hours	O
+and	O
+avoid	O
+ibuprofen	B-MEDICATION
+.	O
+
+# id = gold-27
+Emily	B-PATIENT
+Clark	I-PATIENT
+has	O
+hypothyroidism	B-DISEASE
+on	O
+levothyroxine	B-MEDICATION
+50	B-DOSAGE
+mcg	I-DOSAGE
+every	O
+morning	O
+.	O
+
+# id = gold-28
+She	O
+reports	O
+weight	B-SYMPTOM
+gain	I-SYMPTOM
+,	O
+cold	B-SYMPTOM
+intolerance	I-SYMPTOM
+and	O
+hair	B-SYMPTOM
+loss	I-SYMPTOM
+.	O
+
+# id = gold-29
+Arjun	B-PATIENT
+Mehta	I-PATIENT
+presented	O
+with	O
+epigastric	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+was	O
+diagnosed	O
+with	O
+peptic	B-DISEASE
+ulcer	I-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = gold-30
+Started	O
+pantoprazole	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+before	O
+breakfast	O
+.	O
+
+# id = gold-31
+Concern	O
+for	O
+pulmonary	B-DISEASE
+embolism	I-DISEASE
+;	O
+CT	O
+angiogram	O
+ordered	O
+.	O
+
+# id = gold-32
+Enoxaparin	B-MEDICATION
+1	B-DOSAGE
+mg	I-DOSAGE
+/	I-DOSAGE
+kg	I-DOSAGE
+subcutaneously	O
+every	O
+12	O
+hours	O
+was	O
+initiated	O
+.	O
+
+# id = gold-33
+Grace	B-PATIENT
+Lee	I-PATIENT
+is	O
+a	O
+45	O
+-	O
+year	O
+-	O
+old	O
+with	O
+rheumatoid	B-DISEASE
+arthritis	I-DISEASE
+on	O
+methotrexate	B-MEDICATION
+15	B-DOSAGE
+mg	I-DOSAGE
+weekly	O
+and	O
+folic	B-MEDICATION
+acid	I-MEDICATION
+.	O
+
+# id = gold-34
+Denies	O
+fever	B-SYMPTOM
+,	O
+chills	B-SYMPTOM
+or	O
+night	B-SYMPTOM
+sweats	I-SYMPTOM
+.	O
+
+# id = gold-35
+Suresh	B-PATIENT
+Pillai	I-PATIENT
+has	O
+COPD	B-DISEASE
+and	O
+presented	O
+with	O
+worsening	O
+dyspnea	B-SYMPTOM
+and	O
+productive	B-SYMPTOM
+cough	I-SYMPTOM
+.	O
+
+# id = gold-36
+Given	O
+nebulized	O
+albuterol	B-MEDICATION
+2.5	B-DOSAGE
+mg	I-DOSAGE
+and	O
+prednisone	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+orally	O
+.	O
+
+# id = gold-37
+Sister	O
+was	O
+diagnosed	O
+with	O
+systemic	B-DISEASE
+lupus	I-DISEASE
+erythematosus	I-DISEASE
+.	O
+
+# id = gold-38
+Olivia	B-PATIENT
+Martin	I-PATIENT
+was	O
+seen	O
+for	O
+sore	B-SYMPTOM
+throat	I-SYMPTOM
+and	O
+fever	B-SYMPTOM
+;	O
+diagnosed	O
+with	O
+pharyngitis	B-DISEASE
+.	O
+
+# id = gold-39
+Prescribed	O
+amoxicillin	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+three	O
+times	O
+daily	O
+for	O
+10	O
+days	O
+.	O
+
+# id = gold-40
+Vikram	B-PATIENT
+Singh	I-PATIENT
+,	O
+59	O
+M	O
+,	O
+known	O
+CAD	B-DISEASE
+,	O
+presented	O
+with	O
+chest	B-SYMPTOM
+pain	I-SYMPTOM
+radiating	O
+to	O
+the	O
+left	O
+arm	O
+.	O
+
+# id = gold-41
+Loaded	O
+with	O
+aspirin	B-MEDICATION
+325	B-DOSAGE
+mg	I-DOSAGE
+and	O
+clopidogrel	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = gold-42
+Troponin	O
+was	O
+elevated	O
+,	O
+consistent	O
+with	O
+myocardial	B-DISEASE
+infarction	I-DISEASE
+.	O
+
+# id = gold-43
+Meera	B-PATIENT
+Joshi	I-PATIENT
+has	O
+generalized	B-DISEASE
+anxiety	I-DISEASE
+disorder	I-DISEASE
+and	O
+insomnia	B-SYMPTOM
+.	O
+
+# id = gold-44
+She	O
+was	O
+started	O
+on	O
+sertraline	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+daily	O
+.	O
+
+# id = gold-45
+William	B-PATIENT
+Brown	I-PATIENT
+,	O
+72	O
+,	O
+with	O
+Parkinson's	B-DISEASE
+disease	I-DISEASE
+,	O
+reports	O
+increased	O
+tremor	B-SYMPTOM
+.	O
+
+# id = gold-46
+No	O
+seizures	B-SYMPTOM
+were	O
+witnessed	O
+.	O
+
+# id = gold-47
+Possible	O
+stroke	B-DISEASE
+;	O
+MRI	O
+brain	O
+requested	O
+.	O
+
+# id = gold-48
+Fatima	B-PATIENT
+Khan	I-PATIENT
+is	O
+a	O
+30	O
+-	O
+year	O
+-	O
+old	O
+with	O
+iron	B-DISEASE
+deficiency	I-DISEASE
+anemia	I-DISEASE
+,	O
+presenting	O
+with	O
+fatigue	B-SYMPTOM
+and	O
+pallor	B-SYMPTOM
+.	O
+
+# id = gold-49
+Iron	B-MEDICATION
+sucrose	I-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+IV	O
+was	O
+administered	O
+.	O
+
+# id = gold-50
+Robert	B-PATIENT
+Garcia	I-PATIENT
+was	O
+diagnosed	O
+with	O
+gout	B-DISEASE
+after	O
+an	O
+episode	O
+of	O
+acute	O
+joint	B-SYMPTOM
+pain	I-SYMPTOM
+in	O
+the	O
+big	O
+toe	O
+.	O
+
+# id = gold-51
+Treated	O
+with	O
+colchicine	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+and	O
+later	O
+allopurinol	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = gold-52
+Neha	B-PATIENT
+Kapoor	I-PATIENT
+reports	O
+dysuria	B-SYMPTOM
+and	O
+frequent	B-SYMPTOM
+urination	I-SYMPTOM
+.	O
+
+# id = gold-53
+Diagnosed	O
+with	O
+cystitis	B-DISEASE
+and	O
+given	O
+nitrofurantoin	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+twice	O
+daily	O
+.	O
+
+# id = gold-54
+Her	O
+brother	O
+has	O
+epilepsy	B-DISEASE
+.	O
+
+# id = gold-55
+Thomas	B-PATIENT
+Anderson	I-PATIENT
+has	O
+epilepsy	B-DISEASE
+controlled	O
+on	O
+levetiracetam	B-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+twice	O
+daily	O
+.	O
+
+# id = gold-56
+Sunita	B-PATIENT
+Rao	I-PATIENT
+presented	O
+with	O
+jaundice	B-SYMPTOM
+,	O
+pruritus	B-SYMPTOM
+and	O
+abdominal	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = gold-57
+Ultrasound	O
+showed	O
+cholecystitis	B-DISEASE
+;	O
+no	O
+pancreatitis	B-DISEASE
+.	O
+
+# id = gold-58
+Started	O
+on	O
+piperacillin	B-MEDICATION
+-	I-MEDICATION
+tazobactam	I-MEDICATION
+4.5	B-DOSAGE
+g	I-DOSAGE
+IV	O
+every	O
+8	O
+hours	O
+.	O
+
+# id = gold-59
+Kevin	B-PATIENT
+Patel	I-PATIENT
+has	O
+major	B-DISEASE
+depressive	I-DISEASE
+disorder	I-DISEASE
+on	O
+escitalopram	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = gold-60
+He	O
+denies	O
+suicidal	B-SYMPTOM
+ideation	I-SYMPTOM
+.	O
+
+# id = gold-61
+Aisha	B-PATIENT
+Begum	I-PATIENT
+,	O
+25	O
+,	O
+at	O
+34	O
+weeks	O
+gestation	O
+,	O
+presented	O
+with	O
+headache	B-SYMPTOM
+and	O
+blurred	B-SYMPTOM
+vision	I-SYMPTOM
+;	O
+suspected	O
+preeclampsia	B-DISEASE
+.	O
+
+# id = gold-62
+Magnesium	B-MEDICATION
+sulfate	I-MEDICATION
+4	B-DOSAGE
+g	I-DOSAGE
+IV	O
+loading	O
+dose	O
+was	O
+given	O
+.	O
+
+# id = gold-63
+Christopher	B-PATIENT
+Davis	I-PATIENT
+has	O
+psoriasis	B-DISEASE
+and	O
+was	O
+started	O
+on	O
+adalimumab	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+every	O
+two	O
+weeks	O
+.	O
+
+# id = gold-64
+Deepak	B-PATIENT
+Chauhan	I-PATIENT
+reports	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+smell	I-SYMPTOM
+and	O
+loss	B-SYMPTOM
+of	I-SYMPTOM
+taste	I-SYMPTOM
+;	O
+tested	O
+positive	O
+for	O
+COVID	B-DISEASE
+-	I-DISEASE
+19	I-DISEASE
+.	O
+
+# id = gold-65
+Given	O
+dexamethasone	B-MEDICATION
+6	B-DOSAGE
+mg	I-DOSAGE
+daily	O
+and	O
+remdesivir	B-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+on	O
+day	O
+one	O
+.	O
+
+# id = gold-66
+Jennifer	B-PATIENT
+White	I-PATIENT
+has	O
+osteoporosis	B-DISEASE
+and	O
+takes	O
+vitamin	B-MEDICATION
+D	I-MEDICATION
+1000	B-DOSAGE
+IU	I-DOSAGE
+daily	O
+.	O
+
+# id = gold-67
+No	O
+fractures	B-DISEASE
+were	O
+seen	O
+on	O
+imaging	O
+.	O
+
+# id = gold-68
+Manoj	B-PATIENT
+Kumar	I-PATIENT
+,	O
+a	O
+50	O
+-	O
+year	O
+-	O
+old	O
+farmer	O
+,	O
+presented	O
+with	O
+fever	B-SYMPTOM
+with	O
+chills	B-SYMPTOM
+;	O
+blood	O
+smear	O
+confirmed	O
+malaria	B-DISEASE
+.	O
+
+# id = gold-69
+Pooja	B-PATIENT
+Desai	I-PATIENT
+has	O
+polycystic	B-DISEASE
+ovary	I-DISEASE
+syndrome	I-DISEASE
+and	O
+obesity	B-DISEASE
+.	O
+
+# id = gold-70
+Started	O
+metformin	B-MEDICATION
+850	B-DOSAGE
+mg	I-DOSAGE
+once	O
+daily	O
+.	O
+
+# id = gold-71
+Michael	B-PATIENT
+Johnson	I-PATIENT
+has	O
+heart	B-DISEASE
+failure	I-DISEASE
+with	O
+edema	B-SYMPTOM
+and	O
+orthopnea	B-SYMPTOM
+.	O
+
+# id = gold-72
+Continue	O
+spironolactone	B-MEDICATION
+25	B-DOSAGE
+mg	I-DOSAGE
+and	O
+losartan	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = gold-73
+Divya	B-PATIENT
+Menon	I-PATIENT
+was	O
+seen	O
+for	O
+atopic	B-DISEASE
+dermatitis	I-DISEASE
+with	O
+severe	O
+pruritus	B-SYMPTOM
+.	O
+
+# id = gold-74
+Prescribed	O
+cetirizine	B-MEDICATION
+10	B-DOSAGE
+mg	I-DOSAGE
+at	O
+bedtime	O
+.	O
+
+# id = gold-75
+Rule	O
+out	O
+deep	B-DISEASE
+vein	I-DISEASE
+thrombosis	I-DISEASE
+given	O
+unilateral	O
+leg	B-SYMPTOM
+swelling	I-SYMPTOM
+.	O
+
+# id = gold-76
+Hannah	B-PATIENT
+Scott	I-PATIENT
+presented	O
+with	O
+anaphylaxis	B-DISEASE
+after	O
+a	O
+bee	O
+sting	O
+and	O
+received	O
+epinephrine	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+IM	O
+.	O
+
+# id = gold-77
+Rajesh	B-PATIENT
+Nair	I-PATIENT
+has	O
+hepatitis	B-DISEASE
+B	I-DISEASE
+on	O
+tenofovir	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+daily	O
+.	O
+
+# id = gold-78
+Grandfather	O
+had	O
+Alzheimer's	B-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = gold-79
+Nikhil	B-PATIENT
+Bose	I-PATIENT
+reports	O
+back	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+numbness	B-SYMPTOM
+in	O
+both	O
+legs	O
+.	O
+
+# id = gold-80
+Prescribed	O
+gabapentin	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+at	O
+night	O
+and	O
+diclofenac	B-MEDICATION
+as	O
+needed	O
+.	O
+
+# id = gold-81
+Laura	B-PATIENT
+Martinez	I-PATIENT
+was	O
+diagnosed	O
+with	O
+Graves	B-DISEASE
+'	I-DISEASE
+disease	I-DISEASE
+after	O
+presenting	O
+with	O
+palpitations	B-SYMPTOM
+and	O
+weight	B-SYMPTOM
+loss	I-SYMPTOM
+.	O
+
+# id = gold-82
+Propranolol	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+twice	O
+daily	O
+was	O
+started	O
+for	O
+symptom	O
+control	O
+.	O
+
+# id = gold-83
+Ajay	B-PATIENT
+Thakur	I-PATIENT
+,	O
+64	O
+,	O
+has	O
+prostate	B-DISEASE
+cancer	I-DISEASE
+and	O
+benign	B-DISEASE
+prostatic	I-DISEASE
+hyperplasia	I-DISEASE
+.	O
+
+# id = gold-84
+Takes	O
+tamsulosin	B-MEDICATION
+0.4	B-DOSAGE
+mg	I-DOSAGE
+nightly	O
+.	O
+
+# id = gold-85
+No	O
+hematuria	B-SYMPTOM
+reported	O
+.	O
+
+# id = gold-86
+Isabella	B-PATIENT
+Rossi	I-PATIENT
+presented	O
+with	O
+ear	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+fever	B-SYMPTOM
+;	O
+diagnosed	O
+with	O
+otitis	B-DISEASE
+media	I-DISEASE
+.	O
+
+# id = gold-87
+Sanjay	B-PATIENT
+Mishra	I-PATIENT
+has	O
+tuberculosis	B-DISEASE
+on	O
+isoniazid	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+and	O
+rifampicin	B-MEDICATION
+600	B-DOSAGE
+mg	I-DOSAGE
+daily	O
+.	O
+
+# id = gold-88
+He	O
+reports	O
+night	B-SYMPTOM
+sweats	I-SYMPTOM
+and	O
+hemoptysis	B-SYMPTOM
+.	O
+
+# id = gold-89
+Rebecca	B-PATIENT
+Taylor	I-PATIENT
+was	O
+admitted	O
+with	O
+sepsis	B-DISEASE
+secondary	O
+to	O
+pyelonephritis	B-DISEASE
+.	O
+
+# id = gold-90
+Started	O
+meropenem	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+IV	O
+every	O
+8	O
+hours	O
+.	O
+
+# id = gold-91
+Patient	O
+Ananya	B-PATIENT
+Ghosh	I-PATIENT
+denies	O
+vomiting	B-SYMPTOM
+but	O
+reports	O
+abdominal	B-SYMPTOM
+pain	I-SYMPTOM
+and	O
+bloating	B-SYMPTOM
+.	O
+
+# id = gold-92
+Possible	O
+appendicitis	B-DISEASE
+;	O
+surgical	O
+consult	O
+requested	O
+.	O
+
+# id = gold-93
+George	B-PATIENT
+Miller	I-PATIENT
+has	O
+glaucoma	B-DISEASE
+and	O
+cataract	B-DISEASE
+in	O
+the	O
+right	O
+eye	O
+.	O
+
+# id = gold-94
+Harish	B-PATIENT
+Yadav	I-PATIENT
+presented	O
+with	O
+seizures	B-SYMPTOM
+and	O
+confusion	B-SYMPTOM
+;	O
+started	O
+on	O
+phenytoin	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+daily	O
+.	O
+
+# id = gold-95
+Sophia	B-PATIENT
+Nguyen	I-PATIENT
+has	O
+sickle	B-DISEASE
+cell	I-DISEASE
+disease	I-DISEASE
+and	O
+presented	O
+with	O
+severe	O
+back	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = gold-96
+Received	O
+morphine	B-MEDICATION
+4	B-DOSAGE
+mg	I-DOSAGE
+IV	O
+for	O
+pain	O
+control	O
+.	O
+
+# id = gold-97
+Varun	B-PATIENT
+Malhotra	I-PATIENT
+has	O
+ulcerative	B-DISEASE
+colitis	I-DISEASE
+with	O
+diarrhea	B-SYMPTOM
+and	O
+weight	B-SYMPTOM
+loss	I-SYMPTOM
+;	O
+treated	O
+with	O
+infliximab	B-MEDICATION
+5	B-DOSAGE
+mg	I-DOSAGE
+/	I-DOSAGE
+kg	I-DOSAGE
+.	O
+
+# id = gold-98
+Karan	B-PATIENT
+Oberoi	I-PATIENT
+was	O
+treated	O
+for	O
+cellulitis	B-DISEASE
+of	O
+the	O
+left	O
+leg	O
+with	O
+cefazolin	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+IV	O
+every	O
+8	O
+hours	O
+.	O
+
+# id = gold-99
+Elizabeth	B-PATIENT
+Moore	I-PATIENT
+has	O
+chronic	B-DISEASE
+kidney	I-DISEASE
+disease	I-DISEASE
+and	O
+hyperkalemia	B-DISEASE
+;	O
+no	O
+palpitations	B-SYMPTOM
+reported	O
+.	O
+
+# id = gold-100
+Arvind	B-PATIENT
+Krishnan	I-PATIENT
+was	O
+diagnosed	O
+with	O
+sarcoidosis	B-DISEASE
+after	O
+presenting	O
+with	O
+exertional	B-SYMPTOM
+breathlessness	I-SYMPTOM
+and	O
+erythema	B-SYMPTOM
+nodosum	I-SYMPTOM
+.	O
+
+# id = gold-101
+started	O
+on	O
+Lasix	B-MEDICATION
+20	B-DOSAGE
+mg	I-DOSAGE
+po	O
+qd	O
+for	O
+fluid	B-SYMPTOM
+overload	I-SYMPTOM
+.	O
+
+# id = gold-102
+Bethany	B-PATIENT
+Cole	I-PATIENT
+took	O
+two	O
+tablets	O
+of	O
+Tylenol	B-MEDICATION
+for	O
+her	O
+toothache	B-SYMPTOM
+.	O
+
+# id = gold-103
+pt	O
+c	O
+/	O
+o	O
+burning	B-SYMPTOM
+micturition	I-SYMPTOM
+x	O
+2	O
+days	O
+,	O
+no	O
+flank	B-SYMPTOM
+pain	I-SYMPTOM
+.	O
+
+# id = gold-104
+Gurpreet	B-PATIENT
+Sandhu	I-PATIENT
+has	O
+bronchiectasis	B-DISEASE
+with	O
+recurrent	O
+Pseudomonas	B-DISEASE
+infection	I-DISEASE
+.	O
+
+# id = gold-105
+Given	O
+tobramycin	B-MEDICATION
+300	B-DOSAGE
+mg	I-DOSAGE
+nebulised	O
+twice	O
+a	O
+day	O
+.	O
+
+# id = gold-106
+Lucia	B-PATIENT
+Fernandez	I-PATIENT
+was	O
+admitted	O
+with	O
+diabetic	B-DISEASE
+foot	I-DISEASE
+ulcer	I-DISEASE
+and	O
+osteitis	B-DISEASE
+.	O
+
+# id = gold-107
+Augmentin	O
+625	B-DOSAGE
+mg	I-DOSAGE
+tds	O
+was	O
+changed	O
+to	O
+linezolid	B-MEDICATION
+600	B-DOSAGE
+mg	I-DOSAGE
+bd	O
+.	O
+
+# id = gold-108
+Hiroshi	B-PATIENT
+Tanaka	I-PATIENT
+reports	O
+haematemesis	B-SYMPTOM
+and	O
+melaena	B-SYMPTOM
+since	O
+morning	O
+.	O
+
+# id = gold-109
+Endoscopy	O
+revealed	O
+oesophageal	B-DISEASE
+varices	I-DISEASE
+;	O
+terlipressin	B-MEDICATION
+2	B-DOSAGE
+mg	I-DOSAGE
+IV	O
+was	O
+started	O
+.	O
+
+# id = gold-110
+Zara	B-PATIENT
+Ahmed	I-PATIENT
+has	O
+myasthenia	B-DISEASE
+gravis	I-DISEASE
+treated	O
+with	O
+pyridostigmine	B-MEDICATION
+60	B-DOSAGE
+mg	I-DOSAGE
+four	O
+times	O
+a	O
+day	O
+.	O
+
+# id = gold-111
+she	O
+complains	O
+of	O
+ptosis	B-SYMPTOM
+and	O
+double	B-SYMPTOM
+vision	I-SYMPTOM
+by	O
+evening	O
+.	O
+
+# id = gold-112
+no	O
+h	O
+/	O
+o	O
+diabetis	B-DISEASE
+or	O
+hypertenshion	B-DISEASE
+.	O
+
+# id = gold-113
+Omar	B-PATIENT
+Haddad	I-PATIENT
+presented	O
+with	O
+haemoptysis	B-SYMPTOM
+and	O
+clubbing	B-SYMPTOM
+;	O
+biopsy	O
+confirmed	O
+squamous	B-DISEASE
+cell	I-DISEASE
+carcinoma	I-DISEASE
+.	O
+
+# id = gold-114
+Keytruda	B-MEDICATION
+200	B-DOSAGE
+mg	I-DOSAGE
+every	O
+three	O
+weeks	O
+was	O
+planned	O
+.	O
+
+# id = gold-115
+Nisha	B-PATIENT
+Pandey	I-PATIENT
+has	O
+Hashimoto's	B-DISEASE
+thyroiditis	I-DISEASE
+on	O
+Eltroxin	B-MEDICATION
+75	B-DOSAGE
+mcg	I-DOSAGE
+.	O
+
+# id = gold-116
+Peter	B-PATIENT
+O'Brien	I-PATIENT
+,	O
+81	O
+,	O
+was	O
+found	O
+unresponsive	B-SYMPTOM
+with	O
+pinpoint	B-SYMPTOM
+pupils	I-SYMPTOM
+;	O
+suspected	O
+opioid	B-DISEASE
+overdose	I-DISEASE
+.	O
+
+# id = gold-117
+Narcan	B-MEDICATION
+0.4	B-DOSAGE
+mg	I-DOSAGE
+IM	O
+was	O
+administered	O
+by	O
+paramedics	O
+.	O
+
+# id = gold-118
+Shalini	B-PATIENT
+Batra	I-PATIENT
+presented	O
+with	O
+amenorrhoea	B-SYMPTOM
+and	O
+galactorrhoea	B-SYMPTOM
+;	O
+MRI	O
+showed	O
+a	O
+prolactinoma	B-DISEASE
+.	O
+
+# id = gold-119
+started	O
+cabergoline	B-MEDICATION
+0.5	B-DOSAGE
+mg	I-DOSAGE
+weekly	O
+.	O
+
+# id = gold-120
+Marcus	B-PATIENT
+Webb	I-PATIENT
+has	O
+ankylosing	B-DISEASE
+spondylitis	I-DISEASE
+with	O
+morning	B-SYMPTOM
+stiffness	I-SYMPTOM
+lasting	O
+two	O
+hours	O
+.	O
+
+# id = gold-121
+Etanercept	B-MEDICATION
+50	B-DOSAGE
+mg	I-DOSAGE
+sc	O
+weekly	O
+was	O
+commenced	O
+.	O
+
+# id = gold-122
+Ritu	B-PATIENT
+Saxena	I-PATIENT
+complains	O
+of	O
+heartburn	B-SYMPTOM
+and	O
+regurgitation	B-SYMPTOM
+after	O
+meals	O
+.	O
+
+# id = gold-123
+Rx	O
+:	O
+Nexium	B-MEDICATION
+40	B-DOSAGE
+mg	I-DOSAGE
+od	O
+before	O
+breakfast	O
+.	O
+
+# id = gold-124
+Ivan	B-PATIENT
+Petrov	I-PATIENT
+was	O
+diagnosed	O
+with	O
+Guillain	B-DISEASE
+-	I-DISEASE
+Barre	I-DISEASE
+syndrome	I-DISEASE
+after	O
+ascending	B-SYMPTOM
+weakness	I-SYMPTOM
+and	O
+areflexia	B-SYMPTOM
+.	O
+
+# id = gold-125
+IVIG	B-MEDICATION
+0.4	B-DOSAGE
+g	I-DOSAGE
+/	I-DOSAGE
+kg	I-DOSAGE
+daily	O
+for	O
+five	O
+days	O
+was	O
+given	O
+.	O
+
+# id = gold-126
+Chloe	B-PATIENT
+Dubois	I-PATIENT
+has	O
+cystic	B-DISEASE
+fibrosis	I-DISEASE
+and	O
+takes	O
+Creon	B-MEDICATION
+with	O
+meals	O
+.	O
+
+# id = gold-127
+Abdul	B-PATIENT
+Rahman	I-PATIENT
+presented	O
+with	O
+scrotal	B-SYMPTOM
+swelling	I-SYMPTOM
+and	O
+fever	B-SYMPTOM
+;	O
+diagnosed	O
+with	O
+epididymo	B-DISEASE
+-	I-DISEASE
+orchitis	I-DISEASE
+.	O
+
+# id = gold-128
+Doxy	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+bd	O
+for	O
+14	O
+days	O
+advised	O
+.	O
+
+# id = gold-129
+Mei	B-PATIENT
+Lin	I-PATIENT
+has	O
+lupus	B-DISEASE
+nephritis	I-DISEASE
+and	O
+was	O
+pulsed	O
+with	O
+Solu	B-MEDICATION
+-	I-MEDICATION
+Medrol	I-MEDICATION
+500	B-DOSAGE
+mg	I-DOSAGE
+.	O
+
+# id = gold-130
+family	O
+hx	O
+of	O
+Huntington's	B-DISEASE
+disease	I-DISEASE
+in	O
+paternal	O
+uncle	O
+.	O
+
+# id = gold-131
+Rohan	B-PATIENT
+Kulkarni	I-PATIENT
+reports	O
+vertigo	B-SYMPTOM
+,	O
+tinnitus	B-SYMPTOM
+and	O
+hearing	B-SYMPTOM
+loss	I-SYMPTOM
+;	O
+likely	O
+Meniere's	B-DISEASE
+disease	I-DISEASE
+.	O
+
+# id = gold-132
+Betahistine	B-MEDICATION
+16	B-DOSAGE
+mg	I-DOSAGE
+tds	O
+started	O
+.	O
+
+# id = gold-133
+Fiona	B-PATIENT
+Walsh	I-PATIENT
+was	O
+treated	O
+for	O
+scabies	B-DISEASE
+with	O
+permethrin	B-MEDICATION
+cream	O
+.	O
+
+# id = gold-134
+Tariq	B-PATIENT
+Mahmood	I-PATIENT
+has	O
+alcohol	B-DISEASE
+use	I-DISEASE
+disorder	I-DISEASE
+and	O
+presented	O
+with	O
+tremulousness	B-SYMPTOM
+and	O
+hallucinations	B-SYMPTOM
+.	O
+
+# id = gold-135
+CIWA	O
+protocol	O
+with	O
+chlordiazepoxide	B-MEDICATION
+25	B-DOSAGE
+mg	I-DOSAGE
+qid	O
+.	O
+
+# id = gold-136
+Elena	B-PATIENT
+Popescu	I-PATIENT
+was	O
+found	O
+to	O
+have	O
+thrombocytopenia	B-DISEASE
+with	O
+petechiae	B-SYMPTOM
+on	O
+both	O
+legs	O
+.	O
+
+# id = gold-137
+denies	O
+epistaxis	B-SYMPTOM
+or	O
+menorrhagia	B-SYMPTOM
+.	O
+
+# id = gold-138
+Samuel	B-PATIENT
+Osei	I-PATIENT
+has	O
+sickle	B-DISEASE
+cell	I-DISEASE
+trait	I-DISEASE
+and	O
+G	B-DISEASE
+6	I-DISEASE
+PD	I-DISEASE
+deficiency	I-DISEASE
+.	O
+
+# id = gold-139
+Ishita	B-PATIENT
+Banerjee	I-PATIENT
+developed	O
+Stevens	B-DISEASE
+-	I-DISEASE
+Johnson	I-DISEASE
+syndrome	I-DISEASE
+after	O
+starting	O
+lamotrigine	B-MEDICATION
+.	O
+
+# id = gold-140
+Carlos	B-PATIENT
+Mendes	I-PATIENT
+presented	O
+with	O
+painful	B-SYMPTOM
+vesicles	I-SYMPTOM
+over	O
+the	O
+lip	O
+;	O
+Valtrex	B-MEDICATION
+1	B-DOSAGE
+g	I-DOSAGE
+bd	O
+given	O
+.	O
+
+# id = gold-141
+Anjali	B-PATIENT
+Rao	I-PATIENT
+is	O
+on	O
+Glycomet	B-MEDICATION
+500	B-DOSAGE
+and	O
+Januvia	B-MEDICATION
+100	B-DOSAGE
+mg	I-DOSAGE
+for	O
+sugar	O
+control	O
+.	O
+
+# id = gold-142
+Patrick	B-PATIENT
+Doyle	I-PATIENT
+has	O
+aortic	B-DISEASE
+stenosis	I-DISEASE
+with	O
+exertional	B-SYMPTOM
+syncope	I-SYMPTOM
+.	O
+
+# id = gold-143
+possible	O
+infective	B-DISEASE
+endocarditis	I-DISEASE
+;	O
+blood	O
+cultures	O
+x	O
+3	O
+drawn	O
+.	O
+
+# id = gold-144
+Yusuf	B-PATIENT
+Celik	I-PATIENT
+reports	O
+floaters	B-SYMPTOM
+and	O
+flashes	B-SYMPTOM
+of	I-SYMPTOM
+light	I-SYMPTOM
+in	O
+the	O
+left	O
+eye	O
+.	O
+
+# id = gold-145
+Naveen	B-PATIENT
+Reddy	I-PATIENT
+has	O
+leptospirosis	B-DISEASE
+with	O
+conjunctival	B-SYMPTOM
+suffusion	I-SYMPTOM
+and	O
+calf	B-SYMPTOM
+tenderness	I-SYMPTOM
+.	O
+
+# id = gold-146
+Crystalline	B-MEDICATION
+penicillin	I-MEDICATION
+1.5	B-DOSAGE
+million	I-DOSAGE
+units	I-DOSAGE
+IV	O
+q	O
+6	O
+h	O
+started	O
+.	O
+
+# id = gold-147
+Emma	B-PATIENT
+Johansson	I-PATIENT
+presented	O
+with	O
+hyperemesis	B-DISEASE
+gravidarum	I-DISEASE
+and	O
+was	O
+given	O
+Zofran	B-MEDICATION
+4	B-DOSAGE
+mg	I-DOSAGE
+IV	O
+.	O
+
+# id = gold-148
+Leila	B-PATIENT
+Haddad	I-PATIENT
+has	O
+Takayasu	B-DISEASE
+arteritis	I-DISEASE
+with	O
+claudication	B-SYMPTOM
+of	O
+the	O
+arms	O
+;	O
+on	O
+Wysolone	B-MEDICATION
+30	B-DOSAGE
+mg	I-DOSAGE
+daily	O
+.	O
+
+# id = gold-149
+Dev	B-PATIENT
+Anand	I-PATIENT
+was	O
+brought	O
+in	O
+with	O
+snake	B-DISEASE
+bite	I-DISEASE
+and	O
+local	B-SYMPTOM
+swelling	I-SYMPTOM
+;	O
+anti	B-MEDICATION
+-	I-MEDICATION
+snake	I-MEDICATION
+venom	I-MEDICATION
+10	B-DOSAGE
+vials	I-DOSAGE
+given	O
+.	O
+

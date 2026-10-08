@@ -1,0 +1,96 @@
+{
+  "train": {
+    "sentences": 11340,
+    "tokens": 219463,
+    "by_source": {
+      "maccrobat": 3112,
+      "bc5cdr": 5228,
+      "synthetic": 3000
+    },
+    "entities": {
+      "SYMPTOM": 3924,
+      "DISEASE": 6892,
+      "MEDICATION": 7813,
+      "DOSAGE": 1572,
+      "PATIENT": 1341
+    }
+  },
+  "dev": {
+    "sentences": 6290,
+    "tokens": 128001,
+    "by_source": {
+      "maccrobat": 660,
+      "bc5cdr": 5330,
+      "synthetic": 300
+    },
+    "entities": {
+      "SYMPTOM": 643,
+      "DISEASE": 4611,
+      "DOSAGE": 176,
+      "MEDICATION": 5667,
+      "PATIENT": 143
+    }
+  },
+  "test_maccrobat": {
+    "sentences": 769,
+    "tokens": 17467,
+    "by_source": {
+      "maccrobat": 769
+    },
+    "entities": {
+      "MEDICATION": 177,
+      "DOSAGE": 72,
+      "DISEASE": 213,
+      "SYMPTOM": 493
+    }
+  },
+  "test_bc5cdr": {
+    "sentences": 5865,
+    "tokens": 116318,
+    "by_source": {
+      "bc5cdr": 5865
+    },
+    "entities": {
+      "MEDICATION": 5385,
+      "DISEASE": 4424
+    }
+  },
+  "test_ncbi": {
+    "sentences": 941,
+    "tokens": 24497,
+    "by_source": {
+      "ncbi": 941
+    },
+    "entities": {
+      "DISEASE": 960
+    }
+  },
+  "test_synthetic": {
+    "sentences": 600,
+    "tokens": 6723,
+    "by_source": {
+      "synthetic": 600
+    },
+    "entities": {
+      "PATIENT": 328,
+      "DOSAGE": 272,
+      "MEDICATION": 354,
+      "SYMPTOM": 291,
+      "DISEASE": 364
+    }
+  },
+  "test_gold": {
+    "sentences": 150,
+    "tokens": 1744,
+    "by_source": {
+      "gold": 150
+    },
+    "entities": {
+      "PATIENT": 78,
+      "DISEASE": 102,
+      "MEDICATION": 83,
+      "DOSAGE": 75,
+      "SYMPTOM": 110
+    }
+  }
+}

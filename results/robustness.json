@@ -1,0 +1,104 @@
+{
+  "maccrobat": {
+    "rules": {
+      "clean": 0.389,
+      "lowercase": 0.389,
+      "uppercase": 0.389,
+      "typos": 0.3627,
+      "no_punct": 0.3944
+    },
+    "crf": {
+      "clean": 0.4698,
+      "lowercase": 0.4629,
+      "uppercase": 0.3277,
+      "typos": 0.4384,
+      "no_punct": 0.427
+    },
+    "pubmedbert": {
+      "clean": 0.651,
+      "lowercase": 0.651,
+      "uppercase": 0.651,
+      "typos": 0.6141,
+      "no_punct": 0.6107
+    },
+    "biobert": {
+      "clean": 0.6337,
+      "lowercase": 0.6337,
+      "uppercase": 0.6337,
+      "typos": 0.5761,
+      "no_punct": 0.5707
+    },
+    "bioclinical-modernbert": {
+      "clean": 0.6266,
+      "lowercase": 0.604,
+      "uppercase": 0.3108,
+      "typos": 0.5896,
+      "no_punct": 0.5514
+    },
+    "bert-base": {
+      "clean": 0.5889,
+      "lowercase": 0.5744,
+      "uppercase": 0.0,
+      "typos": 0.5489,
+      "no_punct": 0.5387
+    },
+    "gliner": {
+      "clean": 0.4785,
+      "lowercase": 0.4721,
+      "uppercase": 0.3631,
+      "typos": 0.4364,
+      "no_punct": 0.4341
+    }
+  },
+  "gold": {
+    "rules": {
+      "clean": 0.8558,
+      "lowercase": 0.7391,
+      "uppercase": 0.7391,
+      "typos": 0.7859,
+      "no_punct": 0.8461
+    },
+    "crf": {
+      "clean": 0.8551,
+      "lowercase": 0.7182,
+      "uppercase": 0.6933,
+      "typos": 0.8251,
+      "no_punct": 0.8184
+    },
+    "pubmedbert": {
+      "clean": 0.9232,
+      "lowercase": 0.9232,
+      "uppercase": 0.9232,
+      "typos": 0.898,
+      "no_punct": 0.9087
+    },
+    "biobert": {
+      "clean": 0.8997,
+      "lowercase": 0.8997,
+      "uppercase": 0.8997,
+      "typos": 0.8571,
+      "no_punct": 0.8521
+    },
+    "bioclinical-modernbert": {
+      "clean": 0.9113,
+      "lowercase": 0.8872,
+      "uppercase": 0.5026,
+      "typos": 0.8872,
+      "no_punct": 0.843
+    },
+    "bert-base": {
+      "clean": 0.8647,
+      "lowercase": 0.787,
+      "uppercase": 0.0044,
+      "typos": 0.8414,
+      "no_punct": 0.8434
+    },
+    "gliner": {
+      "clean": 0.9251,
+      "lowercase": 0.9129,
+      "uppercase": 0.7891,
+      "typos": 0.9041,
+      "no_punct": 0.9083
+    }
+  }
+}

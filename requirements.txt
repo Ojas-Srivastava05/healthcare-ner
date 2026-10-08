@@ -1,0 +1,42 @@
+# Core data + evaluation
+datasets>=2.19,<4
+pandas>=2.1
+numpy>=1.26,<2.0
+pyyaml>=6.0
+faker>=25.0
+seqeval==1.2.2
+scikit-learn>=1.4
+sklearn-crfsuite>=0.5.0
+matplotlib>=3.8
+tqdm>=4.66
+
+# Level 1 toolkits + clinical context layer
+spacy>=3.7.4,<3.8.0
+scispacy==0.5.5
+medspacy>=1.3.1
+presidio-analyzer>=2.2.354
+presidio-anonymizer>=2.2.354
+
+# Deep learning (local inference; training runs on Kaggle GPU)
+torch>=2.2
+transformers>=4.48
+peft>=0.13
+gliner>=0.2.16
+pytorch-crf==0.7.2
+accelerate>=0.34
+
+# Serving
+streamlit>=1.38
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+
+# Tooling
+pytest>=8.0
+kaggle>=1.7
+mlflow-skinny>=2.15
+gensim>=4.3
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29
+python-pptx>=1.0

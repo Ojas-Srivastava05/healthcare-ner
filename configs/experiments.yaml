@@ -1,0 +1,63 @@
+# Single source of truth for every experiment. Local scripts and Kaggle jobs read this file.
+seed: 13
+seeds: [13, 21, 42]
+
+data:
+  maccrobat_split: [0.70, 0.15, 0.15]   # by document
+  synthetic: {n_train: 3000, n_dev: 300, n_test: 600, vocab_holdout: 0.2}
+  test_sets: [maccrobat, bc5cdr, ncbi, synthetic, gold]
+
+level1:
+  rules_lexicon: {}
+  rules_traindict: {min_count: 2}
+  toolkits: [scispacy_bc5cdr, presidio, scispacy_presidio_dosage]
+
+level2:
+  crf: {c1: 0.05, c2: 0.05, max_iterations: 150, all_possible_transitions: true}
+
+level3:
+  bilstm_crf:
+    word_dim: 100
+    char_dim: 30
+    char_filters: 50
+    hidden: 200
+    dropout: 0.5
+    epochs: 15
+    batch_size: 32
+    lr: 0.001
+  embedding_ablation: [random, word2vec, fasttext, glove, pubmed_w2v]
+
+level4:
+  models:
+    bert-base: bert-base-cased
+    biobert: dmis-lab/biobert-base-cased-v1.2
+    pubmedbert: microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext
+    bioclinical-modernbert: thomas-sounack/BioClinical-ModernBERT-base
+  train: {epochs: 3, lr: 3.0e-5, batch_size: 32, max_length: 192, warmup_ratio: 0.1, weight_decay: 0.01}
+  peft:
+    base: pubmedbert
+    methods: [full, lora, qlora]
+    lora: {r: 8, alpha: 16, dropout: 0.1, lr: 3.0e-4}
+    ranks: [4, 8, 16]
+    train_fractions: [0.1, 0.5, 1.0]
+  multi_corpus: {base: pubmedbert, heads: [maccrobat, bc5cdr, synthetic]}
+
+level5:
+  gliner:
+    models: [Ihor/gliner-biomed-base-v1.0, Ihor/gliner-biomed-bi-base-v1.0]
+    labels: {DISEASE: disease, MEDICATION: drug, DOSAGE: dosage, SYMPTOM: symptom, PATIENT: patient name}
+    threshold: 0.4
+    few_shot: [10, 50, 100]
+  llm:
+    model: Qwen/Qwen2.5-7B-Instruct      # ungated fallback for meta-llama/Llama-3.1-8B-Instruct
+    eval_sample_per_set: 200
+    few_shot_k: 5
+    qlora: {r: 16, alpha: 32, epochs: 1, lr: 2.0e-4, max_train: 3000}
+    self_consistency: {samples: 5, temperature: 0.7, vote: 0.5}
+
+level6:
+  data_fractions: [0.01, 0.1, 0.5, 1.0]
+  synthetic_mix: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+  synthetic_mix_total: 4000
+  cross_corpus_train: [maccrobat, bc5cdr, synthetic, all]
+  robustness: [typos, abbreviations, lowercase]

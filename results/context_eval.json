@@ -1,0 +1,366 @@
+{
+  "test_gold": {
+    "n_entities": 295,
+    "gold_distribution": {
+      "null": 256,
+      "negated": 22,
+      "family": 7,
+      "hypothetical": 10
+    },
+    "negex_window": {
+      "negated": {
+        "precision": 0.955,
+        "recall": 0.955,
+        "f1": 0.955,
+        "support": 22
+      },
+      "family": {
+        "precision": 1.0,
+        "recall": 0.857,
+        "f1": 0.923,
+        "support": 7
+      },
+      "hypothetical": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.947,
+        "support": 10
+      },
+      "accuracy": 0.986,
+      "macro_f1": 0.942
+    },
+    "context": {
+      "negated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 22
+      },
+      "family": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      },
+      "hypothetical": {
+        "precision": 0.857,
+        "recall": 0.6,
+        "f1": 0.706,
+        "support": 10
+      },
+      "accuracy": 0.983,
+      "macro_f1": 0.902
+    },
+    "context+": {
+      "negated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 22
+      },
+      "family": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      },
+      "hypothetical": {
+        "precision": 0.909,
+        "recall": 1.0,
+        "f1": 0.952,
+        "support": 10
+      },
+      "accuracy": 0.997,
+      "macro_f1": 0.984
+    }
+  },
+  "test_synthetic": {
+    "n_entities": 1009,
+    "gold_distribution": {
+      "null": 760,
+      "family": 43,
+      "hypothetical": 87,
+      "negated": 119
+    },
+    "negex_window": {
+      "negated": {
+        "precision": 1.0,
+        "recall": 0.672,
+        "f1": 0.804,
+        "support": 119
+      },
+      "family": {
+        "precision": 1.0,
+        "recall": 0.93,
+        "f1": 0.964,
+        "support": 43
+      },
+      "hypothetical": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 87
+      },
+      "accuracy": 0.958,
+      "macro_f1": 0.923
+    },
+    "context": {
+      "negated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 119
+      },
+      "family": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 43
+      },
+      "hypothetical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 87
+      },
+      "accuracy": 0.914,
+      "macro_f1": 0.667
+    },
+    "context+": {
+      "negated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 119
+      },
+      "family": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 43
+      },
+      "hypothetical": {
+        "precision": 0.702,
+        "recall": 1.0,
+        "f1": 0.825,
+        "support": 87
+      },
+      "accuracy": 0.963,
+      "macro_f1": 0.942
+    }
+  },
+  "maccrobat_all": {
+    "n_entities": 5820,
+    "gold_distribution": {
+      "null": 4732,
+      "negated": 898,
+      "hypothetical": 190
+    },
+    "negex_window": {
+      "negated": {
+        "precision": 0.926,
+        "recall": 0.572,
+        "f1": 0.708,
+        "support": 898
+      },
+      "family": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "hypothetical": {
+        "precision": 0.641,
+        "recall": 0.132,
+        "f1": 0.218,
+        "support": 190
+      },
+      "accuracy": 0.896,
+      "macro_f1": 0.463
+    },
+    "context": {
+      "negated": {
+        "precision": 0.764,
+        "recall": 0.71,
+        "f1": 0.736,
+        "support": 898
+      },
+      "family": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "hypothetical": {
+        "precision": 0.491,
+        "recall": 0.147,
+        "f1": 0.227,
+        "support": 190
+      },
+      "accuracy": 0.886,
+      "macro_f1": 0.481
+    },
+    "context+": {
+      "negated": {
+        "precision": 0.764,
+        "recall": 0.71,
+        "f1": 0.736,
+        "support": 898
+      },
+      "family": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "hypothetical": {
+        "precision": 0.5,
+        "recall": 0.211,
+        "f1": 0.296,
+        "support": 190
+      },
+      "accuracy": 0.887,
+      "macro_f1": 0.516
+    }
+  },
+  "learned_vs_rules": {
+    "test_maccrobat": {
+      "context+": {
+        "negated": {
+          "precision": 0.676,
+          "recall": 0.721,
+          "f1": 0.698,
+          "support": 136
+        },
+        "family": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "hypothetical": {
+          "precision": 0.3,
+          "recall": 0.111,
+          "f1": 0.162,
+          "support": 27
+        },
+        "accuracy": 0.87,
+        "macro_f1": 0.43
+      },
+      "learned_lr": {
+        "negated": {
+          "precision": 0.781,
+          "recall": 0.787,
+          "f1": 0.784,
+          "support": 136
+        },
+        "family": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "hypothetical": {
+          "precision": 0.421,
+          "recall": 0.296,
+          "f1": 0.348,
+          "support": 27
+        },
+        "accuracy": 0.899,
+        "macro_f1": 0.566
+      }
+    },
+    "test_gold": {
+      "context+": {
+        "negated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22
+        },
+        "family": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 7
+        },
+        "hypothetical": {
+          "precision": 0.909,
+          "recall": 1.0,
+          "f1": 0.952,
+          "support": 10
+        },
+        "accuracy": 0.997,
+        "macro_f1": 0.984
+      },
+      "learned_lr": {
+        "negated": {
+          "precision": 0.957,
+          "recall": 1.0,
+          "f1": 0.978,
+          "support": 22
+        },
+        "family": {
+          "precision": 1.0,
+          "recall": 0.857,
+          "f1": 0.923,
+          "support": 7
+        },
+        "hypothetical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "accuracy": 0.993,
+        "macro_f1": 0.967
+      }
+    },
+    "test_synthetic": {
+      "context+": {
+        "negated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 119
+        },
+        "family": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 43
+        },
+        "hypothetical": {
+          "precision": 0.702,
+          "recall": 1.0,
+          "f1": 0.825,
+          "support": 87
+        },
+        "accuracy": 0.963,
+        "macro_f1": 0.942
+      },
+      "learned_lr": {
+        "negated": {
+          "precision": 0.783,
+          "recall": 1.0,
+          "f1": 0.878,
+          "support": 119
+        },
+        "family": {
+          "precision": 1.0,
+          "recall": 0.884,
+          "f1": 0.938,
+          "support": 43
+        },
+        "hypothetical": {
+          "precision": 0.956,
+          "recall": 1.0,
+          "f1": 0.978,
+          "support": 87
+        },
+        "accuracy": 0.958,
+        "macro_f1": 0.931
+      }
+    }
+  }
+}

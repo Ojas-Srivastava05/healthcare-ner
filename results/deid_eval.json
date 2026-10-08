@@ -1,0 +1,56 @@
+{
+  "test_gold": {
+    "presidio": {
+      "name_token_recall": 0.923,
+      "clinical_overmask_rate": 0.0449,
+      "name_tokens": 156
+    },
+    "obi": {
+      "name_token_recall": 0.987,
+      "clinical_overmask_rate": 0.0,
+      "name_tokens": 156
+    },
+    "ner": {
+      "name_token_recall": 1.0,
+      "clinical_overmask_rate": 0.0,
+      "name_tokens": 156
+    },
+    "obi+ner": {
+      "name_token_recall": 1.0,
+      "clinical_overmask_rate": 0.0,
+      "name_tokens": 156
+    },
+    "union": {
+      "name_token_recall": 1.0,
+      "clinical_overmask_rate": 0.0449,
+      "name_tokens": 156
+    }
+  },
+  "test_synthetic": {
+    "presidio": {
+      "name_token_recall": 0.794,
+      "clinical_overmask_rate": 0.0406,
+      "name_tokens": 626
+    },
+    "obi": {
+      "name_token_recall": 0.939,
+      "clinical_overmask_rate": 0.0,
+      "name_tokens": 626
+    },
+    "ner": {
+      "name_token_recall": 0.973,
+      "clinical_overmask_rate": 0.0,
+      "name_tokens": 626
+    },
+    "obi+ner": {
+      "name_token_recall": 0.995,
+      "clinical_overmask_rate": 0.0,
+      "name_tokens": 626
+    },
+    "union": {
+      "name_token_recall": 0.995,
+      "clinical_overmask_rate": 0.0406,
+      "name_tokens": 626
+    }
+  }
+}

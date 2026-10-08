@@ -1,0 +1,16 @@
+<View>
+  <Labels name="label" toName="text">
+    <Label value="DISEASE" background="#e6550d"/>
+    <Label value="MEDICATION" background="#3182bd"/>
+    <Label value="DOSAGE" background="#31a354"/>
+    <Label value="SYMPTOM" background="#756bb1"/>
+    <Label value="PATIENT" background="#de2d26"/>
+  </Labels>
+  <Choices name="context" toName="text" perRegion="true" choice="single">
+    <Choice value="affirmed"/>
+    <Choice value="negated"/>
+    <Choice value="family"/>
+    <Choice value="hypothetical"/>
+  </Choices>
+  <Text name="text" value="$text"/>
+</View>

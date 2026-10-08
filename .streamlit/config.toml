@@ -1,0 +1,10 @@
+[server]
+# The source watcher walks every imported module, which triggers transformers' lazy vision imports.
+fileWatcherType = "none"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"

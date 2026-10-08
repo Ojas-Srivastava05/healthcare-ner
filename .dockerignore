@@ -1,0 +1,13 @@
+.venv
+.git
+mlruns
+kaggle/_build
+kaggle/_outputs
+data/raw/maccrobat2020
+results/predictions
+notebooks
+report
+**/__pycache__
+models/L4-bert-base-full-s13
+models/L4-biobert-full-s13
+models/L4-bioclinical-modernbert-full-s13
