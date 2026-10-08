@@ -114,13 +114,14 @@ print(m)
 print(f"{sum(p.numel() for p in m.parameters())/1e6:.2f}M parameters")"""),
         code("""from pathlib import Path
 d = ROOT / "models" / "L3-bilstm-pubmed_w2v-s13"
-if d.exists():
+wt = d / "model.pt"
+if wt.exists():
     from src.models.bilstm_crf import BiLSTMNER
     bl = BiLSTMNER(d)
     for s in ["Mr. Arjun Mehta was given amoxicillin 500 mg for otitis media .", "No evidence of DVT ."]:
         t = s.split(); print(show(t, bl.predict([t])[0]))
 else:
-    print("model not downloaded")"""),
+    print(f"BiLSTM weights not available at {wt}; metrics below still load from results/")"""),
         md("## Embedding ablation and seeds"),
         code("""metrics_table([f"L3-bilstm-{e}-s13" for e in ["random", "word2vec", "fasttext", "glove", "pubmed_w2v"]] +
               ["L3-bilstm-pubmed_w2v-s21", "L3-bilstm-pubmed_w2v-s42", "L3-bilstm-random-s21", "L3-bilstm-random-s42"])"""),

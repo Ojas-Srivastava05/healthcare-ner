@@ -15,7 +15,7 @@ Strict entity-level F1 (exact span and type). ± = std over 3 seeds. Full table:
 |---|---|---|---|---|---|---|
 | L1 Rules + dictionary | 0.389 | 0.628 | 0.177 | 0.856 | - | 3,276 |
 | L2 CRF | 0.470 | 0.790 | 0.417 | 0.855 | 0.1M | 4,428 (CPU) |
-| L3 BiLSTM-CRF (PubMed word2vec) | TODO | TODO | TODO | TODO | TODO | TODO |
+| L3 BiLSTM-CRF (PubMed word2vec) | 0.559 ± 0.009 | 0.823 ± 0.004 | 0.439 ± 0.025 | 0.838 ± 0.031 | 9.6M | 659 |
 | L4 PubMedBERT (full fine-tuning) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
 | L4 PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.3M trainable | 547 |
 | L5 GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
