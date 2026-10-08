@@ -173,7 +173,11 @@ ambiguities B reported (locations on symptoms, severity words, negated/planned d
 
 ### 4.4 LLM-generated synthetic notes
 
-TODO_LLMSYNTH_DATA
+Qwen2.5-7B-Instruct wrote 400 free-text clinical notes (`llm_notes_raw.jsonl`). Dual-encoder filtering
+(PubMedBERT + BioClinical ModernBERT agreement, token confidence >= 0.9, patient-name repair) kept
+**848** sentences (`kaggle/extra_data/llm_synthetic.jsonl`; `results/llm_synthetic_stats.json`):
+2,701 candidate sentences -> 2,027 agreed -> 1,756 confident; entity counts PATIENT 285, SYMPTOM 626,
+DISEASE 447, MEDICATION 260, DOSAGE 229.
 
 ---
 

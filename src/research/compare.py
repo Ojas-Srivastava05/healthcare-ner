@@ -49,6 +49,8 @@ MAIN_ROWS = [
     ("L6 Ensemble: PubMedBERT 3 seeds (2/3)", "L6-ensemble-pubmedbert-seeds-k2", False),
     ("L6 Ensemble: 4 encoders (2/4)", "L6-ensemble-encoders-k2", False),
     ("L6 Ensemble: diverse 5 (3/5)", "L6-ensemble-diverse-k3", False),
+    ("L6 PubMedBERT + LLM silver notes", "L6-llmsynth-pubmedbert", False),
+    ("L6 PubMedBERT LLM silver (no templates)", "L6-llmsynth-only-mix", False),
 ]
 LLM_ROWS = [("L5 Qwen2.5-7B zero-shot", "L5-qwen2.5-7b-zeroshot"), ("L5 Qwen2.5-7B 5-shot", "L5-qwen2.5-7b-fewshot5"),
             ("L5 Qwen2.5-7B QLoRA", "L5-qwen2.5-7b-qlora"), ("L5 Qwen2.5-7B QLoRA + SC5", "L5-qwen2.5-7b-qlora-sc5")]
