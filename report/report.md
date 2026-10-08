@@ -206,11 +206,23 @@ Presidio, `obi/deid_roberta_i2b2`, our NER, and combinations. `structured_output
 
 ### 6.1 Main comparison (`results/main_table.md`)
 
-TODO_MAIN_TABLE
+Full table: [`results/main_table.md`](../results/main_table.md). Headline rows (strict F1):
+
+| Model | MACCROBAT | BC5CDR | NCBI | Gold | Params | Sent/s |
+|---|---|---|---|---|---|---|
+| L1 Rules + dictionary | 0.389 | 0.628 | 0.177 | 0.856 | - | 3,276 |
+| L1 HunFlair2 | 0.310 | 0.875 | **0.949** | 0.469 | - | 67 |
+| L2 CRF | 0.470 | 0.790 | 0.417 | 0.855 | 0.1M | 4,428 |
+| L3 BiLSTM-CRF (PubMed w2v) | 0.559 ± 0.009 | 0.823 ± 0.004 | 0.439 ± 0.025 | 0.838 ± 0.031 | 9.6M | 659 |
+| L4 PubMedBERT (full FT) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
+| L4 PubMedBERT LoRA r8 | 0.615 | 0.857 | 0.700 | 0.920 | 0.30M trainable | 644 |
+| L4 PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.30M trainable | 547 |
+| L5 GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
+| L6 Ensemble (PubMedBERT 3 seeds, 2/3) | **0.674** | 0.886 | 0.717 | 0.926 | - | - |
 
 Key observations:
 
-* **Each level helps on real clinical text**: rules 0.39 -> CRF 0.47 -> BiLSTM-CRF TODO_BILSTM_MAC -> PubMedBERT 0.66
+* **Each level helps on real clinical text**: rules 0.39 -> CRF 0.47 -> BiLSTM-CRF 0.56 -> PubMedBERT 0.66
   on MACCROBAT; the ensemble reaches 0.67.
 * **Domain pre-training matters**: PubMedBERT beats BERT-base by 6.8 points on MACCROBAT and 12.7 on NCBI,
   well beyond seed noise (std <= 0.016). BioClinical ModernBERT, despite clinical pre-training, trails PubMedBERT
