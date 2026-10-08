@@ -47,7 +47,12 @@ skipped steps, and list them in the README under "Remaining steps".
    an independent AI annotator working blind from `docs/annotation_guidelines.md`; token kappa 0.996, entity F1 0.997, context
    kappa 0.896 on matched entities. State plainly that this is AI-vs-author agreement, **not** human IAA, and is inflated (short
    notes, same author as the guidelines, similar model); a human second annotation via `data/gold/label_studio/` is future work.
-   Add the same caveat to `docs/annotation_guidelines.md` ("Agreement" section) and the README.
+   Add the same caveat to `docs/annotation_guidelines.md` ("Agreement" section) and the README. In that section also
+   list the guideline ambiguities annotator B reported, with a proposed rule for each:
+   (a) symptoms with locations ("numbness in both legs", "chest pain radiating to the left arm") - core symptom only?;
+   (b) severity words ("severe back pain" vs the "severe asthma" example); (c) negated drugs ("avoid ibuprofen");
+   (d) planned treatments ("Keytruda was planned" = hyp?, "Plan: azithromycin" = affirmed?); (e) "likely X" as hypothetical;
+   (f) "erythema nodosum" SYMPTOM vs DISEASE; (g) whether dosages inherit their drug's context; (h) "two tablets" as DOSAGE.
 9. README headline table: replace TODO cells.
 10. `python scripts/build_notebooks.py` - all 7 notebooks must report `errors: 0`; cells needing unavailable weights should check
     for the file and print a note instead of failing. Commit executed notebooks.
