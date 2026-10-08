@@ -47,8 +47,33 @@ Notes 101-150 (after the `# ---- hard subset` marker) deliberately contain brand
 terms, misspellings, lowercase text and abbreviations. Annotate the *intended* entity even if misspelled
 (*[ibuprophen](MEDICATION)*).
 
+## Agreement
+
+We doubly annotated 60 notes (40 core + 20 hard; `data/gold/iaa_subset_raw.txt`). Annotator A is the
+author of these guidelines; annotator B is an **independent AI annotator** working blind from this
+document only (`gold_annotations_B.txt`). Measured agreement (`results/iaa.json`): token-level Cohen's
+kappa **0.996**, entity-level F1 **0.997**, context kappa on matched entities **0.896**.
+
+**This is AI-vs-author agreement, not human inter-annotator agreement.** The numbers are inflated:
+notes are short, annotator A wrote the guidelines, and annotator B is a similar model family. A human
+second pass via `data/gold/label_studio/` remains future work; until then, treat gold-set comparisons
+of 1-2 F1 points as non-significant.
+
+### Guideline ambiguities reported by annotator B (proposed rules)
+
+| # | Ambiguity | Proposed rule |
+|---|---|---|
+| (a) | Symptoms with locations (*numbness in both legs*, *chest pain radiating to the left arm*) | Annotate the **core symptom only** (*numbness*, *chest pain*); location phrases are not part of the span unless they change the concept (e.g. *leg swelling*). |
+| (b) | Severity words (*severe back pain* vs the *severe asthma* example) | Include severity only when it is part of a named condition (*severe asthma* as DISEASE modifier). For symptoms, exclude standalone severity (*severe* in *severe back pain*). |
+| (c) | Negated drugs (*avoid ibuprofen*) | Tag the drug as MEDICATION with context `neg` (same as *denies / no / without*). |
+| (d) | Planned treatments (*Keytruda was planned*; *Plan: azithromycin*) | *was planned* / *would start* / conditional plans → MEDICATION with `hyp`. Imperative plan lines after a confirmed diagnosis (*Plan: azithromycin*) → affirmed (no context). |
+| (e) | *likely X* / *suspected X* / *possible X* | Always `hyp` on the entity. |
+| (f) | *erythema nodosum* as SYMPTOM vs DISEASE | Prefer **SYMPTOM** when listed among presenting signs; **DISEASE** only when used as a standalone diagnosis. |
+| (g) | Do dosages inherit their drug's context? | Yes: if the drug is `neg`/`hyp`/`fam`, the linked DOSAGE gets the same context. |
+| (h) | *two tablets* / *1-2 tablets* without a unit abbreviation | Count as DOSAGE (amount + unit word); frequency/duration still excluded. |
+
 ## Agreement protocol
 
-1. Both annotators label notes 1-50 independently (Label Studio config: `data/gold/label_studio/`).
+1. Both annotators label the IAA subset independently (Label Studio config: `data/gold/label_studio/`).
 2. Compute token-level Cohen's kappa and entity-level F1 between annotators (`src.data.gold.agreement`).
 3. Discuss disagreements, update these guidelines, then adjudicate the final gold file.

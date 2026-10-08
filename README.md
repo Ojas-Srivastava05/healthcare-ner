@@ -115,7 +115,9 @@ No real patient data is used anywhere.
 
 Not a medical device. Trained on case reports, abstracts and synthetic notes, not hospital EHR notes; BC5CDR
 "Chemical" is broader than "Medication"; PATIENT labels come only from synthetic notes; the gold set is small
-(150 notes). See [the report](report/report.md) Section 10 and the [model cards](report/model_cards/).
+(150 notes). The reported gold-set agreement (token kappa 0.996) is **AI-vs-author**, not human IAA, and is
+inflated — see [`docs/annotation_guidelines.md`](docs/annotation_guidelines.md). See [the report](report/report.md)
+Section 10 and the [model cards](report/model_cards/).
 
 ## Deliverables
 

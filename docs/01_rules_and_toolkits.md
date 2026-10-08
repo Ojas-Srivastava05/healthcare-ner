@@ -43,6 +43,9 @@ What the numbers teach:
   *coverage of your list*, not understanding.
 * **scispaCy is strong in-domain** (0.84 on BC5CDR, the corpus it was trained on) and weak elsewhere:
   0.28 on clinical case reports, partly because it was never taught symptoms or dosages.
+* **HunFlair2** (trained on 30+ biomedical corpora) leads the toolkit baselines on abstracts (0.875 BC5CDR,
+  0.949 NCBI) but only 0.31 on MACCROBAT case reports and 0.47 on our gold notes - the same corpus-bound
+  pattern as scispaCy, at ~67 sent/s.
 * **Precision vs recall**: dictionary rules have high precision and low recall; add a term and recall
   goes up, but so do false positives (*"cold"* the disease vs *"cold"* the temperature).
 

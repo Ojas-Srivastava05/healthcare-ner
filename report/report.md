@@ -162,7 +162,14 @@ mentions; unseen recall is the honest measure of generalisation.
 
 ### 4.3 Gold set and inter-annotator agreement
 
-TODO_IAA
+60 notes (40 core + 20 hard) were doubly annotated. Annotator A is the guideline author; annotator B is an
+independent AI annotator working blind from `docs/annotation_guidelines.md`. Agreement
+(`results/iaa.json`): token kappa **0.996**, entity F1 **0.997**, context kappa on matched entities
+**0.896**. **This is AI-vs-author agreement, not human IAA**, and is inflated (short notes, same author as
+the guidelines, similar model). A human second annotation via Label Studio is future work. Guideline
+ambiguities B reported (locations on symptoms, severity words, negated/planned drugs, *likely X*,
+*erythema nodosum*, dosage context inheritance, *two tablets*) and the proposed rules are listed in
+`docs/annotation_guidelines.md`.
 
 ### 4.4 LLM-generated synthetic notes
 
@@ -269,7 +276,14 @@ which shows the cost of conflicting label definitions - and motivates multi-head
 
 | Model (MACCROBAT) | Clean | lowercase | UPPERCASE | 15% typos | no punctuation |
 |---|---|---|---|---|---|
-TODO_ROBUSTNESS
+| Rules + dict | 0.389 | 0.389 | 0.389 | 0.363 | 0.394 |
+| CRF | 0.470 | 0.463 | 0.328 | 0.438 | 0.427 |
+| BiLSTM-CRF (PubMed w2v) | 0.562 | 0.555 | 0.300 | 0.462 | 0.492 |
+| PubMedBERT (uncased) | **0.651** | **0.651** | **0.651** | **0.614** | **0.611** |
+| BioBERT | 0.634 | 0.634 | 0.634 | 0.576 | 0.571 |
+| BioClinical ModernBERT (cased) | 0.627 | 0.604 | 0.311 | 0.590 | 0.551 |
+| BERT-base (cased) | 0.589 | 0.574 | **0.000** | 0.549 | 0.539 |
+| GLiNER 100-shot | 0.478 | 0.472 | 0.363 | 0.436 | 0.434 |
 
 Casing is the biggest hidden risk: cased models trained on normally-cased text collapse on ALL-CAPS exports
 (BERT-base 0.589 -> 0.000), while uncased PubMedBERT is unaffected. Typos and missing punctuation cost 3-6 points.
@@ -331,7 +345,8 @@ On the gold notes the dominant error is boundaries (58% of 40 errors: *DM* vs *D
 * **Chemical vs Medication mismatch.** BC5CDR "Chemical" includes toxins and illicit substances; mapping it to
   MEDICATION teaches the model to tag e.g. *cocaine* as a medication. We score per source to keep this visible.
 * **Small gold set.** 150 notes give wide confidence intervals (about +/-2.5 F1); differences of 1-2 points on gold
-  are not significant. TODO_IAA_LIMIT
+  are not significant. The reported "IAA" is AI-vs-author agreement (token kappa 0.996), not human IAA, so it
+  does not validate the gold labels the way a second human annotator would.
 * **No real EHR notes.** MIMIC and i2b2 require data-use agreements we did not have; results on real hospital notes
   will be lower.
 * **Privacy.** No real patient data is used. The de-identification component is a research prototype: no automatic
