@@ -91,10 +91,14 @@ toks = "Started metoprolol 25 mg twice daily".split()
 feats = token_features(toks, 1)
 {k: v for k, v in list(feats.items())[:25]}"""),
         md("## 2. Load the trained CRF and tag a sentence"),
-        code("""crf = CRFNER.load(ROOT / "models" / "crf" / "crf.pkl")
-for s in ["Patient was started on atorvastatin 40 mg for hyperlipidemia .",
-          "She reports chest tightness but denies fever ."]:
-    t = s.split(); print(show(t, crf.predict([t])[0]))"""),
+        code("""crf_path = ROOT / "models" / "crf" / "crf.pkl"
+if crf_path.exists():
+    crf = CRFNER.load(crf_path)
+    for s in ["Patient was started on atorvastatin 40 mg for hyperlipidemia .",
+              "She reports chest tightness but denies fever ."]:
+        t = s.split(); print(show(t, crf.predict([t])[0]))
+else:
+    print(f"CRF weights not available at {crf_path}")"""),
         md("## 3. What did it learn? Strongest features and transitions"),
         code("""feat = json.loads((ROOT / "results" / "crf_features.json").read_text())
 pd.DataFrame({t: [f"{n} ({w:.2f})" for n, w in v[:8]] for t, v in feat["top_state_features"].items()})"""),
@@ -133,18 +137,26 @@ else:
         code(SETUP),
         md("## 1. Sub-word alignment: only the first piece of each word carries the label"),
         code("""from src.models.transformer_ner import load_tokenizer, encode
-tok = load_tokenizer(str(ROOT / "models" / "L4-pubmedbert-full-s13"))
-rec = {"tokens": ["Hydroxychloroquine", "200", "mg", "for", "lupus"], "tags": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-DISEASE"]}
-f = encode([rec], tok, 64)[0]
-pd.DataFrame({"piece": tok.convert_ids_to_tokens(f["input_ids"]), "word_id": f["word_ids"], "label_id": f["labels"]}).T"""),
+pb = ROOT / "models" / "L4-pubmedbert-full-s13"
+if (pb / "model.safetensors").exists() or (pb / "pytorch_model.bin").exists() or (pb / "tokenizer.json").exists():
+    tok = load_tokenizer(str(pb))
+    rec = {"tokens": ["Hydroxychloroquine", "200", "mg", "for", "lupus"], "tags": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-DISEASE"]}
+    f = encode([rec], tok, 64)[0]
+    display(pd.DataFrame({"piece": tok.convert_ids_to_tokens(f["input_ids"]), "word_id": f["word_ids"], "label_id": f["labels"]}).T)
+else:
+    print(f"PubMedBERT tokenizer/weights not available at {pb}")"""),
         md("## 2. Inference with the fine-tuned PubMedBERT"),
         code("""from src.models.transformer_ner import TransformerNER
-ner = TransformerNER(ROOT / "models" / "L4-pubmedbert-full-s13")
-sents = ["Mrs. Lakshmi Iyer , 71 , with CKD and atrial fibrillation was started on apixaban 2.5 mg twice daily .",
-         "pt c/o HA and photophobia , given ketorolac 30 mg IV ."]
-for s in sents:
-    t = s.split(); tags, probs = ner.predict_with_probs([t])
-    print([(x, round(p, 2)) for x, p in zip(show(t, tags[0]), [min(probs[0][a:b]) for a, b, _ in spans_from_tags(tags[0])])])"""),
+pb = ROOT / "models" / "L4-pubmedbert-full-s13"
+if (pb / "model.safetensors").exists() or (pb / "pytorch_model.bin").exists():
+    ner = TransformerNER(pb)
+    sents = ["Mrs. Lakshmi Iyer , 71 , with CKD and atrial fibrillation was started on apixaban 2.5 mg twice daily .",
+             "pt c/o HA and photophobia , given ketorolac 30 mg IV ."]
+    for s in sents:
+        t = s.split(); tags, probs = ner.predict_with_probs([t])
+        print([(x, round(p, 2)) for x, p in zip(show(t, tags[0]), [min(probs[0][a:b]) for a, b, _ in spans_from_tags(tags[0])])])
+else:
+    print(f"PubMedBERT weights not available at {pb}; metrics cells below still work from results/")"""),
         md("## 3. Backbones (3 seeds) and PEFT"),
         code("""rows = []
 for b in ["bert-base", "biobert", "pubmedbert", "bioclinical-modernbert"]:
@@ -220,9 +232,13 @@ spans = [(0, 1, "MEDICATION"), (1, 3, "DOSAGE"), (5, 7, "DOSAGE"), (8, 9, "MEDIC
         code("""pd.DataFrame(json.loads((ROOT / "results" / "relation_eval.json").read_text())).T"""),
         md("## 4. The full pipeline -> structured JSON (with de-identification)"),
         code("""from src.context.structured_output import analyze, EXAMPLE_NOTE
-res = analyze(EXAMPLE_NOTE, "pubmedbert", deid="obi+ner")
-print(json.dumps(res["summary"], indent=1)); print(res["deidentified"]["text"])
-pd.DataFrame(res["medications"])[["medication", "dosage", "frequency", "route", "assertion"]]"""),
+pb = ROOT / "models" / "L4-pubmedbert-full-s13"
+if (pb / "model.safetensors").exists() or (pb / "pytorch_model.bin").exists():
+    res = analyze(EXAMPLE_NOTE, "pubmedbert", deid="obi+ner")
+    print(json.dumps(res["summary"], indent=1)); print(res["deidentified"]["text"])
+    display(pd.DataFrame(res["medications"])[["medication", "dosage", "frequency", "route", "assertion"]])
+else:
+    print(f"PubMedBERT weights missing at {pb}; skipping live analyze() demo")"""),
         code("""pd.DataFrame(json.loads((ROOT / "results" / "deid_eval.json").read_text())["test_synthetic"]).T"""),
     ],
 }
