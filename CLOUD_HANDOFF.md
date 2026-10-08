@@ -26,7 +26,8 @@ skipped steps, and list them in the README under "Remaining steps".
    `run kaggle/<script>.py --slug <slug> --no-wait` (max 2 GPU sessions; retry push every 5 min on "Maximum batch GPU session count").
 2. Copy `kaggle/_outputs/<slug>/**/predictions/*` into `results/predictions/`, model dirs (e.g. `models/L3-bilstm-pubmed_w2v-s13`)
    into `models/`, then `python -m src.evaluate score-dir --only L3-`, `--only L4-pubmedbert-lora`, `--only L5-qwen`.
-3. HunFlair2: push `kaggle/run_hunflair.py` as `ner-l1-hunflair` (never pushed yet), fetch, copy, `score-dir --only L1-hunflair2`.
+3. HunFlair2: `ner-l1-hunflair` (`kaggle/run_hunflair.py`) was already pushed and is queued/running - poll it, fetch, copy,
+   `score-dir --only L1-hunflair2`. Re-push only if it errored.
    If it fails twice, document it as not reproducible in `docs/01_rules_and_toolkits.md`.
 4. `python -m src.research.robustness bilstm`. If `models/L4-*-full-s13` or `models/gliner-k100-s13` are missing, fetch
    them from kernel outputs `ner-l4-main` / `ner-l5-gliner` / `ner-l4-peft-l6`.
