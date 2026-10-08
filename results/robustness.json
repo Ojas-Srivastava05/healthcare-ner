@@ -48,6 +48,13 @@
       "uppercase": 0.3631,
       "typos": 0.4364,
       "no_punct": 0.4341
+    },
+    "bilstm": {
+      "clean": 0.5622,
+      "lowercase": 0.5546,
+      "uppercase": 0.2996,
+      "typos": 0.4619,
+      "no_punct": 0.4923
     }
   },
   "gold": {
@@ -99,6 +106,13 @@
       "uppercase": 0.7891,
       "typos": 0.9041,
       "no_punct": 0.9083
+    },
+    "bilstm": {
+      "clean": 0.8062,
+      "lowercase": 0.7913,
+      "uppercase": 0.6244,
+      "typos": 0.6959,
+      "no_punct": 0.7667
     }
   }
 }
