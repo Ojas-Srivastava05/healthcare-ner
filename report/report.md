@@ -236,13 +236,16 @@ Key observations:
 * **GLiNER is the best zero-shot model**: the bi-encoder reaches 0.930 on the gold notes and 0.904 on the hard
   subset without any training - better than every supervised model on the hard subset - but only 0.42 on
   MACCROBAT, whose annotation conventions differ from the label-name semantics.
-* **LLMs**: TODO_LLM_SUMMARY
+* **LLMs** (200-sentence subsets; see `results/llm_subset_table.md`): Qwen2.5-7B zero-shot is weak on real
+  corpora (MACCROBAT 0.334); 5-shot lifts gold to 0.905; QLoRA reaches 0.642 / 0.766 / 0.608 / 0.943
+  (MACCROBAT / BC5CDR / NCBI / gold) vs PubMedBERT 0.686 / 0.879 / 0.739 / 0.923 on the same sentences.
+  Self-consistency (SC5) helps NCBI and gold slightly. Encoders remain the better accuracy-cost trade-off.
 
 ### 6.2 Speed vs accuracy (`figures/speed_accuracy.png`)
 
 Rules (3-11k sent/s) and the CRF (4.4k sent/s, CPU) are 6-30x faster than transformers (345-742 sent/s on a T4);
 GLiNER is 3-5x slower again (44-149 sent/s) because it scores every candidate span; the 7B LLM is orders of
-magnitude slower (TODO_LLM_SPEED). PubMedBERT gives the best accuracy per unit of compute.
+magnitude slower (~0.3-0.9 sent/s; ~1,000x slower than PubMedBERT). PubMedBERT gives the best accuracy per unit of compute.
 
 ### 6.3 Per-type and seen/unseen (`figures/per_type.png`, `figures/seen_unseen.png`)
 
@@ -374,9 +377,10 @@ On the gold notes the dominant error is boundaries (58% of 40 errors: *DM* vs *D
 
 A biomedical transformer fine-tuned on mixed real and synthetic data (PubMedBERT) is the best accuracy-cost
 trade-off for clinical NER; QLoRA matches it with 0.3% of the trainable parameters; GLiNER-BioMed is the right
-tool with little or no labelled data; and LLMs are TODO_LLM_CONCLUSION. Reliability work matters as much as model
-choice: route multi-corpus models, use uncased or case-augmented models, calibrate, ensemble seeds, and add a
-learned context layer.
+tool with little or no labelled data; and LLMs (even QLoRA-tuned) remain far slower than encoders for a small
+accuracy trade-off on exact-match NER - better used as data generators than as online taggers. Reliability work
+matters as much as model choice: route multi-corpus models, use uncased or case-augmented models, calibrate,
+ensemble seeds, and add a learned context layer.
 
 **Future work.** Evaluate on MIMIC / n2c2 notes under a data-use agreement; extend the schema with TEST,
 PROCEDURE and temporal attributes; train the assertion classifier jointly with NER; replace the TF-IDF linker with

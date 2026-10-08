@@ -19,7 +19,7 @@ Strict entity-level F1 (exact span and type). ± = std over 3 seeds. Full table:
 | L4 PubMedBERT (full fine-tuning) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
 | L4 PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.3M trainable | 547 |
 | L5 GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
-| L5 Qwen2.5-7B QLoRA (200-sentence subsets) | TODO | TODO | TODO | TODO | 7.6B | TODO |
+| L5 Qwen2.5-7B QLoRA (200-sentence subsets) | 0.642 | 0.766 | 0.608 | 0.943 | 7.6B | 0.72 |
 | L6 Ensemble (3 PubMedBERT seeds, 2/3 votes) | **0.674** | 0.886 | **0.717** | 0.926 | - | - |
 
 Findings from the research studies ([`docs/06_research_experiments.md`](docs/06_research_experiments.md)):

@@ -95,7 +95,25 @@ case-insensitive token match in the sentence; strings that do not occur are drop
 
 ### 3.3 Results (strict F1 on the 200-sentence subsets)
 
-TODO_LLM_TABLE
+Same random sample for every row (200 sentences per test set, all 150 gold notes; SC5 uses 100).
+Full file: [`results/llm_subset_table.md`](../results/llm_subset_table.md).
+
+| Model | MACCROBAT | BC5CDR | NCBI | Synthetic | Gold | Sent/s (T4) |
+|---|---|---|---|---|---|---|
+| L2 CRF | 0.538 | 0.791 | 0.418 | 0.860 | 0.855 | 4,428 (CPU) |
+| L4 PubMedBERT | **0.686** | **0.879** | **0.739** | 0.960 | 0.923 | 742 |
+| L5 GLiNER-BioMed-bi zero-shot | 0.471 | 0.683 | 0.707 | 0.946 | 0.930 | 132 |
+| L5 GLiNER-BioMed 100-shot | 0.537 | 0.766 | 0.617 | 0.971 | 0.925 | 143 |
+| L5 Qwen2.5-7B zero-shot | 0.334 | 0.513 | 0.584 | 0.800 | 0.778 | 0.93 |
+| L5 Qwen2.5-7B 5-shot | 0.458 | 0.510 | 0.486 | 0.919 | 0.905 | 0.45 |
+| L5 Qwen2.5-7B QLoRA | 0.642 | 0.766 | 0.608 | **0.964** | 0.943 | 0.72 |
+| L5 Qwen2.5-7B QLoRA + SC5 | 0.634 | 0.763 | 0.661 | 0.963 | **0.959** | 0.26 |
+
+* Zero-shot trails every supervised encoder; 5-shot helps gold (0.78 -> 0.91) and MACCROBAT (0.33 -> 0.46)
+  but not BC5CDR/NCBI, where corpus conventions dominate.
+* **QLoRA closes most of the gap with PubMedBERT on MACCROBAT** (0.642 vs 0.686) and beats it on gold
+  (0.943), at ~0.7 sent/s vs 742 - roughly **1,000x slower**.
+* Self-consistency (SC5) helps NCBI (+5) and gold (+1.6) but not MACCROBAT/BC5CDR, and drops to 0.26 sent/s.
 
 ### 3.4 Why LLMs struggle with token-level NER
 
