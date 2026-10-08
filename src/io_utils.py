@@ -17,7 +17,8 @@ from typing import Iterable, Iterator
 from .config import PROCESSED_DIR
 
 
-def write_jsonl(records: Iterable[dict], path: Path) -> int:
+def write_jsonl(records: Iterable[dict], path: Path | str) -> int:
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     n = 0
     with open(path, "w", encoding="utf-8") as f:
@@ -27,12 +28,12 @@ def write_jsonl(records: Iterable[dict], path: Path) -> int:
     return n
 
 
-def read_jsonl(path: Path) -> list[dict]:
+def read_jsonl(path: Path | str) -> list[dict]:
     with open(path, encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
 
 
-def iter_jsonl(path: Path) -> Iterator[dict]:
+def iter_jsonl(path: Path | str) -> Iterator[dict]:
     with open(path, encoding="utf-8") as f:
         for line in f:
             if line.strip():
