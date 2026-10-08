@@ -283,7 +283,12 @@ the supervised encoder wins and keeps improving, while the CRF plateaus at 50% o
 With a fixed budget of 4,000 sentences, 20% template-synthetic data lifts the gold notes from 0.627 to 0.915 for a
 1.4-point cost on MACCROBAT; 100% synthetic collapses on real text (0.299). 20-60% synthetic is the sweet spot.
 
-TODO_LLMSYNTH_RESULT
+Adding the 848 LLM-silver sentences on top of the usual real+template mix lifts PubMedBERT from
+0.651 / 0.879 / 0.700 / 0.923 to **0.663 / 0.881 / 0.716 / 0.942** (MACCROBAT / BC5CDR / NCBI / gold) -
+a clear gold-notes gain with a small real-corpus lift. Replacing template notes with LLM notes alone
+(no templates) keeps real-corpus F1 similar (0.656 / 0.876 / 0.705) but drops gold to 0.857 and
+synthetic to 0.891: templates remain useful for PATIENT coverage and clinical phrasing, while LLM
+notes are best as an *additive* silver source.
 
 ### 7.3 Cross-corpus transfer (`figures/cross_corpus.png`)
 

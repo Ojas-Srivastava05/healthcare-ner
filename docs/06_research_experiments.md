@@ -42,6 +42,11 @@ Fixed budget of 4,000 training sentences, varying the synthetic share (`syntheti
 * 20-60% is the sweet spot, matching the 2026 *Genomics & Informatics* finding; 100% synthetic collapses on
   real text (0.30 on MACCROBAT): templates do not teach real clinical language.
 
+**LLM-generated silver notes** (848 sentences from Qwen2.5-7B, dual-encoder filtered): adding them to the
+usual real+template mix raises PubMedBERT to 0.663 / 0.881 / 0.716 / 0.942 (MACCROBAT / BC5CDR / NCBI /
+gold) vs 0.651 / 0.879 / 0.700 / 0.923 without them. Using LLM notes *instead of* templates keeps real
+corpora similar but drops gold to 0.857 - keep templates and add LLM silver.
+
 ## 3. Cross-corpus transfer
 
 Train on one corpus, test on all (`cross_corpus.png`):
