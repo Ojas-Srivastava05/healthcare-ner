@@ -1,0 +1,17 @@
+{
+  "n_notes": 60,
+  "n_tokens": 712,
+  "token_kappa": 0.9956,
+  "entity_f1": 0.9972,
+  "per_type_f1": {
+    "DISEASE": 1.0,
+    "DOSAGE": 0.9867,
+    "MEDICATION": 1.0,
+    "PATIENT": 1.0,
+    "SYMPTOM": 1.0
+  },
+  "n_entities_a": 181,
+  "n_entities_b": 182,
+  "context_kappa_on_matched": 0.8957,
+  "context_agreement_on_matched": 0.989
+}
