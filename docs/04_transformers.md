@@ -73,7 +73,9 @@ chosen by dev F1. Three seeds (13, 21, 42) on a Kaggle T4.
 | Method | Trainable params | Peak GPU memory | MACCROBAT | BC5CDR | Gold |
 |---|---|---|---|---|---|
 | Full FT | 108.9M | 4.4 GB | 0.651 | 0.879 | 0.923 |
-| LoRA r8 | see `results/main_table.md` | | | | |
+| LoRA r4 | 0.16M | 2.5 GB | 0.613 | 0.849 | 0.908 |
+| LoRA r8 | 0.30M (0.28%) | 2.6 GB | 0.615 | 0.857 | 0.921 |
+| LoRA r16 | 0.60M | 2.5 GB | 0.642 | 0.867 | 0.911 |
 | QLoRA r8 | **0.30M (0.28%)** | **1.7 GB** | 0.638 | 0.863 | **0.934** |
 | QLoRA r8, 10% data | 0.30M | 1.4 GB | 0.551 | 0.791 | 0.879 |
 

@@ -50,7 +50,24 @@ Only the word-embedding initialisation changes; everything else is fixed (`--emb
 
 ## 4. Results (strict F1)
 
-TODO_BILSTM_TABLE
+| Embedding | MACCROBAT | BC5CDR | NCBI | Gold | Params | Sent/s |
+|---|---|---|---|---|---|---|
+| random (3 seeds) | 0.513 ± 0.021 | 0.775 ± 0.022 | 0.375 ± 0.043 | 0.842 ± 0.017 | 9.6M | ~700 |
+| word2vec (in-domain) | 0.533 | 0.762 | 0.362 | 0.814 | 9.6M | ~700 |
+| fastText (in-domain) | 0.501 | 0.747 | 0.335 | 0.736 | 9.6M | ~700 |
+| GloVe 6B | 0.556 | 0.817 | 0.502 | **0.908** | 9.6M | ~700 |
+| **PubMed word2vec (3 seeds)** | **0.559 ± 0.009** | **0.823 ± 0.004** | **0.439 ± 0.025** | 0.838 ± 0.031 | 9.6M | 659 |
+
+What the numbers teach:
+
+* **Domain embeddings win on real corpora**: PubMed word2vec beats random by ~4.6 points on MACCROBAT and
+  ~6.4 on NCBI; GloVe is close on MACCROBAT (0.556) and strongest on gold (0.908) because general English
+  covers the short clinical-style notes well.
+* **Tiny in-domain word2vec/fastText underperform** PubMed and even random on several sets - 11k training
+  sentences are not enough to learn useful vectors from scratch.
+* BiLSTM-CRF clears the CRF (0.470 / 0.790 / 0.417 on MACCROBAT / BC5CDR / NCBI) but still trails
+  PubMedBERT (~0.66 / 0.88 / 0.70) by a wide margin: contextual subword encoders matter more than a
+  character CNN on top of static embeddings.
 
 ## 5. Pitfalls
 

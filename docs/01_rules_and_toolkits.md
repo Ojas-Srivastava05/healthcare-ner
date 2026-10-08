@@ -27,12 +27,13 @@ They are also the baseline every learned model must beat.
 
 ## 3. Results (strict F1)
 
-| Model | MACCROBAT | BC5CDR | NCBI | Gold | Gold hard |
-|---|---|---|---|---|---|
-| Rules (lexicon) | 0.218 | 0.229 | 0.105 | 0.850 | 0.490 |
-| Rules (+train dictionary) | 0.389 | 0.628 | 0.177 | 0.856 | 0.542 |
-| scispaCy bc5cdr_md | 0.275 | 0.836 | 0.546 | 0.393 | 0.313 |
-| Toolkit combo | 0.283 | 0.829 | 0.535 | 0.653 | 0.576 |
+| Model | MACCROBAT | BC5CDR | NCBI | Gold | Gold hard | Sent/s |
+|---|---|---|---|---|---|---|
+| Rules (lexicon) | 0.218 | 0.229 | 0.105 | 0.850 | 0.490 | 10,828 |
+| Rules (+train dictionary) | 0.389 | 0.628 | 0.177 | 0.856 | 0.542 | 3,276 |
+| scispaCy bc5cdr_md | 0.275 | 0.836 | 0.546 | 0.393 | 0.313 | 302 |
+| HunFlair2 | 0.310 | **0.875** | **0.949** | 0.469 | - | 67 |
+| Toolkit combo | 0.283 | 0.829 | 0.535 | 0.653 | 0.576 | 128 |
 
 What the numbers teach:
 
