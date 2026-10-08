@@ -1,0 +1,200 @@
+{"id": "bc5cdr-test-3155", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3445", "pred": ["O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "bc5cdr-test-331", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2121", "pred": ["O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4188", "pred": ["O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3980", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O"]}
+{"id": "bc5cdr-test-3317", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2484", "pred": ["O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3904", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2933", "pred": ["O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4779", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1789", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-4134", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-1140", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2308", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1144", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-776", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5065", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2052", "pred": ["O", "O", "O", "B-MEDICATION", "I-MEDICATION", "I-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4362", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5776", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4930", "pred": ["O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1203", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2540", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-809", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "bc5cdr-test-604", "pred": ["O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5603", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-2704", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3867", "pred": ["O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4585", "pred": ["O", "B-MEDICATION", "O", "B-MEDICATION", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "B-MEDICATION", "I-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-824", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2898", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3556", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2590", "pred": ["B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5004", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5246", "pred": ["O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1675", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4526", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3907", "pred": ["O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3626", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4270", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2133", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-510", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4494", "pred": ["O", "O"]}
+{"id": "bc5cdr-test-115", "pred": ["O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-764", "pred": ["B-MEDICATION", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3267", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5818", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5473", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5122", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-9", "pred": ["O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5012", "pred": ["O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4043", "pred": ["O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2729", "pred": ["O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1998", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2664", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5764", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-515", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "bc5cdr-test-1565", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4649", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1816", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1954", "pred": ["O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1167", "pred": ["O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4448", "pred": ["O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3669", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-747", "pred": ["O", "O", "B-MEDICATION", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-659", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2621", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O"]}
+{"id": "bc5cdr-test-4161", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4008", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-893", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2469", "pred": ["O", "O", "O", "O", "O", "B-MEDICATION", "I-MEDICATION", "O", "O", "O", "B-MEDICATION", "I-MEDICATION", "O", "O"]}
+{"id": "bc5cdr-test-4515", "pred": ["O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2384", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5788", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1022", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4484", "pred": ["O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2725", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4426", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1664", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4941", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4482", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4813", "pred": ["O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2356", "pred": ["O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3645", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-750", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4884", "pred": ["O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O"]}
+{"id": "bc5cdr-test-3153", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-2597", "pred": ["O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4715", "pred": ["O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1983", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2378", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1506", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "bc5cdr-test-1551", "pred": ["O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1529", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-270", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O"]}
+{"id": "bc5cdr-test-5019", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5379", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2130", "pred": ["O", "O"]}
+{"id": "bc5cdr-test-3903", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "I-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-565", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-735", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5560", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1066", "pred": ["O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1225", "pred": ["O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-316", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-657", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5728", "pred": ["O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4428", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5599", "pred": ["O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3205", "pred": ["O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "B-DISEASE", "O", "O"]}
+{"id": "bc5cdr-test-5777", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4297", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2257", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4274", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1929", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1762", "pred": ["O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5566", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O"]}
+{"id": "bc5cdr-test-4831", "pred": ["O", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "bc5cdr-test-3435", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4748", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2254", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3691", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4035", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5408", "pred": ["O", "O"]}
+{"id": "bc5cdr-test-5252", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5736", "pred": ["O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2927", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-674", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2656", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-944", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3984", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "B-MEDICATION", "O"]}
+{"id": "bc5cdr-test-4809", "pred": ["O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "B-DISEASE", "I-DISEASE", "O", "O", "B-DISEASE"]}
+{"id": "bc5cdr-test-5162", "pred": ["O", "O", "O", "O", "B-MEDICATION", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2746", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1559", "pred": ["O", "O"]}
+{"id": "bc5cdr-test-1990", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-132", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2220", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-959", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5778", "pred": ["B-MEDICATION", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1806", "pred": ["B-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "O", "O", "B-MEDICATION", "O", "B-MEDICATION", "O"]}
+{"id": "bc5cdr-test-3047", "pred": ["B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1396", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2724", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "B-MEDICATION", "O", "B-MEDICATION", "O"]}
+{"id": "bc5cdr-test-3490", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-509", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1198", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5715", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "bc5cdr-test-1792", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-370", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4701", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5195", "pred": ["O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "bc5cdr-test-4376", "pred": ["O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4932", "pred": ["B-MEDICATION", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "I-MEDICATION", "O", "O"]}
+{"id": "bc5cdr-test-5575", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-606", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-218", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1019", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5201", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1544", "pred": ["O", "B-DISEASE", "I-DISEASE", "O", "O", "B-MEDICATION", "I-MEDICATION", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4967", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4718", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-980", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3204", "pred": ["B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-749", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "B-MEDICATION", "O"]}
+{"id": "bc5cdr-test-3032", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-950", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-298", "pred": ["O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O"]}
+{"id": "bc5cdr-test-4960", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-177", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1594", "pred": ["O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1515", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1014", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-3925", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1725", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-500", "pred": ["O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5565", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION"]}
+{"id": "bc5cdr-test-186", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "B-MEDICATION", "I-MEDICATION", "I-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O"]}
+{"id": "bc5cdr-test-4458", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O"]}
+{"id": "bc5cdr-test-3486", "pred": ["O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-5083", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-831", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2129", "pred": ["O", "O"]}
+{"id": "bc5cdr-test-573", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1809", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "bc5cdr-test-589", "pred": ["O", "B-MEDICATION", "I-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-5299", "pred": ["O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2466", "pred": ["O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O"]}
+{"id": "bc5cdr-test-2869", "pred": ["O", "O", "O", "O", "O", "O", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3572", "pred": ["O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1477", "pred": ["O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4125", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-3826", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-322", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-4886", "pred": ["O", "O", "O", "O"]}
+{"id": "bc5cdr-test-826", "pred": ["O", "O", "O", "O", "O", "B-MEDICATION", "O", "B-MEDICATION", "O", "B-MEDICATION", "O", "B-MEDICATION", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-1633", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2131", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "bc5cdr-test-2937", "pred": ["O", "O", "O", "O", "O", "O", "O", "O"]}

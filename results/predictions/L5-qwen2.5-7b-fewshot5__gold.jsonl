@@ -1,0 +1,150 @@
+{"id": "gold-0", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "B-DISEASE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O"]}
+{"id": "gold-1", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "O"]}
+{"id": "gold-2", "pred": ["O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-3", "pred": ["O", "O", "O", "B-DISEASE", "O", "B-DISEASE", "I-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-4", "pred": ["O", "O", "B-PATIENT", "I-PATIENT", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-5", "pred": ["O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-6", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O"]}
+{"id": "gold-7", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-8", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-9", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-10", "pred": ["O", "O", "O", "B-SYMPTOM", "O", "O", "B-MEDICATION", "O"]}
+{"id": "gold-11", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "B-MEDICATION", "I-MEDICATION", "O"]}
+{"id": "gold-12", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-13", "pred": ["O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-14", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-15", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-16", "pred": ["B-MEDICATION", "O", "O", "O", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-17", "pred": ["O", "B-PATIENT", "I-PATIENT", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-18", "pred": ["O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-19", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "gold-20", "pred": ["O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-21", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-22", "pred": ["O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "gold-23", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-SYMPTOM", "O", "O", "O"]}
+{"id": "gold-24", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-25", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-26", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "B-MEDICATION", "O"]}
+{"id": "gold-27", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-28", "pred": ["O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-29", "pred": ["O", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-30", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-31", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "gold-32", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "I-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-33", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "B-MEDICATION", "I-MEDICATION", "O"]}
+{"id": "gold-34", "pred": ["O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-35", "pred": ["O", "O", "O", "B-DISEASE", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-36", "pred": ["O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-37", "pred": ["O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-38", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-39", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-40", "pred": ["O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-41", "pred": ["O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-42", "pred": ["B-SYMPTOM", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-43", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "O"]}
+{"id": "gold-44", "pred": ["O", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-45", "pred": ["O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-46", "pred": ["O", "O", "O", "O", "O"]}
+{"id": "gold-47", "pred": ["O", "B-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "gold-48", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-49", "pred": ["B-MEDICATION", "I-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O"]}
+{"id": "gold-50", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-51", "pred": ["O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-52", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-53", "pred": ["O", "O", "B-DISEASE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-54", "pred": ["O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-55", "pred": ["O", "O", "O", "B-DISEASE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-56", "pred": ["O", "O", "O", "O", "B-DISEASE", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-57", "pred": ["O", "O", "B-DISEASE", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-58", "pred": ["O", "O", "B-MEDICATION", "I-MEDICATION", "I-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-59", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-60", "pred": ["O", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-61", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-62", "pred": ["B-MEDICATION", "I-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-63", "pred": ["O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O"]}
+{"id": "gold-64", "pred": ["O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-65", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O"]}
+{"id": "gold-66", "pred": ["O", "O", "O", "B-DISEASE", "O", "O", "B-MEDICATION", "I-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-67", "pred": ["O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-68", "pred": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-69", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "O"]}
+{"id": "gold-70", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-71", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-72", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-73", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-74", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-75", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-76", "pred": ["O", "O", "O", "O", "B-DISEASE", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-77", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-78", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-79", "pred": ["O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "O"]}
+{"id": "gold-80", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "gold-81", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-82", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-83", "pred": ["O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-84", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-85", "pred": ["O", "B-SYMPTOM", "O", "O"]}
+{"id": "gold-86", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-87", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-88", "pred": ["O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-89", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "B-DISEASE", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-90", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-91", "pred": ["O", "B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-92", "pred": ["O", "B-DISEASE", "O", "O", "O", "O", "O"]}
+{"id": "gold-93", "pred": ["O", "O", "O", "B-DISEASE", "O", "B-DISEASE", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-94", "pred": ["O", "O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-95", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-96", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-97", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "I-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-98", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "O", "O", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-99", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "O", "O", "B-SYMPTOM", "O", "O"]}
+{"id": "gold-100", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "B-DISEASE", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-101", "pred": ["O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-102", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DOSAGE", "I-DOSAGE", "O", "B-MEDICATION", "O", "O", "O", "O"]}
+{"id": "gold-103", "pred": ["O", "O", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-104", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-105", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-106", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "O"]}
+{"id": "gold-107", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-108", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O"]}
+{"id": "gold-109", "pred": ["O", "O", "B-DISEASE", "I-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O"]}
+{"id": "gold-110", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-111", "pred": ["O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O"]}
+{"id": "gold-112", "pred": ["O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-113", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-114", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-115", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-116", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-117", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-118", "pred": ["O", "O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "O", "B-DISEASE", "O"]}
+{"id": "gold-119", "pred": ["O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-120", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O"]}
+{"id": "gold-121", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O"]}
+{"id": "gold-122", "pred": ["O", "O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O"]}
+{"id": "gold-123", "pred": ["O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O"]}
+{"id": "gold-124", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-125", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "I-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-126", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "O", "B-MEDICATION", "O", "O", "O"]}
+{"id": "gold-127", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-128", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-129", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "B-MEDICATION", "I-MEDICATION", "I-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O"]}
+{"id": "gold-130", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O"]}
+{"id": "gold-131", "pred": ["O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "B-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-132", "pred": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O"]}
+{"id": "gold-133", "pred": ["O", "O", "O", "O", "O", "B-DISEASE", "O", "B-MEDICATION", "I-MEDICATION", "O"]}
+{"id": "gold-134", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-135", "pred": ["O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-136", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "O", "O", "B-DISEASE", "O", "B-SYMPTOM", "O", "O", "O", "O"]}
+{"id": "gold-137", "pred": ["O", "B-SYMPTOM", "O", "B-SYMPTOM", "O"]}
+{"id": "gold-138", "pred": ["O", "O", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O"]}
+{"id": "gold-139", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "I-DISEASE", "I-DISEASE", "O", "O", "B-MEDICATION", "O"]}
+{"id": "gold-140", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "B-DOSAGE", "O", "O"]}
+{"id": "gold-141", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "B-MEDICATION", "B-DOSAGE", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O", "O", "O"]}
+{"id": "gold-142", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-143", "pred": ["O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-144", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O", "O", "O", "O", "O"]}
+{"id": "gold-145", "pred": ["O", "O", "O", "B-DISEASE", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-SYMPTOM", "I-SYMPTOM", "O"]}
+{"id": "gold-146", "pred": ["B-MEDICATION", "I-MEDICATION", "B-DOSAGE", "I-DOSAGE", "I-DOSAGE", "O", "O", "O", "O", "O", "O"]}
+{"id": "gold-147", "pred": ["B-PATIENT", "I-PATIENT", "O", "O", "B-DISEASE", "I-DISEASE", "O", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-148", "pred": ["B-PATIENT", "I-PATIENT", "O", "B-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "I-SYMPTOM", "O", "O", "B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}
+{"id": "gold-149", "pred": ["O", "O", "O", "O", "O", "O", "B-DISEASE", "I-DISEASE", "O", "B-SYMPTOM", "I-SYMPTOM", "O", "B-MEDICATION", "I-MEDICATION", "I-MEDICATION", "I-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "O"]}

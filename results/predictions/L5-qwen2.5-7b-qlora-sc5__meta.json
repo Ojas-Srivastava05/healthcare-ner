@@ -1,0 +1,10 @@
+{
+  "level": 5,
+  "family": "llm",
+  "n_per_set": 100,
+  "self_consistency": 5,
+  "throughput_sents_per_sec": 0.26,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "mode": "tuned",
+  "shots": 0
+}
