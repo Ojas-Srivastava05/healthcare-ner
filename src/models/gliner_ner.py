@@ -1,4 +1,4 @@
-"""Level 5 - GLiNER-BioMed (Yazdani et al., Bioinformatics 2026): open-vocabulary span NER.
+"""GLiNER-BioMed (Yazdani et al., Bioinformatics 2026): open-vocabulary span NER.
 
 GLiNER encodes the label names ("disease", "drug", ...) together with the text and scores every
 candidate span against every label embedding, so new entity types only need a new label string.

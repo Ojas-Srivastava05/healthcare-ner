@@ -1,10 +1,10 @@
-# 03 - Level 3 (deep learning): BiLSTM-CRF with character features
+# 03 - BiLSTM-CRF with character features
 
-> Notebook: `notebooks/L3_bilstm.ipynb`. Code: `src/models/bilstm_crf.py`. Kaggle job: `kaggle/train_bilstm.py`.
+> Notebook: `notebooks/03_bilstm_crf.ipynb`. Code: `src/models/bilstm_crf.py`. Kaggle job: `kaggle/train_bilstm.py`.
 
 ## 1. Intuition
 
-The CRF of Level 2 needs a human to decide which clues matter (suffix *-olol*, word shape `d.d`). A neural network
+The CRF (chapter 02) needs a human to decide which clues matter (suffix *-olol*, word shape `d.d`). A neural network
 can **learn its own features**:
 
 * a **character CNN** learns sub-word clues (drug suffixes, units, capitalisation) for every word, including words
@@ -13,7 +13,7 @@ can **learn its own features**:
   between them;
 * a **bidirectional LSTM** reads the sentence left-to-right and right-to-left, so each word's representation
   knows its context (*"denies ___"*);
-* a **CRF layer** on top keeps the structured decoding of Level 2 (no `I-DOSAGE` after `B-DISEASE`).
+* a **CRF layer** on top keeps the structured decoding of the CRF (no `I-DOSAGE` after `B-DISEASE`).
 
 This is the architecture of Lample et al. (2016) and Ma & Hovy (2016), which was state of the art for NER until
 BERT.
@@ -33,7 +33,7 @@ characters ─► char embedding (30-d) ─► CNN (50 filters, k=3) ─► max-
   information across long distances without vanishing gradients.
 * **Emission scores**: E_t = W h_t gives a score for every tag at every position.
 * **CRF**: score(**y**) = Σ_t (E_{t, y_t} + A_{y_{t-1}, y_t}); training minimises −log p(**y**|**x**) with the forward
-  algorithm, decoding uses Viterbi - exactly as in Level 2, but on learned features (`pytorch-crf`).
+  algorithm, decoding uses Viterbi - exactly as in the CRF, but on learned features (`pytorch-crf`).
 * Dropout 0.5, Adam (lr 1e-3), 15 epochs, batch 32, best dev epoch kept.
 
 ## 3. Embedding ablation

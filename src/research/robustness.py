@@ -1,4 +1,4 @@
-"""Level 6 - robustness to the noise real clinical text has.
+"""Robustness to the noise real clinical text has.
 
 Label-preserving perturbations of the MACCROBAT and gold test sets:
 
@@ -57,7 +57,7 @@ def load_models(only=None) -> dict:
     from ..context.structured_output import load_ner
 
     names = ["rules", "crf", "pubmedbert", "biobert", "bioclinical-modernbert", "bert-base", "gliner"]
-    if (MODELS_DIR / "L3-bilstm-pubmed_w2v-s13").exists():
+    if (MODELS_DIR / "bilstm-pubmed_w2v-s13").exists():
         names.insert(2, "bilstm")
     return {n: load_ner(n) for n in names if not only or n in only}
 

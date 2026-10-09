@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "run_name": "biobert-full-s13",
+    "model_name": "dmis-lab/biobert-base-cased-v1.2",
+    "method": "full",
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "epochs": 3,
+    "lr": 3e-05,
+    "batch_size": 32,
+    "max_length": 192,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "seed": 13,
+    "train_fraction": 1.0,
+    "train_sources": [
+      "maccrobat",
+      "bc5cdr",
+      "synthetic"
+    ],
+    "synthetic_mix": null,
+    "mix_total": 4000,
+    "extra_train_file": null,
+    "multi_head": false,
+    "save_model": true,
+    "dev_limit": 3000,
+    "test_limit": null
+  },
+  "level": 4,
+  "family": "transformer",
+  "n_train_sentences": 11340,
+  "total_params": 107728139,
+  "trainable_params": 107728139,
+  "train_time_sec": 183.7,
+  "throughput_sents_per_sec": 626.2,
+  "peak_gpu_mem_gb": 4.53,
+  "best_dev_f1": 0.8509,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.31867976108906976,
+      "dev_f1": 0.8389
+    },
+    {
+      "epoch": 2,
+      "loss": 0.07806833241607102,
+      "dev_f1": 0.8474
+    },
+    {
+      "epoch": 3,
+      "loss": 0.04536925635077584,
+      "dev_f1": 0.8509
+    }
+  ]
+}

@@ -17,15 +17,15 @@ from ..data.lexicons import FREQUENCIES, ROUTES
 from ..tagging import spans_from_tags, tokenize
 
 MODEL_CHOICES = {
-    "pubmedbert": "L4 - PubMedBERT (fine-tuned)",
-    "bioclinical-modernbert": "L4 - BioClinical ModernBERT (fine-tuned)",
-    "biobert": "L4 - BioBERT (fine-tuned)",
-    "bert-base": "L4 - BERT-base (fine-tuned)",
-    "gliner": "L5 - GLiNER-BioMed (few-shot)",
-    "bilstm": "L3 - BiLSTM-CRF",
-    "crf": "L2 - CRF",
-    "rules": "L1 - Rules + dictionaries",
-    "scispacy": "L1 - scispaCy en_ner_bc5cdr_md",
+    "pubmedbert": "PubMedBERT (fine-tuned)",
+    "bioclinical-modernbert": "BioClinical ModernBERT (fine-tuned)",
+    "biobert": "BioBERT (fine-tuned)",
+    "bert-base": "BERT-base (fine-tuned)",
+    "gliner": "GLiNER-BioMed (few-shot)",
+    "bilstm": "BiLSTM-CRF",
+    "crf": "CRF",
+    "rules": "Rules + dictionaries",
+    "scispacy": "scispaCy en_ner_bc5cdr_md",
 }
 
 FREQ_RE = re.compile(r"\b(" + "|".join(map(re.escape, sorted(FREQUENCIES, key=len, reverse=True)))
@@ -39,7 +39,7 @@ def load_ner(name: str):
     if name in ("pubmedbert", "bioclinical-modernbert", "biobert", "bert-base"):
         from ..models.transformer_ner import TransformerNER
 
-        return TransformerNER(MODELS_DIR / f"L4-{name}-full-s13")
+        return TransformerNER(MODELS_DIR / f"{name}-full-s13")
     if name == "gliner":
         from ..models.gliner_ner import GLiNERNER
 
@@ -48,7 +48,7 @@ def load_ner(name: str):
     if name == "bilstm":
         from ..models.bilstm_crf import BiLSTMNER
 
-        return BiLSTMNER(MODELS_DIR / "L3-bilstm-pubmed_w2v-s13")
+        return BiLSTMNER(MODELS_DIR / "bilstm-pubmed_w2v-s13")
     if name == "crf":
         from ..models.crf_model import CRFNER
 
@@ -77,9 +77,9 @@ def available_models() -> dict[str, str]:
                 ok[k] = v
         elif k == "crf" and (MODELS_DIR / "crf" / "crf.pkl").exists():
             ok[k] = v
-        elif k == "bilstm" and (MODELS_DIR / "L3-bilstm-pubmed_w2v-s13").exists():
+        elif k == "bilstm" and (MODELS_DIR / "bilstm-pubmed_w2v-s13").exists():
             ok[k] = v
-        elif (MODELS_DIR / f"L4-{k}-full-s13").exists():
+        elif (MODELS_DIR / f"{k}-full-s13").exists():
             ok[k] = v
     return ok
 

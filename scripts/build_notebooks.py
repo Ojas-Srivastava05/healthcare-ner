@@ -1,4 +1,4 @@
-"""Generate and execute the learning-track notebooks (one per level + the context layer).
+"""Generate and execute the learning-track notebooks (one per method family + the context layer).
 
     .venv/bin/python scripts/build_notebooks.py            # build + execute
     .venv/bin/python scripts/build_notebooks.py --no-exec  # build only
@@ -56,8 +56,8 @@ def code(s):
 
 
 NOTEBOOKS = {
-    "L1_rules.ipynb": [
-        md("""# Level 1 - Rules, dictionaries and off-the-shelf toolkits
+    "01_rules.ipynb": [
+        md("""# Rules, dictionaries and off-the-shelf toolkits
 Companion to [docs/01_rules_and_toolkits.md](../docs/01_rules_and_toolkits.md). We run the dictionary + regex
 system on example sentences, evaluate it, and compare with scispaCy and Presidio."""),
         code(SETUP),
@@ -76,14 +76,14 @@ gold = load_split("test_gold")
 res = evaluate(gold, rules.predict([r["tokens"] for r in gold]), "gold", _train_mentions(), n_boot=200)
 print("overall", res["strict"]["f1"], "| core", res["subsets"]["core"]["strict"]["f1"], "| hard", res["subsets"]["hard"]["strict"]["f1"])
 pd.DataFrame(res["per_type"]).T.round(3)"""),
-        md("## 3. Level-1 results on every test set"),
-        code("""metrics_table(["L1-rules-lexicon", "L1-rules-traindict", "L1-scispacy-bc5cdr", "L1-hunflair2", "L1-toolkit-combo", "L1-presidio"])"""),
+        md("## 3. Results on every test set"),
+        code("""metrics_table(["rules-lexicon", "rules-traindict", "scispacy-bc5cdr", "hunflair2", "toolkit-combo", "presidio"])"""),
         md("""**Takeaways.** Rules look strong on text that matches the dictionary (core gold notes) and collapse on real
 clinical case reports and on the hard subset. scispaCy is excellent on BC5CDR (its training corpus) and weak on
 clinical text. **Exercise:** add 5 brand names to the lexicon and measure the change on the hard subset."""),
     ],
-    "L2_crf.ipynb": [
-        md("# Level 2 - Conditional Random Fields\nCompanion to [docs/02_crf.md](../docs/02_crf.md)."),
+    "02_crf.ipynb": [
+        md("# Conditional Random Fields\nCompanion to [docs/02_crf.md](../docs/02_crf.md)."),
         code(SETUP),
         md("## 1. Features of one token"),
         code("""from src.models.crf_model import token_features, CRFNER
@@ -104,11 +104,11 @@ else:
 pd.DataFrame({t: [f"{n} ({w:.2f})" for n, w in v[:8]] for t, v in feat["top_state_features"].items()})"""),
         code("""fig("crf_feature_importance.png")"""),
         md("## 4. Results and data efficiency"),
-        code("""metrics_table(["L6-data-crf-f1", "L6-data-crf-f10", "L6-data-crf-f50", "L2-crf"])"""),
+        code("""metrics_table(["data-crf-f1", "data-crf-f10", "data-crf-f50", "crf"])"""),
         md("The CRF doubles lexicon F1 on MACCROBAT and runs at >4,000 sentences/s on CPU, but plateaus after ~50% of the data. **Exercise:** remove lexicon features and retrain (`python -m src.models.crf_model`)."),
     ],
-    "L3_bilstm.ipynb": [
-        md("""# Level 3 - BiLSTM-CRF with a character CNN
+    "03_bilstm_crf.ipynb": [
+        md("""# BiLSTM-CRF with a character CNN
 Companion to [docs/03_bilstm_crf.md](../docs/03_bilstm_crf.md). Training runs on Kaggle (`kaggle/train_bilstm.py`);
 here we inspect the architecture, load the saved model and compare embedding initialisations."""),
         code(SETUP),
@@ -117,7 +117,7 @@ m = BiLSTMCRF(n_words=20000, n_chars=100, n_tags=11)
 print(m)
 print(f"{sum(p.numel() for p in m.parameters())/1e6:.2f}M parameters")"""),
         code("""from pathlib import Path
-d = ROOT / "models" / "L3-bilstm-pubmed_w2v-s13"
+d = ROOT / "models" / "bilstm-pubmed_w2v-s13"
 wt = d / "model.pt"
 if wt.exists():
     from src.models.bilstm_crf import BiLSTMNER
@@ -127,17 +127,17 @@ if wt.exists():
 else:
     print(f"BiLSTM weights not available at {wt}; metrics below still load from results/")"""),
         md("## Embedding ablation and seeds"),
-        code("""metrics_table([f"L3-bilstm-{e}-s13" for e in ["random", "word2vec", "fasttext", "glove", "pubmed_w2v"]] +
-              ["L3-bilstm-pubmed_w2v-s21", "L3-bilstm-pubmed_w2v-s42", "L3-bilstm-random-s21", "L3-bilstm-random-s42"])"""),
+        code("""metrics_table([f"bilstm-{e}-s13" for e in ["random", "word2vec", "fasttext", "glove", "pubmed_w2v"]] +
+              ["bilstm-pubmed_w2v-s21", "bilstm-pubmed_w2v-s42", "bilstm-random-s21", "bilstm-random-s42"])"""),
         code("""fig("embedding_ablation.png")"""),
         md("**Exercise:** freeze the embeddings instead of fine-tuning them. Which initialisation suffers most?"),
     ],
-    "L4_transformers.ipynb": [
-        md("# Level 4 - Biomedical transformers, LoRA and QLoRA\nCompanion to [docs/04_transformers.md](../docs/04_transformers.md)."),
+    "04_transformers.ipynb": [
+        md("# Biomedical transformers, LoRA and QLoRA\nCompanion to [docs/04_transformers.md](../docs/04_transformers.md)."),
         code(SETUP),
         md("## 1. Sub-word alignment: only the first piece of each word carries the label"),
         code("""from src.models.transformer_ner import load_tokenizer, encode
-pb = ROOT / "models" / "L4-pubmedbert-full-s13"
+pb = ROOT / "models" / "pubmedbert-full-s13"
 if (pb / "model.safetensors").exists() or (pb / "pytorch_model.bin").exists() or (pb / "tokenizer.json").exists():
     tok = load_tokenizer(str(pb))
     rec = {"tokens": ["Hydroxychloroquine", "200", "mg", "for", "lupus"], "tags": ["B-MEDICATION", "B-DOSAGE", "I-DOSAGE", "O", "B-DISEASE"]}
@@ -147,7 +147,7 @@ else:
     print(f"PubMedBERT tokenizer/weights not available at {pb}")"""),
         md("## 2. Inference with the fine-tuned PubMedBERT"),
         code("""from src.models.transformer_ner import TransformerNER
-pb = ROOT / "models" / "L4-pubmedbert-full-s13"
+pb = ROOT / "models" / "pubmedbert-full-s13"
 if (pb / "model.safetensors").exists() or (pb / "pytorch_model.bin").exists():
     ner = TransformerNER(pb)
     sents = ["Mrs. Lakshmi Iyer , 71 , with CKD and atrial fibrillation was started on apixaban 2.5 mg twice daily .",
@@ -160,16 +160,16 @@ else:
         md("## 3. Backbones (3 seeds) and PEFT"),
         code("""rows = []
 for b in ["bert-base", "biobert", "pubmedbert", "bioclinical-modernbert"]:
-    t = metrics_table([f"L4-{b}-full-s{s}" for s in (13, 21, 42)])
+    t = metrics_table([f"{b}-full-s{s}" for s in (13, 21, 42)])
     rows.append(t.mean().rename(b).round(3))
 pd.DataFrame(rows)"""),
-        code("""metrics_table(["L4-pubmedbert-full-s13", "L4-pubmedbert-lora-r4-f100", "L4-pubmedbert-lora-r8-f100", "L4-pubmedbert-lora-r16-f100",
-               "L4-pubmedbert-qlora-r8-f100", "L4-pubmedbert-multihead", "L4-pubmedbert-multihead-routed"])"""),
+        code("""metrics_table(["pubmedbert-full-s13", "pubmedbert-lora-r4-f100", "pubmedbert-lora-r8-f100", "pubmedbert-lora-r16-f100",
+               "pubmedbert-qlora-r8-f100", "pubmedbert-multihead", "pubmedbert-multihead-routed"])"""),
         code("""fig("peft_comparison.png")"""),
         md("**Exercise:** label every sub-token instead of the first one and compare strict F1."),
     ],
-    "L5_gliner.ipynb": [
-        md("# Level 5 - Open-vocabulary NER with GLiNER-BioMed\nCompanion to [docs/05_gliner.md](../docs/05_gliner.md)."),
+    "05_gliner.ipynb": [
+        md("# Open-vocabulary NER with GLiNER-BioMed\nCompanion to [docs/05_gliner.md](../docs/05_gliner.md)."),
         code(SETUP),
         md("## 1. GLiNER: entity types are just strings\nWe can ask for a type the model was never fine-tuned on - here *lab test* and *procedure*."),
         code("""from gliner import GLiNER
@@ -178,13 +178,13 @@ text = "John Doe had an elevated troponin and underwent coronary angiography; st
 for e in g.predict_entities(text, ["patient name", "disease", "drug", "dosage", "lab test", "procedure"], threshold=0.4):
     print(f"{e['text']:28s} {e['label']:14s} {e['score']:.2f}")"""),
         md("## 2. Zero-shot vs few-shot"),
-        code("""metrics_table(["L5-gliner-biomed-base-zeroshot", "L5-gliner-biomed-bi-base-zeroshot", "L5-gliner-biomed-large-zeroshot",
-               "L5-gliner-biomed-base-k10", "L5-gliner-biomed-base-k50", "L5-gliner-biomed-base-k100",
-               "L5-gliner-biomed-bi-base-k100", "L4-pubmedbert-full-s13"])"""),
+        code("""metrics_table(["gliner-biomed-base-zeroshot", "gliner-biomed-bi-base-zeroshot", "gliner-biomed-large-zeroshot",
+               "gliner-biomed-base-k10", "gliner-biomed-base-k50", "gliner-biomed-base-k100",
+               "gliner-biomed-bi-base-k100", "pubmedbert-full-s13"])"""),
         md("**Exercise:** change the threshold from 0.4 to 0.2 and 0.6 and compare precision and recall on the gold notes."),
     ],
-    "L6_research.ipynb": [
-        md("# Level 6 - Research experiments\nCompanion to [docs/06_research_experiments.md](../docs/06_research_experiments.md)."),
+    "06_research.ipynb": [
+        md("# Research experiments\nCompanion to [docs/06_research_experiments.md](../docs/06_research_experiments.md)."),
         code(SETUP),
         md("## Main comparison table"),
         code("""display(Markdown((ROOT / "results" / "main_table.md").read_text()))"""),
@@ -198,7 +198,7 @@ pd.DataFrame(r["maccrobat"]).T"""),
         code("""display(fig("seen_unseen.png"), fig("per_type.png"))
 display(Markdown((ROOT / "results" / "error_analysis.md").read_text()[:3000]))"""),
         md("## Ensembles by span voting"),
-        code("""metrics_table([f"L6-ensemble-{n}-k{k}" for n, ks in [("pubmedbert-seeds", (1, 2, 3)), ("encoders", (1, 2, 3, 4)), ("diverse", (2, 3, 4))] for k in ks])"""),
+        code("""metrics_table([f"ensemble-{n}-k{k}" for n, ks in [("pubmedbert-seeds", (1, 2, 3)), ("encoders", (1, 2, 3, 4)), ("diverse", (2, 3, 4))] for k in ks])"""),
     ],
     "context_layer.ipynb": [
         md("# The clinical context layer\nCompanion to [docs/07_clinical_context.md](../docs/07_clinical_context.md): negation, abbreviations, UMLS linking, medication-dosage relations, de-identification and structured JSON."),
@@ -225,7 +225,7 @@ spans = [(0, 1, "MEDICATION"), (1, 3, "DOSAGE"), (5, 7, "DOSAGE"), (8, 9, "MEDIC
         code("""pd.DataFrame(json.loads((ROOT / "results" / "relation_eval.json").read_text())).T"""),
         md("## 4. The full pipeline -> structured JSON (with de-identification)"),
         code("""from src.context.structured_output import analyze, EXAMPLE_NOTE
-pb = ROOT / "models" / "L4-pubmedbert-full-s13"
+pb = ROOT / "models" / "pubmedbert-full-s13"
 if (pb / "model.safetensors").exists() or (pb / "pytorch_model.bin").exists():
     res = analyze(EXAMPLE_NOTE, "pubmedbert", deid="obi+ner")
     print(json.dumps(res["summary"], indent=1)); print(res["deidentified"]["text"])

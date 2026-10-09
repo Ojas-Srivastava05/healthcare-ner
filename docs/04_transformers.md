@@ -1,6 +1,6 @@
-# 04 - Level 4 (advanced): biomedical transformers, LoRA and QLoRA
+# 04 - Biomedical transformers, LoRA and QLoRA
 
-> Notebook: `notebooks/L4_transformers.ipynb`. Code: `src/models/transformer_ner.py`,
+> Notebook: `notebooks/04_transformers.ipynb`. Code: `src/models/transformer_ner.py`,
 > Kaggle jobs `kaggle/train_transformers.py`, `kaggle/train_peft_research.py`.
 
 ## 1. Intuition

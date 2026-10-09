@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "run_name": "pubmedbert-full-s21",
+    "model_name": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "method": "full",
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "epochs": 3,
+    "lr": 3e-05,
+    "batch_size": 32,
+    "max_length": 192,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "seed": 21,
+    "train_fraction": 1.0,
+    "train_sources": [
+      "maccrobat",
+      "bc5cdr",
+      "synthetic"
+    ],
+    "synthetic_mix": null,
+    "mix_total": 4000,
+    "extra_train_file": null,
+    "multi_head": false,
+    "save_model": false,
+    "dev_limit": 3000,
+    "test_limit": null
+  },
+  "level": 4,
+  "family": "transformer",
+  "n_train_sentences": 11340,
+  "total_params": 108900107,
+  "trainable_params": 108900107,
+  "train_time_sec": 160.0,
+  "throughput_sents_per_sec": 734.6,
+  "peak_gpu_mem_gb": 4.4,
+  "best_dev_f1": 0.8801,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.3641965503004235,
+      "dev_f1": 0.863
+    },
+    {
+      "epoch": 2,
+      "loss": 0.08066910337394392,
+      "dev_f1": 0.8681
+    },
+    {
+      "epoch": 3,
+      "loss": 0.054265517749312056,
+      "dev_f1": 0.8801
+    }
+  ]
+}

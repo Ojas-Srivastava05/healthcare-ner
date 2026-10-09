@@ -1,0 +1,1 @@
+{"level": 6, "family": "ensemble", "members": ["pubmedbert-full-s13", "biobert-full-s13", "bioclinical-modernbert-full-s13", "bert-base-full-s13"], "min_votes": 1}

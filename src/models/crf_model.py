@@ -1,4 +1,4 @@
-"""Level 2 - linear-chain CRF with handcrafted features (sklearn-crfsuite).
+"""Linear-chain CRF with handcrafted features (sklearn-crfsuite).
 
 A CRF scores a whole tag sequence: ``score(y|x) = sum_t w . f(y_{t-1}, y_t, x, t)``, where the
 features ``f`` combine the current tag with properties of the words around position ``t`` and
@@ -144,20 +144,20 @@ def main() -> None:
     from ..tracking import track_run
 
     train = load_split("train")
-    with track_run("L2-crf", {"c1": 0.05, "c2": 0.05, "max_iterations": 150}) as m:
+    with track_run("crf", {"c1": 0.05, "c2": 0.05, "max_iterations": 150}) as m:
         model = CRFNER().fit(train)
         model.save(MODELS_DIR / "crf" / "crf.pkl")
-        metrics = evaluate_model("L2-crf", model.predict, extra={"level": 2, "family": "crf", "total_params": model.n_params})
+        metrics = evaluate_model("crf", model.predict, extra={"level": 2, "family": "crf", "total_params": model.n_params})
         m.update({f"f1_{k}": v["strict"]["f1"] for k, v in metrics["results"].items()})
     rep = feature_report(model)
     (RESULTS_DIR / "crf_features.json").write_text(json.dumps(rep, indent=2))
     plot_features(rep)
 
-    # Data-efficiency curve (Level 6): same CRF, smaller training sets.
+    # Data-efficiency curve: same CRF, smaller training sets.
     for frac in (0.01, 0.1, 0.5):
         sub = random.Random(13).sample(train, int(len(train) * frac))
         small = CRFNER().fit(sub)
-        evaluate_model(f"L6-data-crf-f{int(frac * 100)}", small.predict,
+        evaluate_model(f"data-crf-f{int(frac * 100)}", small.predict,
                        extra={"level": 6, "family": "crf", "train_fraction": frac})
 
 

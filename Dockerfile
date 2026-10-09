@@ -16,7 +16,7 @@ COPY configs/ configs/
 COPY README.md .
 # Trained artefacts: the default PubMedBERT model, CRF, assertion and relation classifiers, test splits
 # (the rule model builds its dictionary from train.jsonl) and the MeSH linker index.
-COPY models/L4-pubmedbert-full-s13/ models/L4-pubmedbert-full-s13/
+COPY models/pubmedbert-full-s13/ models/pubmedbert-full-s13/
 COPY models/crf/ models/crf/
 COPY models/assertion_lr.pkl models/relation_gbm.pkl models/
 COPY data/processed/train.jsonl data/processed/

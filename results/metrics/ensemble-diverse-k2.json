@@ -1,0 +1,376 @@
+{
+  "model": "ensemble-diverse-k2",
+  "level": 6,
+  "family": "ensemble",
+  "members": [
+    "pubmedbert-full-s13",
+    "bioclinical-modernbert-full-s13",
+    "gliner-biomed-bi-base-k100",
+    "crf",
+    "biobert-full-s13"
+  ],
+  "min_votes": 2,
+  "results": {
+    "bc5cdr": {
+      "test_set": "bc5cdr",
+      "n_sentences": 5865,
+      "strict": {
+        "precision": 0.8715,
+        "recall": 0.9061,
+        "f1": 0.8885,
+        "f1_ci95": [
+          0.8826,
+          0.8948
+        ],
+        "tp": 8888,
+        "fp": 1310,
+        "fn": 921
+      },
+      "partial": {
+        "precision": 0.9124,
+        "recall": 0.9486,
+        "f1": 0.9302
+      },
+      "per_type": {
+        "DISEASE": {
+          "precision": 0.8288,
+          "recall": 0.8522,
+          "support": 4424,
+          "f1": 0.8403
+        },
+        "MEDICATION": {
+          "precision": 0.906,
+          "recall": 0.9504,
+          "support": 5385,
+          "f1": 0.9277
+        }
+      },
+      "seen_unseen_recall": {
+        "seen": {
+          "recall": 0.9472,
+          "support": 6404
+        },
+        "unseen": {
+          "recall": 0.8288,
+          "support": 3405
+        }
+      }
+    },
+    "gold": {
+      "test_set": "gold",
+      "n_sentences": 150,
+      "strict": {
+        "precision": 0.9314,
+        "recall": 0.9397,
+        "f1": 0.9356,
+        "f1_ci95": [
+          0.9077,
+          0.9587
+        ],
+        "tp": 421,
+        "fp": 31,
+        "fn": 27
+      },
+      "partial": {
+        "precision": 0.9668,
+        "recall": 0.9754,
+        "f1": 0.9711
+      },
+      "per_type": {
+        "DISEASE": {
+          "precision": 0.95,
+          "recall": 0.9314,
+          "support": 102,
+          "f1": 0.9406
+        },
+        "MEDICATION": {
+          "precision": 0.9302,
+          "recall": 0.9639,
+          "support": 83,
+          "f1": 0.9467
+        },
+        "DOSAGE": {
+          "precision": 0.9333,
+          "recall": 0.9333,
+          "support": 75,
+          "f1": 0.9333
+        },
+        "SYMPTOM": {
+          "precision": 0.8829,
+          "recall": 0.8909,
+          "support": 110,
+          "f1": 0.8869
+        },
+        "PATIENT": {
+          "precision": 0.975,
+          "recall": 1.0,
+          "support": 78,
+          "f1": 0.9873
+        }
+      },
+      "seen_unseen_recall": {
+        "seen": {
+          "recall": 0.9639,
+          "support": 277
+        },
+        "unseen": {
+          "recall": 0.9006,
+          "support": 171
+        }
+      },
+      "subsets": {
+        "core": {
+          "strict": {
+            "precision": 0.9666,
+            "recall": 0.9764,
+            "f1": 0.9714,
+            "f1_ci95": [
+              0.9509,
+              0.9867
+            ],
+            "tp": 289,
+            "fp": 10,
+            "fn": 7
+          },
+          "per_type": {
+            "DISEASE": {
+              "precision": 0.9571,
+              "recall": 0.9571,
+              "support": 70,
+              "f1": 0.9571
+            },
+            "MEDICATION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 56,
+              "f1": 1.0
+            },
+            "DOSAGE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 51,
+              "f1": 1.0
+            },
+            "SYMPTOM": {
+              "precision": 0.9306,
+              "recall": 0.9437,
+              "support": 71,
+              "f1": 0.9371
+            },
+            "PATIENT": {
+              "precision": 0.96,
+              "recall": 1.0,
+              "support": 48,
+              "f1": 0.9796
+            }
+          }
+        },
+        "hard": {
+          "strict": {
+            "precision": 0.8627,
+            "recall": 0.8684,
+            "f1": 0.8656,
+            "f1_ci95": [
+              0.8108,
+              0.9172
+            ],
+            "tp": 132,
+            "fp": 21,
+            "fn": 20
+          },
+          "per_type": {
+            "DISEASE": {
+              "precision": 0.9333,
+              "recall": 0.875,
+              "support": 32,
+              "f1": 0.9032
+            },
+            "MEDICATION": {
+              "precision": 0.8,
+              "recall": 0.8889,
+              "support": 27,
+              "f1": 0.8421
+            },
+            "DOSAGE": {
+              "precision": 0.7917,
+              "recall": 0.7917,
+              "support": 24,
+              "f1": 0.7917
+            },
+            "SYMPTOM": {
+              "precision": 0.7949,
+              "recall": 0.7949,
+              "support": 39,
+              "f1": 0.7949
+            },
+            "PATIENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 30,
+              "f1": 1.0
+            }
+          }
+        }
+      }
+    },
+    "maccrobat": {
+      "test_set": "maccrobat",
+      "n_sentences": 769,
+      "strict": {
+        "precision": 0.6501,
+        "recall": 0.6869,
+        "f1": 0.668,
+        "f1_ci95": [
+          0.633,
+          0.7021
+        ],
+        "tp": 656,
+        "fp": 353,
+        "fn": 299
+      },
+      "partial": {
+        "precision": 0.7195,
+        "recall": 0.7602,
+        "f1": 0.7393
+      },
+      "per_type": {
+        "DISEASE": {
+          "precision": 0.5277,
+          "recall": 0.6714,
+          "support": 213,
+          "f1": 0.5909
+        },
+        "MEDICATION": {
+          "precision": 0.6712,
+          "recall": 0.8418,
+          "support": 177,
+          "f1": 0.7469
+        },
+        "DOSAGE": {
+          "precision": 0.7313,
+          "recall": 0.6806,
+          "support": 72,
+          "f1": 0.705
+        },
+        "SYMPTOM": {
+          "precision": 0.7016,
+          "recall": 0.6389,
+          "support": 493,
+          "f1": 0.6688
+        }
+      },
+      "seen_unseen_recall": {
+        "seen": {
+          "recall": 0.8052,
+          "support": 503
+        },
+        "unseen": {
+          "recall": 0.5553,
+          "support": 452
+        }
+      }
+    },
+    "ncbi": {
+      "test_set": "ncbi",
+      "n_sentences": 941,
+      "strict": {
+        "precision": 0.7653,
+        "recall": 0.676,
+        "f1": 0.7179,
+        "f1_ci95": [
+          0.691,
+          0.746
+        ],
+        "tp": 649,
+        "fp": 199,
+        "fn": 311
+      },
+      "partial": {
+        "precision": 0.9222,
+        "recall": 0.8146,
+        "f1": 0.865
+      },
+      "per_type": {
+        "DISEASE": {
+          "precision": 0.7653,
+          "recall": 0.676,
+          "support": 960,
+          "f1": 0.7179
+        }
+      },
+      "seen_unseen_recall": {
+        "seen": {
+          "recall": 0.8684,
+          "support": 152
+        },
+        "unseen": {
+          "recall": 0.6399,
+          "support": 808
+        }
+      }
+    },
+    "synthetic": {
+      "test_set": "synthetic",
+      "n_sentences": 600,
+      "strict": {
+        "precision": 0.9672,
+        "recall": 0.9888,
+        "f1": 0.9779,
+        "f1_ci95": [
+          0.9713,
+          0.9837
+        ],
+        "tp": 1591,
+        "fp": 54,
+        "fn": 18
+      },
+      "partial": {
+        "precision": 0.9708,
+        "recall": 0.9925,
+        "f1": 0.9816
+      },
+      "per_type": {
+        "DISEASE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 364,
+          "f1": 1.0
+        },
+        "MEDICATION": {
+          "precision": 0.9861,
+          "recall": 1.0,
+          "support": 354,
+          "f1": 0.993
+        },
+        "DOSAGE": {
+          "precision": 1.0,
+          "recall": 0.9963,
+          "support": 272,
+          "f1": 0.9982
+        },
+        "SYMPTOM": {
+          "precision": 0.9794,
+          "recall": 0.9794,
+          "support": 291,
+          "f1": 0.9794
+        },
+        "PATIENT": {
+          "precision": 0.8806,
+          "recall": 0.9665,
+          "support": 328,
+          "f1": 0.9215
+        }
+      },
+      "seen_unseen_recall": {
+        "seen": {
+          "recall": 0.9919,
+          "support": 1235
+        },
+        "unseen": {
+          "recall": 0.9786,
+          "support": 374
+        }
+      }
+    }
+  }
+}

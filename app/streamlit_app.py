@@ -1,4 +1,4 @@
-"""Healthcare NER demo: run any level's model on a clinical note and inspect the structured output.
+"""Healthcare NER demo: run any trained model on a clinical note and inspect the structured output.
 
     streamlit run app/streamlit_app.py
 """

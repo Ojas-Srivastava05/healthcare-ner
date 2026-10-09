@@ -1,4 +1,4 @@
-# Error analysis - L4-pubmedbert-full-s13
+# Error analysis - pubmedbert-full-s13
 
 ## maccrobat
 

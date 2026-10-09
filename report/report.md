@@ -1,7 +1,7 @@
 # Named Entity Recognition for Healthcare: From Rules to Large Language Models
 
 **Project report** - extraction of DISEASE, MEDICATION, DOSAGE, SYMPTOM and PATIENT entities from clinical text,
-climbing six levels of methods and adding a clinical-context layer.
+comparing six families of methods, from rules to open-vocabulary encoders, and adding a clinical-context layer.
 
 All numbers in this report are produced by the code in this repository and can be regenerated with
 `python -m src.research.compare` (tables and figures) and `python -m src.evaluate score-dir` (metrics).
@@ -46,14 +46,14 @@ Clinical NER is hard for reasons that generic NER is not:
 * **Distribution shift**: models trained on abstracts or one hospital degrade on another source.
 
 **Goals.** (1) Build every major family of NER methods on the same data and evaluation so that they can be
-compared fairly; (2) explain each level from basic to expert (the `docs/` learning track and `notebooks/`);
+compared fairly; (2) explain each method from basic to expert (the `docs/` learning track and `notebooks/`);
 (3) go beyond leaderboard numbers with research studies on data efficiency, synthetic data, transfer,
 robustness and calibration; (4) ship a usable system with clinical context, linking and de-identification.
 
 **Contributions.**
 1. One unified clinical schema across five sources, with per-source scoring restricted to the types each source
    annotates (so a corpus without SYMPTOM labels does not penalise SYMPTOM predictions).
-2. A six-level method ladder evaluated identically: strict and partial F1, per type, seen vs unseen mentions,
+2. Six method families evaluated identically: strict and partial F1, per type, seen vs unseen mentions,
    bootstrap 95% confidence intervals, 3 seeds, speed and size.
 3. A 150-note gold set (100 core + 50 deliberately hard notes) with annotation guidelines and agreement tooling.
 4. Five research studies (data efficiency, synthetic-to-real mix, cross-corpus transfer, robustness,
@@ -63,24 +63,24 @@ robustness and calibration; (4) ship a usable system with clinical context, link
 
 ---
 
-## 2. Literature review (following the six levels)
+## 2. Literature review
 
-**Level 1 - rules and dictionaries.** Early clinical NLP systems such as MedLEE (Friedman et al., 1994), MetaMap
+**Rules and dictionaries.** Early clinical NLP systems such as MedLEE (Friedman et al., 1994), MetaMap
 (Aronson, 2001) and cTAKES (Savova et al., 2010) matched text against curated vocabularies (UMLS) with
 hand-written rules. NegEx (Chapman et al., 2001) and ConText (Harkema et al., 2009) added trigger-based negation,
 experiencer and temporality. Rules are transparent and need no labels, but recall is bounded by the lexicon.
 Off-the-shelf toolkits now package trained models: scispaCy (Neumann et al., 2019), HunFlair/HunFlair2
 (Weber et al., 2021; Sänger et al., 2024), and Microsoft Presidio for PII.
 
-**Level 2 - feature-based sequence labelling.** Conditional random fields (Lafferty et al., 2001) model the
+**Feature-based sequence labelling.** Conditional random fields (Lafferty et al., 2001) model the
 whole tag sequence with handcrafted features (word shape, affixes, gazetteers). CRFs dominated the i2b2 2010
 concept-extraction challenge (Uzuner et al., 2011) and remain strong, fast baselines.
 
-**Level 3 - neural sequence labelling.** Huang et al. (2015) and Lample et al. (2016) combined a BiLSTM encoder
+**Neural sequence labelling.** Huang et al. (2015) and Lample et al. (2016) combined a BiLSTM encoder
 with a CRF output layer; Ma & Hovy (2016) added character CNNs to handle rare words. Pre-trained word embeddings
 (word2vec, GloVe, fastText; and domain-specific PubMed embeddings, Chiu et al., 2016) became key.
 
-**Level 4 - pre-trained transformers.** BERT (Devlin et al., 2019) made fine-tuning a single pre-trained encoder
+**Pre-trained transformers.** BERT (Devlin et al., 2019) made fine-tuning a single pre-trained encoder
 the default. Domain pre-training matters: BioBERT (Lee et al., 2020) continued BERT on PubMed; PubMedBERT
 (Gu et al., 2021) trained from scratch on PubMed with an in-domain vocabulary and set the BLURB benchmark;
 ClinicalBERT (Alsentzer et al., 2019) used MIMIC notes; BioClinical ModernBERT (Sounack et al., 2025,
@@ -89,14 +89,14 @@ Parameter-efficient fine-tuning - LoRA (Hu et al., 2022) and QLoRA (Dettmers et 
 the parameters. Multi-corpus training with dataset-specific heads addresses conflicting label definitions
 (Crichton et al., 2017; Wang et al., 2019).
 
-**Level 5 - open-vocabulary NER.** GLiNER (Zaratiana et al., 2024) matches span representations
+**Open-vocabulary NER.** GLiNER (Zaratiana et al., 2024) matches span representations
 against label-name embeddings, so new entity types can be requested at inference; GLiNER-BioMed
 (Yazdani et al., *Bioinformatics* 2026) distils biomedical knowledge into GLiNER and reports state-of-the-art
 zero-shot biomedical NER. Generative large language models can also be prompted to extract entities
 (e.g. GPT-NER, Wang et al., 2023; UniversalNER, Zhou et al., 2024); they are deliberately out of scope here, since this
 project is restricted to classical and neural ML models that are trained and run locally, with no LLM or LLM API.
 
-**Level 6 - research themes.** Synthetic clinical data is attractive for privacy, but recent work shows
+**Research themes.** Synthetic clinical data is attractive for privacy, but recent work shows
 synthetic-to-real drift in PHI de-identification (*Genomics & Informatics*, 2026) and that data-constrained
 synthesis needs care (*ACL 2025*). Calibration (Guo et al., 2017), behavioural robustness testing (CheckList,
 Ribeiro et al., 2020) and ensembling (Dietterich, 2000) are standard tools for reliability.
@@ -172,16 +172,16 @@ annotation exists.
 All models share `src/tagging.py` (tokenisation, BIO conversion) and `src/evaluate.py` (scoring). Neural models are
 trained on a Kaggle T4 x2 GPU; seeds 13, 21 and 42.
 
-| Level | Method | Key settings |
+| Family | Method | Key settings |
 |---|---|---|
-| 1 | Regex + dictionary (spaCy EntityRuler); + training-set dictionary; scispaCy `en_ner_bc5cdr_md`; HunFlair2; toolkit combo; Presidio (PATIENT) | No training (dictionary variant reads training mentions) |
-| 2 | CRF (sklearn-crfsuite) | Shape, affix, suffix-class and lexicon features in a +/-2 window; L-BFGS, c1 = c2 = 0.05 |
-| 3 | BiLSTM-CRF + char-CNN | 100-d word embeddings (random / word2vec / fastText / GloVe / PubMed word2vec), 50 char filters, BiLSTM 2x100, CRF; Adam 1e-3, 15 epochs |
-| 4 | BERT-base, BioBERT, PubMedBERT, BioClinical ModernBERT | Token classification on first sub-word, 3 epochs, lr 3e-5 (5e-5 ModernBERT), batch 32, fp16, best dev epoch |
-| 4 | LoRA / QLoRA (PubMedBERT) | Ranks 4/8/16 on attention projections; QLoRA with 4-bit NF4 base |
-| 4 | Multi-head | Shared PubMedBERT, one classification head per corpus; merged or routed decoding |
-| 5 | GLiNER-BioMed (base, bi-base, large) | Zero-shot with label prompts *disease, drug, dosage, symptom, patient name*; few-shot fine-tuning on 10/50/100 sentences |
-| 6 | Ensembles, calibration, robustness, data studies | See Section 7 |
+| Rules & toolkits | Regex + dictionary (spaCy EntityRuler); + training-set dictionary; scispaCy `en_ner_bc5cdr_md`; HunFlair2; toolkit combo; Presidio (PATIENT) | No training (dictionary variant reads training mentions) |
+| Classical ML | CRF (sklearn-crfsuite) | Shape, affix, suffix-class and lexicon features in a +/-2 window; L-BFGS, c1 = c2 = 0.05 |
+| Neural sequence | BiLSTM-CRF + char-CNN | 100-d word embeddings (random / word2vec / fastText / GloVe / PubMed word2vec), 50 char filters, BiLSTM 2x100, CRF; Adam 1e-3, 15 epochs |
+| Transformers | BERT-base, BioBERT, PubMedBERT, BioClinical ModernBERT | Token classification on first sub-word, 3 epochs, lr 3e-5 (5e-5 ModernBERT), batch 32, fp16, best dev epoch |
+| Transformers | LoRA / QLoRA (PubMedBERT) | Ranks 4/8/16 on attention projections; QLoRA with 4-bit NF4 base |
+| Transformers | Multi-head | Shared PubMedBERT, one classification head per corpus; merged or routed decoding |
+| Open-vocabulary | GLiNER-BioMed (base, bi-base, large) | Zero-shot with label prompts *disease, drug, dosage, symptom, patient name*; few-shot fine-tuning on 10/50/100 sentences |
+| Research | Ensembles, calibration, robustness, data studies | See Section 7 |
 
 **Context layer** (`src/context/`): NegEx window baseline, medspaCy ConText with 25 extra rules, and a learned
 logistic-regression assertion classifier; Schwartz-Hearst abbreviation detection plus a clinical abbreviation
@@ -199,15 +199,15 @@ Full table: [`results/main_table.md`](../results/main_table.md). Headline rows (
 
 | Model | MACCROBAT | BC5CDR | NCBI | Gold | Params | Sent/s |
 |---|---|---|---|---|---|---|
-| L1 Rules + dictionary | 0.389 | 0.628 | 0.177 | 0.856 | - | 3,276 |
-| L1 HunFlair2 | 0.310 | 0.875* | 0.949* | 0.469 | - | 67 |
-| L2 CRF | 0.470 | 0.790 | 0.417 | 0.855 | 0.1M | 4,428 |
-| L3 BiLSTM-CRF (PubMed w2v) | 0.559 ± 0.009 | 0.823 ± 0.004 | 0.439 ± 0.025 | 0.838 ± 0.031 | 9.6M | 659 |
-| L4 PubMedBERT (full FT) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
-| L4 PubMedBERT LoRA r8 | 0.615 | 0.857 | 0.700 | 0.920 | 0.30M trainable | 644 |
-| L4 PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.30M trainable | 547 |
-| L5 GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
-| L6 Ensemble (PubMedBERT 3 seeds, 2/3) | **0.674** | 0.886 | 0.717 | 0.926 | - | - |
+| Rules + dictionary | 0.389 | 0.628 | 0.177 | 0.856 | - | 3,276 |
+| HunFlair2 | 0.310 | 0.875* | 0.949* | 0.469 | - | 67 |
+| CRF | 0.470 | 0.790 | 0.417 | 0.855 | 0.1M | 4,428 |
+| BiLSTM-CRF (PubMed w2v) | 0.559 ± 0.009 | 0.823 ± 0.004 | 0.439 ± 0.025 | 0.838 ± 0.031 | 9.6M | 659 |
+| PubMedBERT (full FT) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
+| PubMedBERT LoRA r8 | 0.615 | 0.857 | 0.700 | 0.920 | 0.30M trainable | 644 |
+| PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.30M trainable | 547 |
+| GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
+| Ensemble (PubMedBERT 3 seeds, 2/3) | **0.674** | 0.886 | 0.717 | 0.926 | - | - |
 
 \* BC5CDR and NCBI-disease are among HunFlair2's training corpora, so these two scores are most likely not
 held-out; they are excluded from comparisons. Best held-out NCBI score: the PubMedBERT ensemble (0.717).
@@ -240,12 +240,12 @@ GLiNER is 3-5x slower again (44-149 sent/s) because it scores every candidate sp
 
 DOSAGE and MEDICATION are the easiest types on clean text (regular surface forms); SYMPTOM is the hardest on
 MACCROBAT (long, vague spans such as *"nerve involvement"*) and is often confused with DISEASE. Unseen-mention
-recall separates the levels most clearly: PubMedBERT keeps 0.51 unseen recall on MACCROBAT and 0.62 on NCBI,
+recall separates the method families most clearly: PubMedBERT keeps 0.51 unseen recall on MACCROBAT and 0.62 on NCBI,
 whereas dictionaries find almost no unseen mentions by construction.
 
 ---
 
-## 7. Research studies (Level 6)
+## 7. Research studies
 
 Full details are in `docs/06_research_experiments.md`.
 
@@ -424,8 +424,8 @@ subset to measure inter-annotator agreement; and enrich the template generator w
 
 ```bash
 python -m src.data.build_splits          # data
-python -m src.models.rules && python -m src.models.crf_model    # Levels 1-2 (CPU)
-python scripts/kaggle_run.py run kaggle/train_transformers.py   # Levels 3-5 on Kaggle (see README)
+python -m src.models.rules && python -m src.models.crf_model    # rules + CRF (CPU)
+python scripts/kaggle_run.py run kaggle/train_transformers.py   # neural models on Kaggle (see README)
 python -m src.evaluate score-dir          # metrics for all prediction files
 python -m src.research.compare            # tables + figures
 python -m src.context.negation && python -m src.context.relations && python -m src.context.deid

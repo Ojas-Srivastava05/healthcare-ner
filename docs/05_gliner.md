@@ -1,10 +1,10 @@
-# 05 - Level 5: open-vocabulary NER with GLiNER
+# 05 - Open-vocabulary NER with GLiNER
 
-> Notebook: `notebooks/L5_gliner.ipynb`. Code: `src/models/gliner_ner.py`. Kaggle job: `kaggle/train_gliner.py`.
+> Notebook: `notebooks/05_gliner.ipynb`. Code: `src/models/gliner_ner.py`. Kaggle job: `kaggle/train_gliner.py`.
 
 ## 1. Intuition
 
-Levels 2-4 learn a **fixed label set**: the output layer has exactly 11 BIO classes, and adding a new type
+The CRF, BiLSTM-CRF and transformer taggers learn a **fixed label set**: the output layer has exactly 11 BIO classes, and adding a new type
 (say, PROCEDURE) means relabelling data and retraining. GLiNER removes that restriction.
 
 GLiNER reads the entity *names* ("disease", "drug", "dosage") as text and asks, for every candidate span,
@@ -49,7 +49,7 @@ annotation conventions without forgetting its pre-training.
 | base, 100-shot (seeds 13 / 21) | 0.478 / 0.496 | 0.781 / 0.783 | 0.601 / 0.627 | 0.977 / 0.968 | 0.925 / 0.946 | 143 |
 | bi-base, 50-shot | **0.498** | 0.784 | 0.660 | 0.954 | 0.939 | 129 |
 | bi-base, 100-shot | 0.490 | **0.796** | 0.632 | 0.967 | 0.924 | 126 |
-| *PubMedBERT, 11k sentences (Level 4)* | *0.656* | *0.879* | *0.702* | *0.967* | *0.922* | *742* |
+| *PubMedBERT, 11k sentences (fully supervised)* | *0.656* | *0.879* | *0.702* | *0.967* | *0.922* | *742* |
 
 * **Zero-shot is already useful on clinical-style notes**: 0.93 on the gold notes and 0.90 on the hard subset -
   better than every supervised model on the hard subset, because it was never tied to our training lexicons.

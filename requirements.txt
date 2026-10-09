@@ -10,7 +10,7 @@ sklearn-crfsuite>=0.5.0
 matplotlib>=3.8
 tqdm>=4.66
 
-# Level 1 toolkits + clinical context layer
+# Off-the-shelf toolkits + clinical context layer
 spacy>=3.7.4,<3.8.0
 scispacy==0.5.5
 medspacy>=1.3.1

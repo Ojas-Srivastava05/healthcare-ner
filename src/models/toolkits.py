@@ -1,4 +1,4 @@
-"""Level 1 - off-the-shelf toolkits used without any training.
+"""Off-the-shelf toolkits used without any training.
 
 * scispaCy ``en_ner_bc5cdr_md`` (allenai/scispacy): CHEMICAL -> MEDICATION, DISEASE -> DISEASE
 * Microsoft Presidio (microsoft/presidio): PERSON -> PATIENT
@@ -116,6 +116,6 @@ class ComboNER:
 if __name__ == "__main__":
     from ..evaluate import evaluate_model
 
-    evaluate_model("L1-scispacy-bc5cdr", SciSpacyNER().predict, extra={"level": 1, "family": "toolkit"})
-    evaluate_model("L1-presidio", PresidioNER().predict, test_sets=["synthetic", "gold"], extra={"level": 1, "family": "toolkit"})
-    evaluate_model("L1-toolkit-combo", ComboNER().predict, extra={"level": 1, "family": "toolkit"})
+    evaluate_model("scispacy-bc5cdr", SciSpacyNER().predict, extra={"level": 1, "family": "toolkit"})
+    evaluate_model("presidio", PresidioNER().predict, test_sets=["synthetic", "gold"], extra={"level": 1, "family": "toolkit"})
+    evaluate_model("toolkit-combo", ComboNER().predict, extra={"level": 1, "family": "toolkit"})

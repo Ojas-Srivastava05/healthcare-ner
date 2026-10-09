@@ -1,9 +1,9 @@
-# 06 - Level 6 (research): what actually drives clinical NER performance?
+# 06 - Research experiments: what actually drives clinical NER performance?
 
-> Notebook: `notebooks/L6_research.ipynb`. Code: `src/research/`, `kaggle/train_peft_research.py`.
+> Notebook: `notebooks/06_research.ipynb`. Code: `src/research/`, `kaggle/train_peft_research.py`.
 > Figures: `results/figures/`.
 
-Levels 1-5 ask *which model is best*. Level 6 asks *why*, and *how much data / which data / how reliable*.
+Chapters 01-05 ask *which model is best*. This chapter asks *why*, and *how much data / which data / how reliable*.
 Every number is strict entity-level F1 unless stated otherwise.
 
 ## 1. Data efficiency
@@ -106,7 +106,7 @@ raises precision, which supports a "flag low-confidence spans for human review" 
 
 ## 7. Statistics
 
-* Three seeds for every Level-4 backbone; mean ± std in the main table.
+* Three seeds for every transformer backbone; mean ± std in the main table.
 * Bootstrap 95% CIs on every metric file (`f1_ci95`). Example: PubMedBERT on gold 0.923 [0.896, 0.947]
   vs BioBERT 0.900 - overlapping intervals, so on the 150-note gold set the two are not clearly different,
   while on MACCROBAT/NCBI the gap exceeds seed noise.

@@ -1,6 +1,6 @@
 # Model card: PubMedBERT clinical NER (recommended default)
 
-**Artefact:** `models/L4-pubmedbert-full-s13`  
+**Artefact:** `models/pubmedbert-full-s13`  
 **Base model:** `microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext`  
 **Project:** Named Entity Recognition for Healthcare - basic to expert
 

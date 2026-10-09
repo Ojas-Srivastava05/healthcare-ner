@@ -1,6 +1,6 @@
 # Model card: BioClinical ModernBERT clinical NER
 
-**Artefact:** `models/L4-bioclinical-modernbert-full-s13`  
+**Artefact:** `models/bioclinical-modernbert-full-s13`  
 **Base model:** `thomas-sounack/BioClinical-ModernBERT-base`  
 **Project:** Named Entity Recognition for Healthcare - basic to expert
 

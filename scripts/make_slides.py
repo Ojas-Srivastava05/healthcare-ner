@@ -106,7 +106,7 @@ def main():
         "Most clinical facts live in free text: notes, discharge summaries, case reports",
         "\"Pt denies chest pain; started amlodipine 5 mg for HTN\" -> SYMPTOM (negated), MEDICATION + DOSAGE, DISEASE (UMLS C0020538)",
         "Hard: abbreviations, brand names, typos, vague boundaries, context (negation, family history), privacy, domain shift",
-        "Goal: compare every method family fairly, explain each level, study what drives performance, ship a usable system",
+        "Goal: compare every method family fairly, explain each method, study what drives performance, ship a usable system",
     ])
 
     slide("Related systems and what we add", [
@@ -114,7 +114,7 @@ def main():
         "medspaCy (ConText), MedCAT: clinical context and linking - we add a learned assertion model evaluated on real labels",
         "Presidio, obi/deid_roberta: de-identification - we measure clinical over-masking and combine with our NER",
         "GLiNER-BioMed: open-vocabulary encoder NER - we put it on the same clinical benchmark as supervised models",
-        "Typical GitHub projects fine-tune one BERT on one corpus; we use 5 sources, 6 method levels, seeds + CIs, research studies, app + API",
+        "Typical GitHub projects fine-tune one BERT on one corpus; we use 5 sources, 6 method families, seeds + CIs, research studies, app + API",
     ])
 
     audit = json.loads((RES / "dataset_audit.json").read_text())["overlap"] if (RES / "dataset_audit.json").exists() else {}
@@ -127,13 +127,13 @@ def main():
         ["Gold notes", "150 hand-written (50 hard)", "all 5 + context + dose links", "test only", "-"],
     ], col_widths=[2.0, 2.6, 3.1, 2.8, 1.8], note="Each test set is scored only on the entity types it annotates.")
 
-    slide("Six levels, one evaluation", [
-        "L1 Rules & toolkits: regex + dictionaries, scispaCy, HunFlair2, Presidio",
-        "L2 CRF: handcrafted features + structured prediction",
-        "L3 BiLSTM-CRF + char-CNN: embedding ablation (random, word2vec, fastText, GloVe, PubMed)",
-        "L4 Transformers: BERT, BioBERT, PubMedBERT, BioClinical ModernBERT; LoRA / QLoRA; multi-head",
-        "L5 GLiNER-BioMed: entity types as text prompts, zero-shot and few-shot (10/50/100 sentences)",
-        "L6 Research: data efficiency, synthetic mix, cross-corpus, robustness, calibration, ensembles",
+    slide("Six method families, one evaluation", [
+        "Rules & toolkits: regex + dictionaries, scispaCy, HunFlair2, Presidio",
+        "CRF: handcrafted features + structured prediction",
+        "BiLSTM-CRF + char-CNN: embedding ablation (random, word2vec, fastText, GloVe, PubMed)",
+        "Transformers: BERT, BioBERT, PubMedBERT, BioClinical ModernBERT; LoRA / QLoRA; multi-head",
+        "GLiNER-BioMed: entity types as text prompts, zero-shot and few-shot (10/50/100 sentences)",
+        "Research: data efficiency, synthetic mix, cross-corpus, robustness, calibration, ensembles",
         "Same metrics everywhere: strict + partial F1, per type, seen/unseen recall, bootstrap 95% CI, 3 seeds, speed",
     ])
 

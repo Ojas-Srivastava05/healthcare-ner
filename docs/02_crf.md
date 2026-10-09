@@ -1,6 +1,6 @@
-# 02 - Level 2 (classical ML): Conditional Random Fields
+# 02 - Conditional Random Fields
 
-> Notebook: `notebooks/L2_crf.ipynb`. Code: `src/models/crf_model.py`.
+> Notebook: `notebooks/02_crf.ipynb`. Code: `src/models/crf_model.py`.
 
 ## 1. Intuition
 
@@ -18,7 +18,7 @@ $$p(\mathbf y \mid \mathbf x) = \frac{1}{Z(\mathbf x)} \exp\Big(\sum_{t=1}^{T} \
 * **f** are binary *state features* of the current tag and the input (e.g. `w.suffix3=nol & y=B-MEDICATION`).
 * **A** is the *transition* matrix: a learned score for every pair of consecutive tags.
 * **Z(x)** sums over all possible sequences; the forward algorithm computes it in O(T·L²).
-* **Training** maximises log-likelihood with L1 (c1) and L2 (c2) penalties (L-BFGS in CRFsuite).
+* **Training** maximises log-likelihood with (c1) and (c2) penalties (L-BFGS in CRFsuite).
 * **Decoding** uses the **Viterbi** algorithm: dynamic programming over tags gives the best sequence in
   O(T·L²) instead of trying all L^T sequences.
 

@@ -25,30 +25,30 @@ SEEDS = [13, 21, 42]
 
 # (display name, metrics prefix, aggregate over seeds?)
 MAIN_ROWS = [
-    ("L1 Rules (lexicon)", "L1-rules-lexicon", False),
-    ("L1 Rules (+train dictionary)", "L1-rules-traindict", False),
-    ("L1 scispaCy bc5cdr_md", "L1-scispacy-bc5cdr", False),
-    ("L1 HunFlair2", "L1-hunflair2", False),
-    ("L1 Toolkit combo", "L1-toolkit-combo", False),
-    ("L2 CRF", "L2-crf", False),
-    ("L3 BiLSTM-CRF (random emb.)", "L3-bilstm-random", True),
-    ("L3 BiLSTM-CRF (PubMed w2v)", "L3-bilstm-pubmed_w2v", True),
-    ("L4 BERT-base", "L4-bert-base-full", True),
-    ("L4 BioBERT", "L4-biobert-full", True),
-    ("L4 PubMedBERT", "L4-pubmedbert-full", True),
-    ("L4 BioClinical ModernBERT", "L4-bioclinical-modernbert-full", True),
-    ("L4 PubMedBERT LoRA r8", "L4-pubmedbert-lora-r8-f100", False),
-    ("L4 PubMedBERT QLoRA r8", "L4-pubmedbert-qlora-r8-f100", False),
-    ("L4 PubMedBERT multi-head (merged)", "L4-pubmedbert-multihead", False),
-    ("L4 PubMedBERT multi-head (routed)", "L4-pubmedbert-multihead-routed", False),
-    ("L5 GLiNER-BioMed zero-shot", "L5-gliner-biomed-base-zeroshot", False),
-    ("L5 GLiNER-BioMed-bi zero-shot", "L5-gliner-biomed-bi-base-zeroshot", False),
-    ("L5 GLiNER-BioMed large zero-shot", "L5-gliner-biomed-large-zeroshot", False),
-    ("L5 GLiNER-BioMed 100-shot", "L5-gliner-biomed-base-k100", False),
-    ("L5 GLiNER-BioMed-bi 100-shot", "L5-gliner-biomed-bi-base-k100", False),
-    ("L6 Ensemble: PubMedBERT 3 seeds (2/3)", "L6-ensemble-pubmedbert-seeds-k2", False),
-    ("L6 Ensemble: 4 encoders (2/4)", "L6-ensemble-encoders-k2", False),
-    ("L6 Ensemble: diverse 5 (3/5)", "L6-ensemble-diverse-k3", False),
+    ("Rules (lexicon)", "rules-lexicon", False),
+    ("Rules (+train dictionary)", "rules-traindict", False),
+    ("scispaCy bc5cdr_md", "scispacy-bc5cdr", False),
+    ("HunFlair2", "hunflair2", False),
+    ("Toolkit combo", "toolkit-combo", False),
+    ("CRF", "crf", False),
+    ("BiLSTM-CRF (random emb.)", "bilstm-random", True),
+    ("BiLSTM-CRF (PubMed w2v)", "bilstm-pubmed_w2v", True),
+    ("BERT-base", "bert-base-full", True),
+    ("BioBERT", "biobert-full", True),
+    ("PubMedBERT", "pubmedbert-full", True),
+    ("BioClinical ModernBERT", "bioclinical-modernbert-full", True),
+    ("PubMedBERT LoRA r8", "pubmedbert-lora-r8-f100", False),
+    ("PubMedBERT QLoRA r8", "pubmedbert-qlora-r8-f100", False),
+    ("PubMedBERT multi-head (merged)", "pubmedbert-multihead", False),
+    ("PubMedBERT multi-head (routed)", "pubmedbert-multihead-routed", False),
+    ("GLiNER-BioMed zero-shot", "gliner-biomed-base-zeroshot", False),
+    ("GLiNER-BioMed-bi zero-shot", "gliner-biomed-bi-base-zeroshot", False),
+    ("GLiNER-BioMed large zero-shot", "gliner-biomed-large-zeroshot", False),
+    ("GLiNER-BioMed 100-shot", "gliner-biomed-base-k100", False),
+    ("GLiNER-BioMed-bi 100-shot", "gliner-biomed-bi-base-k100", False),
+    ("Ensemble: PubMedBERT 3 seeds (2/3)", "ensemble-pubmedbert-seeds-k2", False),
+    ("Ensemble: 4 encoders (2/4)", "ensemble-encoders-k2", False),
+    ("Ensemble: diverse 5 (3/5)", "ensemble-diverse-k3", False),
 ]
 
 
@@ -103,7 +103,7 @@ def main_table() -> list[tuple[str, dict]]:
     cols = ["maccrobat", "bc5cdr", "ncbi", "synthetic", "gold", "gold_hard", "avg_real"]
     lines = ["| Model | MACCROBAT | BC5CDR | NCBI | Synthetic | Gold | Gold (hard) | Avg real | Params | Sent/s |",
              "|---|---|---|---|---|---|---|---|---|---|"]
-    trained_on = {"L1 HunFlair2": {"bc5cdr", "ncbi", "avg_real"}}
+    trained_on = {"HunFlair2": {"bc5cdr", "ncbi", "avg_real"}}
     best = {c: max((v[c][0] for n, v in rows if v.get(c) and c not in trained_on.get(n, ())), default=None)
             for c in cols}
     for name, v in rows:
@@ -130,7 +130,7 @@ def all_runs_csv():
     rows = []
     for p in sorted(METRICS_DIR.glob("*.json")):
         m = json.loads(p.read_text())
-        row = {"model": m.get("model", p.stem), "level": m.get("level"), "family": m.get("family"),
+        row = {"model": m.get("model", p.stem), "family": m.get("family"),
                "params": m.get("total_params"), "trainable": m.get("trainable_params"),
                "train_time_sec": m.get("train_time_sec"), "throughput": m.get("throughput_sents_per_sec"),
                "peak_gpu_mem_gb": m.get("peak_gpu_mem_gb")}
@@ -163,17 +163,17 @@ def fig_data_efficiency():
     plt = _plt()
     n_train = 11340
     families = {
-        "CRF": [(0.01, "L6-data-crf-f1"), (0.1, "L6-data-crf-f10"), (0.5, "L6-data-crf-f50"), (1.0, "L2-crf")],
-        "BiLSTM-CRF": [(0.01, "L6-data-bilstm-f1"), (0.1, "L6-data-bilstm-f10"), (0.5, "L6-data-bilstm-f50"),
-                       (1.0, "L3-bilstm-pubmed_w2v-s13")],
-        "PubMedBERT full FT": [(0.01, "L6-data-pubmedbert-f1"), (0.1, "L4-pubmedbert-full-f10"),
-                               (0.5, "L4-pubmedbert-full-f50"), (1.0, "L4-pubmedbert-full-s13")],
-        "PubMedBERT LoRA": [(0.1, "L4-pubmedbert-lora-r8-f10"), (0.5, "L4-pubmedbert-lora-r8-f50"),
-                            (1.0, "L4-pubmedbert-lora-r8-f100")],
-        "PubMedBERT QLoRA": [(0.1, "L4-pubmedbert-qlora-r8-f10"), (0.5, "L4-pubmedbert-qlora-r8-f50"),
-                             (1.0, "L4-pubmedbert-qlora-r8-f100")],
-        "GLiNER-BioMed": [(0, "L5-gliner-biomed-base-zeroshot"), (10 / n_train, "L5-gliner-biomed-base-k10"),
-                          (50 / n_train, "L5-gliner-biomed-base-k50"), (100 / n_train, "L5-gliner-biomed-base-k100")],
+        "CRF": [(0.01, "data-crf-f1"), (0.1, "data-crf-f10"), (0.5, "data-crf-f50"), (1.0, "crf")],
+        "BiLSTM-CRF": [(0.01, "data-bilstm-f1"), (0.1, "data-bilstm-f10"), (0.5, "data-bilstm-f50"),
+                       (1.0, "bilstm-pubmed_w2v-s13")],
+        "PubMedBERT full FT": [(0.01, "data-pubmedbert-f1"), (0.1, "pubmedbert-full-f10"),
+                               (0.5, "pubmedbert-full-f50"), (1.0, "pubmedbert-full-s13")],
+        "PubMedBERT LoRA": [(0.1, "pubmedbert-lora-r8-f10"), (0.5, "pubmedbert-lora-r8-f50"),
+                            (1.0, "pubmedbert-lora-r8-f100")],
+        "PubMedBERT QLoRA": [(0.1, "pubmedbert-qlora-r8-f10"), (0.5, "pubmedbert-qlora-r8-f50"),
+                             (1.0, "pubmedbert-qlora-r8-f100")],
+        "GLiNER-BioMed": [(0, "gliner-biomed-base-zeroshot"), (10 / n_train, "gliner-biomed-base-k10"),
+                          (50 / n_train, "gliner-biomed-base-k50"), (100 / n_train, "gliner-biomed-base-k100")],
     }
     fig, axes = plt.subplots(1, 3, figsize=(14, 4))
     for ax, ts in zip(axes, ["maccrobat", "bc5cdr", "gold"]):
@@ -201,7 +201,7 @@ def fig_synmix():
     ps = [0, 20, 40, 60, 80, 100]
     fig, ax = plt.subplots(figsize=(6.5, 4))
     for ts in TEST_SETS:
-        ys = [f1(load_metrics(f"L6-synmix-p{p}") or {}, ts) for p in ps]
+        ys = [f1(load_metrics(f"synmix-p{p}") or {}, ts) for p in ps]
         if any(y is not None for y in ys):
             ax.plot(ps, ys, marker="o", label=ts)
     ax.set_xlabel("% synthetic sentences in a fixed 4,000-sentence training set")
@@ -215,9 +215,9 @@ def fig_synmix():
 
 def fig_xcorpus():
     plt = _plt()
-    rows = [("MACCROBAT only", "L6-xcorpus-maccrobat"), ("BC5CDR only", "L6-xcorpus-bc5cdr"),
-            ("Synthetic only", "L6-xcorpus-synthetic"), ("All (mixed)", "L4-pubmedbert-full-s13"),
-            ("All (multi-head, routed)", "L4-pubmedbert-multihead-routed")]
+    rows = [("MACCROBAT only", "xcorpus-maccrobat"), ("BC5CDR only", "xcorpus-bc5cdr"),
+            ("Synthetic only", "xcorpus-synthetic"), ("All (mixed)", "pubmedbert-full-s13"),
+            ("All (multi-head, routed)", "pubmedbert-multihead-routed")]
     rows = [(n, load_metrics(r)) for n, r in rows if load_metrics(r)]
     mat = np.array([[f1(m, ts) or np.nan for ts in TEST_SETS] for _, m in rows])
     fig, ax = plt.subplots(figsize=(7, 3.6))
@@ -243,10 +243,10 @@ def fig_speed_accuracy(rows):
             continue
         size = 20 + (v.get("params") or 1e5) / 4e6
         ax.scatter(v["throughput"], v["avg_real"][0], s=size, alpha=0.6)
-        ax.annotate(name.replace("L4 ", "").replace("L5 ", "").replace("L1 ", "").replace("L2 ", "").replace("L3 ", ""),
+        ax.annotate(name,
                     (v["throughput"], v["avg_real"][0]), fontsize=6, xytext=(3, 3), textcoords="offset points")
     ax.set_xscale("log")
-    ax.set_xlabel("throughput (sentences / second, log; GPU for L3-L5 on Kaggle T4, CPU for L1-L2)")
+    ax.set_xlabel("throughput (sentences / second, log; neural models on a Kaggle T4 GPU, rules and CRF on CPU)")
     ax.set_ylabel("avg strict F1 on real corpora")
     ax.set_title("Speed vs accuracy (bubble size ~ parameters)")
     ax.grid(alpha=0.3)
@@ -256,9 +256,9 @@ def fig_speed_accuracy(rows):
 
 def fig_peft():
     plt = _plt()
-    runs = [("Full FT", "L4-pubmedbert-full-s13"), ("LoRA r4", "L4-pubmedbert-lora-r4-f100"),
-            ("LoRA r8", "L4-pubmedbert-lora-r8-f100"), ("LoRA r16", "L4-pubmedbert-lora-r16-f100"),
-            ("QLoRA r8", "L4-pubmedbert-qlora-r8-f100")]
+    runs = [("Full FT", "pubmedbert-full-s13"), ("LoRA r4", "pubmedbert-lora-r4-f100"),
+            ("LoRA r8", "pubmedbert-lora-r8-f100"), ("LoRA r16", "pubmedbert-lora-r16-f100"),
+            ("QLoRA r8", "pubmedbert-qlora-r8-f100")]
     runs = [(n, load_metrics(r)) for n, r in runs if load_metrics(r)]
     fig, ax = plt.subplots(figsize=(8, 4))
     w = 0.8 / 3
@@ -282,7 +282,7 @@ def fig_peft():
 def fig_embeddings():
     plt = _plt()
     embs = ["random", "word2vec", "fasttext", "glove", "pubmed_w2v"]
-    ms = [(e, load_metrics(f"L3-bilstm-{e}-s13")) for e in embs]
+    ms = [(e, load_metrics(f"bilstm-{e}-s13")) for e in embs]
     ms = [(e, m) for e, m in ms if m]
     if not ms:
         return
@@ -301,11 +301,11 @@ def fig_embeddings():
 
 def fig_seen_unseen(rows_spec=None):
     plt = _plt()
-    rows_spec = rows_spec or [("Rules+dict", "L1-rules-traindict"), ("CRF", "L2-crf"),
-                              ("BiLSTM", "L3-bilstm-pubmed_w2v-s13"), ("PubMedBERT", "L4-pubmedbert-full-s13"),
-                              ("ModernBERT", "L4-bioclinical-modernbert-full-s13"),
-                              ("GLiNER 0-shot", "L5-gliner-biomed-bi-base-zeroshot"),
-                              ("GLiNER 100-shot", "L5-gliner-biomed-base-k100")]
+    rows_spec = rows_spec or [("Rules+dict", "rules-traindict"), ("CRF", "crf"),
+                              ("BiLSTM", "bilstm-pubmed_w2v-s13"), ("PubMedBERT", "pubmedbert-full-s13"),
+                              ("ModernBERT", "bioclinical-modernbert-full-s13"),
+                              ("GLiNER 0-shot", "gliner-biomed-bi-base-zeroshot"),
+                              ("GLiNER 100-shot", "gliner-biomed-base-k100")]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
     for ax, ts in zip(axes, ["maccrobat", "gold"]):
         names, seen, unseen = [], [], []
@@ -331,8 +331,8 @@ def fig_seen_unseen(rows_spec=None):
 
 def fig_per_type():
     plt = _plt()
-    runs = [("Rules+dict", "L1-rules-traindict"), ("CRF", "L2-crf"), ("BiLSTM", "L3-bilstm-pubmed_w2v-s13"),
-            ("PubMedBERT", "L4-pubmedbert-full-s13"), ("GLiNER 100-shot", "L5-gliner-biomed-base-k100")]
+    runs = [("Rules+dict", "rules-traindict"), ("CRF", "crf"), ("BiLSTM", "bilstm-pubmed_w2v-s13"),
+            ("PubMedBERT", "pubmedbert-full-s13"), ("GLiNER 100-shot", "gliner-biomed-base-k100")]
     types = ["DISEASE", "MEDICATION", "DOSAGE", "SYMPTOM", "PATIENT"]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.6))
     for ax, ts in zip(axes, ["maccrobat", "gold"]):
@@ -394,7 +394,7 @@ def classify_errors(gold_spans, pred_spans):
     return out, examples
 
 
-def error_analysis(run="L4-pubmedbert-full-s13", test_sets=("maccrobat", "gold")):
+def error_analysis(run="pubmedbert-full-s13", test_sets=("maccrobat", "gold")):
     report, md = {}, [f"# Error analysis - {run}\n"]
     for ts in test_sets:
         p = PREDICTIONS_DIR / f"{run}__{ts}.jsonl"

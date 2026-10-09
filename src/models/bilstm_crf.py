@@ -1,4 +1,4 @@
-"""Level 3 - BiLSTM-CRF with character CNN (Lample et al. 2016; Ma & Hovy 2016).
+"""BiLSTM-CRF with character CNN (Lample et al. 2016; Ma & Hovy 2016).
 
 Architecture per token::
 

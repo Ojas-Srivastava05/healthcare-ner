@@ -1,4 +1,4 @@
-"""Shared evaluation used by every level, so all models are scored identically.
+"""Shared evaluation used by every model, so all models are scored identically.
 
 Metrics
 -------

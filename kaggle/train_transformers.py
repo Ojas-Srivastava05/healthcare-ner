@@ -1,4 +1,4 @@
-# Level 4 main comparison: four encoders x three seeds, full fine-tuning.
+# Transformer comparison: four encoders x three seeds, full fine-tuning.
 MODELS = {
     "bert-base": ("bert-base-cased", 3e-5),
     "biobert": ("dmis-lab/biobert-base-cased-v1.2", 3e-5),
@@ -10,7 +10,7 @@ SEEDS = [13, 21, 42]
 jobs = []
 for seed in SEEDS:
     for short, (name, lr) in MODELS.items():
-        spec = {"run_name": f"L4-{short}-full-s{seed}", "model_name": name, "lr": lr, "epochs": 3, "seed": seed,
+        spec = {"run_name": f"{short}-full-s{seed}", "model_name": name, "lr": lr, "epochs": 3, "seed": seed,
                 "save_model": seed == 13}
         jobs.append((spec["run_name"], spec_cmd(spec)))
 

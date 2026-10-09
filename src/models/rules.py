@@ -1,4 +1,4 @@
-"""Level 1 - rules and dictionaries with a spaCy ``EntityRuler``.
+"""Rules and dictionaries with a spaCy ``EntityRuler``.
 
 Two variants:
 
@@ -114,9 +114,9 @@ if __name__ == "__main__":
     from ..evaluate import evaluate_model
     from ..io_utils import load_split
 
-    evaluate_model("L1-rules-lexicon", RuleNER().predict, extra={"level": 1, "family": "rules"})
+    evaluate_model("rules-lexicon", RuleNER().predict, extra={"level": 1, "family": "rules"})
     evaluate_model(
-        "L1-rules-traindict",
+        "rules-traindict",
         RuleNER(use_train_dict=True, train_records=load_split("train")).predict,
         extra={"level": 1, "family": "rules"},
     )

@@ -1,6 +1,6 @@
-# 01 - Level 1 (basic): rules, dictionaries and off-the-shelf toolkits
+# 01 - Rules, dictionaries and off-the-shelf toolkits
 
-> Notebook: `notebooks/L1_rules.ipynb`. Code: `src/models/rules.py`, `src/models/toolkits.py`.
+> Notebook: `notebooks/01_rules.ipynb`. Code: `src/models/rules.py`, `src/models/toolkits.py`.
 
 ## 1. Intuition
 

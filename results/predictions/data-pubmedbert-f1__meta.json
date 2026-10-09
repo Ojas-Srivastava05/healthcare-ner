@@ -1,0 +1,115 @@
+{
+  "spec": {
+    "run_name": "data-pubmedbert-f1",
+    "model_name": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "method": "full",
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "epochs": 15,
+    "lr": 3e-05,
+    "batch_size": 32,
+    "max_length": 192,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "seed": 13,
+    "train_fraction": 0.01,
+    "train_sources": [
+      "maccrobat",
+      "bc5cdr",
+      "synthetic"
+    ],
+    "synthetic_mix": null,
+    "mix_total": 4000,
+    "extra_train_file": null,
+    "multi_head": false,
+    "save_model": false,
+    "dev_limit": 3000,
+    "test_limit": null
+  },
+  "level": 4,
+  "family": "transformer",
+  "n_train_sentences": 113,
+  "total_params": 108900107,
+  "trainable_params": 108900107,
+  "train_time_sec": 71.6,
+  "throughput_sents_per_sec": 727.5,
+  "peak_gpu_mem_gb": 3.05,
+  "best_dev_f1": 0.4809,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.4977500438690186,
+      "dev_f1": 0.0129
+    },
+    {
+      "epoch": 2,
+      "loss": 2.256564199924469,
+      "dev_f1": 0.0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.467995673418045,
+      "dev_f1": 0.0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8835191875696182,
+      "dev_f1": 0.0
+    },
+    {
+      "epoch": 5,
+      "loss": 0.7337054163217545,
+      "dev_f1": 0.0
+    },
+    {
+      "epoch": 6,
+      "loss": 0.6636510491371155,
+      "dev_f1": 0.0
+    },
+    {
+      "epoch": 7,
+      "loss": 0.5949442386627197,
+      "dev_f1": 0.0012
+    },
+    {
+      "epoch": 8,
+      "loss": 0.5012666657567024,
+      "dev_f1": 0.1734
+    },
+    {
+      "epoch": 9,
+      "loss": 0.4510042071342468,
+      "dev_f1": 0.2754
+    },
+    {
+      "epoch": 10,
+      "loss": 0.4094017446041107,
+      "dev_f1": 0.3842
+    },
+    {
+      "epoch": 11,
+      "loss": 0.3792428597807884,
+      "dev_f1": 0.4287
+    },
+    {
+      "epoch": 12,
+      "loss": 0.32643815875053406,
+      "dev_f1": 0.4505
+    },
+    {
+      "epoch": 13,
+      "loss": 0.30789533257484436,
+      "dev_f1": 0.4716
+    },
+    {
+      "epoch": 14,
+      "loss": 0.3002249076962471,
+      "dev_f1": 0.4798
+    },
+    {
+      "epoch": 15,
+      "loss": 0.282216090708971,
+      "dev_f1": 0.4809
+    }
+  ]
+}

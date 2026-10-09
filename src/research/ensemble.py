@@ -1,4 +1,4 @@
-"""Level 6 - ensembling by span voting over saved predictions (no extra inference).
+"""Ensembling by span voting over saved predictions (no extra inference).
 
 A span ``(start, end, type)`` is kept if at least ``k`` of the ``n`` member models predict exactly that
 span; overlapping survivors are resolved by vote count, then by length. ``k = 1`` is the union
@@ -15,11 +15,11 @@ from ..io_utils import read_jsonl, write_jsonl
 from ..tagging import spans_from_tags, tags_from_spans
 
 ENSEMBLES = {
-    "L6-ensemble-encoders": ["L4-pubmedbert-full-s13", "L4-biobert-full-s13", "L4-bioclinical-modernbert-full-s13",
-                             "L4-bert-base-full-s13"],
-    "L6-ensemble-pubmedbert-seeds": ["L4-pubmedbert-full-s13", "L4-pubmedbert-full-s21", "L4-pubmedbert-full-s42"],
-    "L6-ensemble-diverse": ["L4-pubmedbert-full-s13", "L4-bioclinical-modernbert-full-s13",
-                            "L5-gliner-biomed-bi-base-k100", "L2-crf", "L4-biobert-full-s13"],
+    "ensemble-encoders": ["pubmedbert-full-s13", "biobert-full-s13", "bioclinical-modernbert-full-s13",
+                             "bert-base-full-s13"],
+    "ensemble-pubmedbert-seeds": ["pubmedbert-full-s13", "pubmedbert-full-s21", "pubmedbert-full-s42"],
+    "ensemble-diverse": ["pubmedbert-full-s13", "bioclinical-modernbert-full-s13",
+                            "gliner-biomed-bi-base-k100", "crf", "biobert-full-s13"],
 }
 
 
@@ -55,7 +55,7 @@ def main():
     for name, members in ENSEMBLES.items():
         for k in range(1, len(members) + 1):
             build(name, members, k)
-    score_prediction_dir(only="L6-ensemble")
+    score_prediction_dir(only="ensemble")
 
 
 if __name__ == "__main__":

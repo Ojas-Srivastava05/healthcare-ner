@@ -1,6 +1,6 @@
 # Model card: BiLSTM-CRF with character CNN
 
-**Artefact:** `models/L3-bilstm-pubmed_w2v-s13`  
+**Artefact:** `models/bilstm-pubmed_w2v-s13`  
 **Base model:** `word2vec embeddings trained on PubMed RCT abstracts`  
 **Project:** Named Entity Recognition for Healthcare - basic to expert
 

@@ -15,35 +15,35 @@ TESTS = ["maccrobat", "bc5cdr", "ncbi", "synthetic", "gold"]
 
 CARDS = {
     "pubmedbert-ner": {
-        "title": "PubMedBERT clinical NER (recommended default)", "run": "L4-pubmedbert-full-s13",
-        "path": "models/L4-pubmedbert-full-s13",
+        "title": "PubMedBERT clinical NER (recommended default)", "run": "pubmedbert-full-s13",
+        "path": "models/pubmedbert-full-s13",
         "base": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
         "method": "Full fine-tuning, token classification (11 BIO labels), 3 epochs, lr 3e-5, batch 32, fp16, best dev epoch.",
         "strengths": "Best single model on every real corpus; uncased, so immune to casing changes; 740 sentences/s on a T4.",
         "limits": "Over-confident on out-of-domain clinical text (use T = 1.2 temperature scaling); 3-6 F1 points lost to typos / missing punctuation.",
     },
     "bioclinical-modernbert-ner": {
-        "title": "BioClinical ModernBERT clinical NER", "run": "L4-bioclinical-modernbert-full-s13",
-        "path": "models/L4-bioclinical-modernbert-full-s13", "base": "thomas-sounack/BioClinical-ModernBERT-base",
+        "title": "BioClinical ModernBERT clinical NER", "run": "bioclinical-modernbert-full-s13",
+        "path": "models/bioclinical-modernbert-full-s13", "base": "thomas-sounack/BioClinical-ModernBERT-base",
         "method": "Full fine-tuning, token classification, 3 epochs, lr 5e-5.",
         "strengths": "Clinical-note pre-training, 8k context window; useful ensemble member.",
         "limits": "Cased: F1 drops by half on ALL-CAPS text; most over-confident model (fitted temperature 1.7).",
     },
     "crf-ner": {
-        "title": "CRF clinical NER (CPU baseline)", "run": "L2-crf", "path": "models/crf/crf.pkl", "base": "-",
+        "title": "CRF clinical NER (CPU baseline)", "run": "crf", "path": "models/crf/crf.pkl", "base": "-",
         "method": "sklearn-crfsuite linear-chain CRF, L-BFGS, c1 = c2 = 0.05, handcrafted features (shape, affixes, drug/disease suffixes, lexicons, +/-2 window).",
         "strengths": "Interpretable feature weights, 4,400 sentences/s on CPU, 0.3 MB model.",
         "limits": "Plateaus at ~0.47 F1 on real clinical text; weak on unseen mentions and on uppercase text.",
     },
     "bilstm-crf-ner": {
-        "title": "BiLSTM-CRF with character CNN", "run": "L3-bilstm-pubmed_w2v-s13", "path": "models/L3-bilstm-pubmed_w2v-s13",
+        "title": "BiLSTM-CRF with character CNN", "run": "bilstm-pubmed_w2v-s13", "path": "models/bilstm-pubmed_w2v-s13",
         "base": "word2vec embeddings trained on PubMed RCT abstracts",
         "method": "Char-CNN (30-dim chars, 50 filters) + 100-dim word embeddings + single-layer BiLSTM (100 per direction) + CRF; Adam, 15 epochs.",
         "strengths": "Small (a few million parameters), fast on CPU, handles unseen words through characters.",
         "limits": "Below fine-tuned transformers on every real corpus.",
     },
     "gliner-biomed-100shot": {
-        "title": "GLiNER-BioMed fine-tuned on 100 sentences", "run": "L5-gliner-biomed-base-k100",
+        "title": "GLiNER-BioMed fine-tuned on 100 sentences", "run": "gliner-biomed-base-k100",
         "path": "models/gliner-k100-s13", "base": "Ihor/gliner-biomed-base-v1.0",
         "method": "Span-level open-vocabulary NER; 250 steps, lr 5e-6 (encoder) / 1e-5 (others), batch 8, threshold 0.4; label prompts: disease, drug, dosage, symptom, patient name.",
         "strengths": "Best choice with very little labelled data; new entity types can be requested by name at inference.",

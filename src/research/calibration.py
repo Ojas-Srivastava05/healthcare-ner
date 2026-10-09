@@ -1,4 +1,4 @@
-"""Level 6 - are the model's confidences trustworthy? (calibration + selective prediction)
+"""Are the model's confidences trustworthy? (calibration + selective prediction)
 
 For a clinical tool, *knowing when you are wrong* matters as much as F1: low-confidence entities can be
 routed to a human. We measure:
@@ -86,7 +86,7 @@ def run(models=("pubmedbert", "bioclinical-modernbert", "bert-base")) -> dict:
     dev = dev[:2000]
     report, curves = {}, {}
     for name in models:
-        path = MODELS_DIR / f"L4-{name}-full-s13"
+        path = MODELS_DIR / f"{name}-full-s13"
         if not path.exists():
             continue
         m = TransformerNER(path)

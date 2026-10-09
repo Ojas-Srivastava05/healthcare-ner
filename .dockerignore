@@ -8,6 +8,6 @@ results/predictions
 notebooks
 report
 **/__pycache__
-models/L4-bert-base-full-s13
-models/L4-biobert-full-s13
-models/L4-bioclinical-modernbert-full-s13
+models/bert-base-full-s13
+models/biobert-full-s13
+models/bioclinical-modernbert-full-s13

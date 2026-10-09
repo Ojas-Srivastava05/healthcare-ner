@@ -1,4 +1,4 @@
-# Level 1: HunFlair2 (Sänger et al., 2024) as an off-the-shelf biomedical NER baseline.
+# HunFlair2 (Sänger et al., 2024) as an off-the-shelf biomedical NER baseline.
 pip("flair")
 
 import json
@@ -19,7 +19,7 @@ for ts in TEST_SETS:
     preds = [p if r["tokens"] else [] for r, p in zip(recs, preds)]
     tt += time.time() - t0
     n += len(recs)
-    write_jsonl(({"id": r["id"], "pred": p} for r, p in zip(recs, preds)), pred_dir / f"L1-hunflair2__{ts}.jsonl")
+    write_jsonl(({"id": r["id"], "pred": p} for r, p in zip(recs, preds)), pred_dir / f"hunflair2__{ts}.jsonl")
     print(ts, "done", round(time.time() - t0), "s", flush=True)
-(pred_dir / "L1-hunflair2__meta.json").write_text(json.dumps({"level": 1, "family": "toolkit",
+(pred_dir / "hunflair2__meta.json").write_text(json.dumps({"level": 1, "family": "toolkit",
                                                               "throughput_sents_per_sec": round(n / tt, 1)}))

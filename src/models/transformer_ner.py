@@ -1,4 +1,4 @@
-"""Level 4 - transformer token classification (full fine-tuning, LoRA, QLoRA, multi-head).
+"""Transformer token classification (full fine-tuning, LoRA, QLoRA, multi-head).
 
 One explicit PyTorch training loop is used for every variant so the code is easy to read and
 does not depend on a specific ``transformers.Trainer`` version.

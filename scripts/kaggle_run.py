@@ -3,9 +3,9 @@
 Usage::
 
     python scripts/kaggle_run.py upload-data              # (re)publish private dataset with data + code
-    python scripts/kaggle_run.py run kaggle/train_transformers.py --slug ner-l4-main --timeout 32400
-    python scripts/kaggle_run.py status ner-l4-main
-    python scripts/kaggle_run.py fetch ner-l4-main
+    python scripts/kaggle_run.py run kaggle/train_transformers.py --slug ner-transformers --timeout 32400
+    python scripts/kaggle_run.py status ner-transformers
+    python scripts/kaggle_run.py fetch ner-transformers
 
 Each job script starts with ``from kaggle_bootstrap import *`` semantics: the bootstrap
 prelude (``kaggle/bootstrap.py``) is prepended automatically. It unpacks the project code and

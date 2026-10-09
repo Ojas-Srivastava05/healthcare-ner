@@ -126,5 +126,5 @@ if __name__ == "__main__":
     from ..config import MODELS_DIR
     from ..models.transformer_ner import TransformerNER
 
-    model_dir = MODELS_DIR / "L4-pubmedbert-full-s13"
+    model_dir = MODELS_DIR / "pubmedbert-full-s13"
     evaluate(ner_model=TransformerNER(model_dir) if model_dir.exists() else None)

@@ -13,13 +13,13 @@ Strict entity-level F1 (exact span and type). ± = std over 3 seeds. Full table:
 
 | Model | MACCROBAT (real case reports) | BC5CDR (abstracts) | NCBI (unseen diseases) | Gold notes | Params | Sent/s (T4) |
 |---|---|---|---|---|---|---|
-| L1 Rules + dictionary | 0.389 | 0.628 | 0.177 | 0.856 | - | 3,276 |
-| L2 CRF | 0.470 | 0.790 | 0.417 | 0.855 | 0.1M | 4,428 (CPU) |
-| L3 BiLSTM-CRF (PubMed word2vec) | 0.559 ± 0.009 | 0.823 ± 0.004 | 0.439 ± 0.025 | 0.838 ± 0.031 | 9.6M | 659 |
-| L4 PubMedBERT (full fine-tuning) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
-| L4 PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.3M trainable | 547 |
-| L5 GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
-| L6 Ensemble (3 PubMedBERT seeds, 2/3 votes) | **0.674** | 0.886 | **0.717** | 0.926 | - | - |
+| Rules + dictionary | 0.389 | 0.628 | 0.177 | 0.856 | - | 3,276 |
+| CRF | 0.470 | 0.790 | 0.417 | 0.855 | 0.1M | 4,428 (CPU) |
+| BiLSTM-CRF (PubMed word2vec) | 0.559 ± 0.009 | 0.823 ± 0.004 | 0.439 ± 0.025 | 0.838 ± 0.031 | 9.6M | 659 |
+| PubMedBERT (full fine-tuning) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
+| PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.3M trainable | 547 |
+| GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
+| Ensemble (3 PubMedBERT seeds, 2/3 votes) | **0.674** | 0.886 | **0.717** | 0.926 | - | - |
 
 Findings from the research studies ([`docs/06_research_experiments.md`](docs/06_research_experiments.md)):
 
@@ -36,7 +36,7 @@ Findings from the research studies ([`docs/06_research_experiments.md`](docs/06_
 configs/experiments.yaml     every experiment, its settings and output names
 data/                        raw downloads, processed JSONL splits, CoNLL files, gold notes (data/gold/)
 docs/                        the basic-to-expert learning track (00_foundations ... 07_clinical_context)
-notebooks/                   executed notebooks, one per level + context layer
+notebooks/                   executed notebooks, one per method family + context layer
 src/data/                    loaders (MACCROBAT, BC5CDR, NCBI), synthetic generators, gold set + agreement tooling, audit
 src/models/                  rules, toolkits, CRF, BiLSTM-CRF, transformers (+LoRA/QLoRA/multi-head), GLiNER
 src/context/                 negation/assertion, abbreviations, UMLS linking, relations, de-id, structured JSON
@@ -91,16 +91,16 @@ Kaggle jobs need `~/.kaggle/kaggle.json`; see `scripts/kaggle_run.py --help`. Ka
 
 ## Learning track
 
-| Level | Doc | Notebook | Idea in one line |
+| # | Doc | Notebook | Idea in one line |
 |---|---|---|---|
-| 0 | [Foundations](docs/00_foundations.md) | - | BIO tagging, strict vs partial F1, data splits |
-| 1 | [Rules and toolkits](docs/01_rules_and_toolkits.md) | `L1_rules.ipynb` | dictionaries and regex; scispaCy, HunFlair2, Presidio |
-| 2 | [CRF](docs/02_crf.md) | `L2_crf.ipynb` | handcrafted features + structured prediction |
-| 3 | [BiLSTM-CRF](docs/03_bilstm_crf.md) | `L3_bilstm.ipynb` | learned features; embedding ablation |
-| 4 | [Transformers](docs/04_transformers.md) | `L4_transformers.ipynb` | domain pre-training, LoRA/QLoRA, multi-head |
-| 5 | [GLiNER](docs/05_gliner.md) | `L5_gliner.ipynb` | open-vocabulary span NER: entity types as text prompts |
-| 6 | [Research experiments](docs/06_research_experiments.md) | `L6_research.ipynb` | data efficiency, synthetic data, transfer, robustness, calibration |
-| + | [Clinical context](docs/07_clinical_context.md) | `context_layer.ipynb` | negation, linking, relations, de-identification |
+| 00 | [Foundations](docs/00_foundations.md) | - | BIO tagging, strict vs partial F1, data splits |
+| 01 | [Rules and toolkits](docs/01_rules_and_toolkits.md) | `01_rules.ipynb` | dictionaries and regex; scispaCy, HunFlair2, Presidio |
+| 02 | [CRF](docs/02_crf.md) | `02_crf.ipynb` | handcrafted features + structured prediction |
+| 03 | [BiLSTM-CRF](docs/03_bilstm_crf.md) | `03_bilstm_crf.ipynb` | learned features; embedding ablation |
+| 04 | [Transformers](docs/04_transformers.md) | `04_transformers.ipynb` | domain pre-training, LoRA/QLoRA, multi-head |
+| 05 | [GLiNER](docs/05_gliner.md) | `05_gliner.ipynb` | open-vocabulary span NER: entity types as text prompts |
+| 06 | [Research experiments](docs/06_research_experiments.md) | `06_research.ipynb` | data efficiency, synthetic data, transfer, robustness, calibration |
+| 07 | [Clinical context](docs/07_clinical_context.md) | `context_layer.ipynb` | negation, linking, relations, de-identification |
 
 Annotation guidelines for the gold set: [`docs/annotation_guidelines.md`](docs/annotation_guidelines.md).
 

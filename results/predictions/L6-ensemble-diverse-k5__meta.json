@@ -1,1 +1,0 @@
-{"level": 6, "family": "ensemble", "members": ["L4-pubmedbert-full-s13", "L4-bioclinical-modernbert-full-s13", "L5-gliner-biomed-bi-base-k100", "L2-crf", "L4-biobert-full-s13"], "min_votes": 5}
