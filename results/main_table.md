@@ -23,8 +23,6 @@
 | L5 GLiNER-BioMed-bi 100-shot | 0.490 | 0.796 | 0.632 | 0.967 | 0.924 | 0.870 | 0.639 | 242.3M | 126 |
 | L6 Ensemble: PubMedBERT 3 seeds (2/3) | **0.674** | 0.886 | **0.717** | 0.971 | 0.926 | 0.859 | **0.759** | - | - |
 | L6 Ensemble: 4 encoders (2/4) | 0.672 | 0.882 | 0.691 | 0.976 | 0.932 | 0.875 | 0.748 | - | - |
-| L6 Ensemble: diverse 5 (3/5) | 0.670 | **0.893** | 0.690 | 0.972 | 0.939 | 0.868 | 0.751 | - | - |
-| L6 PubMedBERT + LLM silver notes | 0.663 | 0.881 | 0.716 | 0.971 | **0.942** | 0.885 | 0.753 | 108.9M | 715 |
-| L6 PubMedBERT LLM silver (no templates) | 0.656 | 0.876 | 0.705 | 0.891 | 0.857 | 0.783 | 0.746 | 108.9M | 727 |
+| L6 Ensemble: diverse 5 (3/5) | 0.670 | **0.893** | 0.690 | 0.972 | **0.939** | 0.868 | 0.751 | - | - |
 
 Strict entity-level F1 (seqeval). Each test set is scored only on the entity types it annotates. Rows with ± are mean ± std over seeds 13/21/42. *Avg real* = mean of MACCROBAT, BC5CDR and NCBI. Gold (hard) = 50 notes with out-of-lexicon terms, brand names, typos and lowercase. HunFlair2 was trained on BC5CDR and NCBI-disease, so its scores on those two sets are likely not held-out.

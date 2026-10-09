@@ -194,7 +194,7 @@ def agreement(records_a: list[dict], records_b: list[dict]) -> dict:
 
 
 def write_iaa_subset(n_core: int = 40, n_hard: int = 20, seed: int = 0) -> Path:
-    """Raw (unannotated) text of the doubly-annotated overlap subset, for annotator B."""
+    """Raw (unannotated) text of the doubly-annotated overlap subset, for the second (human) annotator."""
     import random
     recs = load_gold()
     rng = random.Random(seed)
@@ -213,7 +213,7 @@ if __name__ == "__main__":
     print(dict(counts), "context:", Counter(c[2] for r in recs for c in r["context"]),
           "relations:", sum(len(r["relations"]) for r in recs))
     print("Label Studio tasks:", export_label_studio(recs))
-    print("IAA subset (raw text for annotator B):", write_iaa_subset())
+    print("IAA subset (raw text for the second human annotator):", write_iaa_subset())
     b_path = GOLD_DIR / "gold_annotations_B.txt"
     if b_path.exists():
         from ..config import RESULTS_DIR

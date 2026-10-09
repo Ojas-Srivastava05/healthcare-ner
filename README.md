@@ -2,7 +2,7 @@
 
 Extract **DISEASE, MEDICATION, DOSAGE, SYMPTOM and PATIENT** entities from clinical text, and learn every major
 NER method along the way: rules -> CRF -> BiLSTM-CRF -> biomedical transformers (full / LoRA / QLoRA / multi-head)
--> GLiNER and LLMs -> research experiments. A clinical context layer adds negation, family history, UMLS linking,
+-> GLiNER (open-vocabulary encoder) -> research experiments. No large language models are used. A clinical context layer adds negation, family history, UMLS linking,
 medication-dosage relations and de-identification. Everything is served in a Streamlit app and a REST API.
 
 ![Streamlit demo](results/figures/app_screenshot.png)
@@ -19,7 +19,6 @@ Strict entity-level F1 (exact span and type). ± = std over 3 seeds. Full table:
 | L4 PubMedBERT (full fine-tuning) | **0.656 ± 0.006** | 0.879 ± 0.001 | 0.702 ± 0.003 | 0.922 ± 0.006 | 109M | 742 |
 | L4 PubMedBERT QLoRA r8 | 0.638 | 0.863 | 0.699 | 0.934 | 0.3M trainable | 547 |
 | L5 GLiNER-BioMed-bi zero-shot | 0.423 | 0.675 | 0.666 | 0.930 | 242M | 132 |
-| L5 Qwen2.5-7B QLoRA (200-sentence subsets) | 0.642 | 0.766 | 0.608 | 0.943 | 7.6B | 0.72 |
 | L6 Ensemble (3 PubMedBERT seeds, 2/3 votes) | **0.674** | 0.886 | **0.717** | 0.926 | - | - |
 
 Findings from the research studies ([`docs/06_research_experiments.md`](docs/06_research_experiments.md)):
@@ -38,8 +37,8 @@ configs/experiments.yaml     every experiment, its settings and output names
 data/                        raw downloads, processed JSONL splits, CoNLL files, gold notes (data/gold/)
 docs/                        the basic-to-expert learning track (00_foundations ... 07_clinical_context)
 notebooks/                   executed notebooks, one per level + context layer
-src/data/                    loaders (MACCROBAT, BC5CDR, NCBI), synthetic generators, gold set + IAA, audit
-src/models/                  rules, toolkits, CRF, BiLSTM-CRF, transformers (+LoRA/QLoRA/multi-head), GLiNER, LLM
+src/data/                    loaders (MACCROBAT, BC5CDR, NCBI), synthetic generators, gold set + agreement tooling, audit
+src/models/                  rules, toolkits, CRF, BiLSTM-CRF, transformers (+LoRA/QLoRA/multi-head), GLiNER
 src/context/                 negation/assertion, abbreviations, UMLS linking, relations, de-id, structured JSON
 src/research/                ensembles, calibration, robustness, comparison tables and figures
 src/evaluate.py              strict/partial F1, per type, seen/unseen, bootstrap CIs, speed
@@ -62,7 +61,7 @@ python -m spacy download en_core_web_sm        # used by Presidio
 python -m ipykernel install --sys-prefix --name healthcare-ner   # kernel used by the notebooks
 
 python -m src.data.build_splits     # download + map + split all corpora, write the audit
-pytest                              # 22 tests
+pytest                              # 21 tests
 ```
 
 ### Run the demo and API
@@ -82,7 +81,7 @@ The app needs trained models in `models/` (produced by the Kaggle jobs; the CRF 
 | Step | Command | Where |
 |---|---|---|
 | Rules, toolkits, CRF | `python -m src.models.rules`, `python -m src.models.toolkits`, `python -m src.models.crf_model` | CPU |
-| BiLSTM-CRF, transformers, GLiNER, LLM | `python scripts/kaggle_run.py run kaggle/train_<x>.py --slug <name>` (uploads code, runs on Kaggle GPU, downloads predictions) | Kaggle T4 |
+| BiLSTM-CRF, transformers, GLiNER | `python scripts/kaggle_run.py run kaggle/train_<x>.py --slug <name>` (uploads code, runs on Kaggle GPU, downloads predictions) | Kaggle T4 |
 | Score everything | `python -m src.evaluate score-dir` | CPU |
 | Context layer | `python -m src.context.negation`, `.relations`, `.deid`, `.entity_linking` | CPU |
 | Research | `python -m src.research.ensemble`, `.calibration`, `.robustness`, `.compare` | CPU |
@@ -99,7 +98,7 @@ Kaggle jobs need `~/.kaggle/kaggle.json`; see `scripts/kaggle_run.py --help`. Ka
 | 2 | [CRF](docs/02_crf.md) | `L2_crf.ipynb` | handcrafted features + structured prediction |
 | 3 | [BiLSTM-CRF](docs/03_bilstm_crf.md) | `L3_bilstm.ipynb` | learned features; embedding ablation |
 | 4 | [Transformers](docs/04_transformers.md) | `L4_transformers.ipynb` | domain pre-training, LoRA/QLoRA, multi-head |
-| 5 | [GLiNER and LLMs](docs/05_gliner_and_llms.md) | `L5_gliner_llm.ipynb` | open-vocabulary and generative NER |
+| 5 | [GLiNER](docs/05_gliner.md) | `L5_gliner.ipynb` | open-vocabulary span NER: entity types as text prompts |
 | 6 | [Research experiments](docs/06_research_experiments.md) | `L6_research.ipynb` | data efficiency, synthetic data, transfer, robustness, calibration |
 | + | [Clinical context](docs/07_clinical_context.md) | `context_layer.ipynb` | negation, linking, relations, de-identification |
 
@@ -115,8 +114,8 @@ No real patient data is used anywhere.
 
 Not a medical device. Trained on case reports, abstracts and synthetic notes, not hospital EHR notes; BC5CDR
 "Chemical" is broader than "Medication"; PATIENT labels come only from synthetic notes; the gold set is small
-(150 notes). The reported gold-set agreement (token kappa 0.996) is **AI-vs-author**, not human IAA, and is
-inflated — see [`docs/annotation_guidelines.md`](docs/annotation_guidelines.md). See [the report](report/report.md)
+(150 notes) and singly annotated - inter-annotator agreement needs a second human annotator (tooling ready, see
+[`docs/annotation_guidelines.md`](docs/annotation_guidelines.md)). See [the report](report/report.md)
 Section 10 and the [model cards](report/model_cards/).
 
 ## Deliverables

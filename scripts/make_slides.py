@@ -97,7 +97,7 @@ def main():
     # 1 Title
     s = prs.slides.add_slide(BLANK)
     _text(s, "Named Entity Recognition for Healthcare", Inches(0.8), Inches(2.2), Inches(11.7), Inches(1.2), size=44, bold=True, color=NAVY)
-    _text(s, "Basic to expert: rules -> CRF -> BiLSTM-CRF -> transformers -> GLiNER & LLMs -> research",
+    _text(s, "Basic to expert: rules -> CRF -> BiLSTM-CRF -> transformers -> GLiNER -> research  (no LLMs)",
           Inches(0.8), Inches(3.4), Inches(11.7), Inches(0.8), size=22)
     _text(s, "Entities: DISEASE · MEDICATION · DOSAGE · SYMPTOM · PATIENT   |   + negation, UMLS linking, dose relations, de-identification",
           Inches(0.8), Inches(4.3), Inches(11.7), Inches(0.8), size=16, color=ACCENT)
@@ -113,7 +113,7 @@ def main():
         "scispaCy, HunFlair2, BERN2: biomedical NER on abstracts (Chemical/Disease) - no symptoms, dosages or patients",
         "medspaCy (ConText), MedCAT: clinical context and linking - we add a learned assertion model evaluated on real labels",
         "Presidio, obi/deid_roberta: de-identification - we measure clinical over-masking and combine with our NER",
-        "GLiNER-BioMed, UniversalNER, NERLlama3.1: open-vocabulary / LLM NER - we put them on the same clinical benchmark",
+        "GLiNER-BioMed: open-vocabulary encoder NER - we put it on the same clinical benchmark as supervised models",
         "Typical GitHub projects fine-tune one BERT on one corpus; we use 5 sources, 6 method levels, seeds + CIs, research studies, app + API",
     ])
 
@@ -132,7 +132,7 @@ def main():
         "L2 CRF: handcrafted features + structured prediction",
         "L3 BiLSTM-CRF + char-CNN: embedding ablation (random, word2vec, fastText, GloVe, PubMed)",
         "L4 Transformers: BERT, BioBERT, PubMedBERT, BioClinical ModernBERT; LoRA / QLoRA; multi-head",
-        "L5 GLiNER-BioMed (zero/few-shot) and Qwen2.5-7B (prompting, QLoRA, self-consistency)",
+        "L5 GLiNER-BioMed: entity types as text prompts, zero-shot and few-shot (10/50/100 sentences)",
         "L6 Research: data efficiency, synthetic mix, cross-corpus, robustness, calibration, ensembles",
         "Same metrics everywhere: strict + partial F1, per type, seen/unseen recall, bootstrap 95% CI, 3 seeds, speed",
     ])
@@ -140,15 +140,15 @@ def main():
     if (RES / "main_table.md").exists():
         header, body = md_table(RES / "main_table.md")
         keep = ("Rules (+train", "CRF", "BiLSTM-CRF (PubMed", "BERT-base", "PubMedBERT |", "PubMedBERT", "QLoRA", "ModernBERT",
-                "GLiNER-BioMed-bi zero", "GLiNER-BioMed 100", "Qwen", "3 seeds", "diverse")
+                "GLiNER-BioMed-bi zero", "GLiNER-BioMed 100", "3 seeds", "diverse")
         rows = [r for r in body if any(k in r[0] for k in keep) and "merged" not in r[0] and "routed" not in r[0]]
         cols = [0, 1, 2, 3, 5, 6, 9]
         table_slide("Main results (strict F1)", [header[c] for c in cols], [[r[c] for c in cols] for r in rows][:16],
                     col_widths=[3.9, 1.5, 1.5, 1.5, 1.5, 1.4, 1.0],
-                    note="± = std over 3 seeds. Bold = best. LLM rows use 200-sentence subsets per test set.")
+                    note="± = std over 3 seeds. Bold = best. * = test set is in the tool's own training data.")
 
     slide("Speed vs accuracy", ["Rules and CRF: thousands of sentences/s on CPU", "Transformers: 345-742 sent/s on a T4",
-                                "GLiNER: 3-5x slower (scores every span)", "7B LLM: orders of magnitude slower",
+                                "GLiNER: 3-5x slower (scores every span)",
                                 "PubMedBERT = best accuracy per unit of compute"], image=FIG / "speed_accuracy.png")
     slide("Data efficiency: who wins with little data?", ["~100 labelled sentences: GLiNER 0.48 vs PubMedBERT 0.18 vs CRF 0.21",
                                                          ">= 1k sentences: fine-tuned encoder wins and keeps improving",

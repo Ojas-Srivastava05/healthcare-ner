@@ -4,7 +4,7 @@ Run after scoring (``python -m src.evaluate score-dir``):
 
     python -m src.research.compare
 
-Writes ``results/main_table.md``, ``results/all_runs.csv``, ``results/llm_subset_table.md``,
+Writes ``results/main_table.md``, ``results/all_runs.csv``,
 ``results/error_analysis.{json,md}`` and figures in ``results/figures/``.
 """
 from __future__ import annotations
@@ -49,11 +49,7 @@ MAIN_ROWS = [
     ("L6 Ensemble: PubMedBERT 3 seeds (2/3)", "L6-ensemble-pubmedbert-seeds-k2", False),
     ("L6 Ensemble: 4 encoders (2/4)", "L6-ensemble-encoders-k2", False),
     ("L6 Ensemble: diverse 5 (3/5)", "L6-ensemble-diverse-k3", False),
-    ("L6 PubMedBERT + LLM silver notes", "L6-llmsynth-pubmedbert", False),
-    ("L6 PubMedBERT LLM silver (no templates)", "L6-llmsynth-only-mix", False),
 ]
-LLM_ROWS = [("L5 Qwen2.5-7B zero-shot", "L5-qwen2.5-7b-zeroshot"), ("L5 Qwen2.5-7B 5-shot", "L5-qwen2.5-7b-fewshot5"),
-            ("L5 Qwen2.5-7B QLoRA", "L5-qwen2.5-7b-qlora"), ("L5 Qwen2.5-7B QLoRA + SC5", "L5-qwen2.5-7b-qlora-sc5")]
 
 
 def load_metrics(name: str) -> dict | None:
@@ -149,38 +145,6 @@ def all_runs_csv():
         w.writeheader()
         w.writerows(rows)
     return rows
-
-
-def llm_subset_table():
-    """LLMs were scored on a 200-sentence sample per test set; re-score other models on the same sentences."""
-    ref = "L5-qwen2.5-7b-zeroshot"
-    if not (PREDICTIONS_DIR / f"{ref}__gold.jsonl").exists():
-        return None
-    train_mentions = _train_mentions()
-    compare = [("L2 CRF", "L2-crf"), ("L4 PubMedBERT", "L4-pubmedbert-full-s13"),
-               ("L5 GLiNER-BioMed-bi zero-shot", "L5-gliner-biomed-bi-base-zeroshot"),
-               ("L5 GLiNER-BioMed 100-shot", "L5-gliner-biomed-base-k100")] + LLM_ROWS
-    table = {}
-    for ts in TEST_SETS:
-        ids = {r["id"] for r in read_jsonl(PREDICTIONS_DIR / f"{ref}__{ts}.jsonl")}
-        recs = [r for r in load_split(f"test_{ts}") if r["id"] in ids]
-        for name, run in compare:
-            p = PREDICTIONS_DIR / f"{run}__{ts}.jsonl"
-            if not p.exists():
-                continue
-            pred = {r["id"]: r["pred"] for r in read_jsonl(p)}
-            sub = [r for r in recs if r["id"] in pred]
-            if len(sub) < len(recs) * 0.5:
-                continue
-            res = evaluate(sub, [pred[r["id"]] for r in sub], ts, train_mentions, n_boot=0)
-            table.setdefault(name, {})[ts] = (res["strict"]["f1"], len(sub))
-    lines = ["| Model | " + " | ".join(TEST_SETS) + " |", "|---|" + "---|" * len(TEST_SETS)]
-    for name, vals in table.items():
-        lines.append(f"| {name} | " + " | ".join(f"{vals[t][0]:.3f}" if t in vals else "-" for t in TEST_SETS) + " |")
-    note = ("\nAll models scored on the *same* random sample of sentences the LLMs saw (200 per test set, all 150 "
-            "gold notes; 100 per set for self-consistency SC5, so that row uses its own smaller sample).\n")
-    (RESULTS_DIR / "llm_subset_table.md").write_text("\n".join(lines) + "\n" + note)
-    return table
 
 
 # ----------------------------------------------------------------------------- figures
@@ -368,8 +332,7 @@ def fig_seen_unseen(rows_spec=None):
 def fig_per_type():
     plt = _plt()
     runs = [("Rules+dict", "L1-rules-traindict"), ("CRF", "L2-crf"), ("BiLSTM", "L3-bilstm-pubmed_w2v-s13"),
-            ("PubMedBERT", "L4-pubmedbert-full-s13"), ("GLiNER 100-shot", "L5-gliner-biomed-base-k100"),
-            ("Qwen QLoRA", "L5-qwen2.5-7b-qlora")]
+            ("PubMedBERT", "L4-pubmedbert-full-s13"), ("GLiNER 100-shot", "L5-gliner-biomed-base-k100")]
     types = ["DISEASE", "MEDICATION", "DOSAGE", "SYMPTOM", "PATIENT"]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.6))
     for ax, ts in zip(axes, ["maccrobat", "gold"]):
@@ -482,7 +445,6 @@ def error_analysis(run="L4-pubmedbert-full-s13", test_sets=("maccrobat", "gold")
 def main():
     rows = main_table()
     all_runs_csv()
-    llm_subset_table()
     fig_data_efficiency()
     fig_synmix()
     fig_xcorpus()

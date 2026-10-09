@@ -168,8 +168,8 @@ pd.DataFrame(rows)"""),
         code("""fig("peft_comparison.png")"""),
         md("**Exercise:** label every sub-token instead of the first one and compare strict F1."),
     ],
-    "L5_gliner_llm.ipynb": [
-        md("# Level 5 - Open-vocabulary NER (GLiNER-BioMed) and LLMs\nCompanion to [docs/05_gliner_and_llms.md](../docs/05_gliner_and_llms.md)."),
+    "L5_gliner.ipynb": [
+        md("# Level 5 - Open-vocabulary NER with GLiNER-BioMed\nCompanion to [docs/05_gliner.md](../docs/05_gliner.md)."),
         code(SETUP),
         md("## 1. GLiNER: entity types are just strings\nWe can ask for a type the model was never fine-tuned on - here *lab test* and *procedure*."),
         code("""from gliner import GLiNER
@@ -181,14 +181,7 @@ for e in g.predict_entities(text, ["patient name", "disease", "drug", "dosage", 
         code("""metrics_table(["L5-gliner-biomed-base-zeroshot", "L5-gliner-biomed-bi-base-zeroshot", "L5-gliner-biomed-large-zeroshot",
                "L5-gliner-biomed-base-k10", "L5-gliner-biomed-base-k50", "L5-gliner-biomed-base-k100",
                "L5-gliner-biomed-bi-base-k100", "L4-pubmedbert-full-s13"])"""),
-        md("## 3. LLMs: prompt, parse, align\nThe LLM returns strings; aligning them back to tokens is where many errors come from."),
-        code("""from src.models.llm_ner import build_prompt, parse_answer, align
-toks = "Started metformin 500 mg BD for T2DM ; denies polyuria .".split()
-print(build_prompt(toks, ["DISEASE", "MEDICATION", "DOSAGE", "SYMPTOM"]))
-answer = '{"entities": [{"text": "metformin", "type": "MEDICATION"}, {"text": "500mg", "type": "DOSAGE"}, {"text": "T2DM", "type": "DISEASE"}, {"text": "polyuria", "type": "SYMPTOM"}]}'
-print(align(toks, parse_answer(answer)))   # "500mg" cannot be aligned to "500 mg" -> a lost entity"""),
-        code("""p = ROOT / "results" / "llm_subset_table.md"
-display(Markdown(p.read_text()) if p.exists() else Markdown("_LLM results not available yet_"))"""),
+        md("**Exercise:** change the threshold from 0.4 to 0.2 and 0.6 and compare precision and recall on the gold notes."),
     ],
     "L6_research.ipynb": [
         md("# Level 6 - Research experiments\nCompanion to [docs/06_research_experiments.md](../docs/06_research_experiments.md)."),

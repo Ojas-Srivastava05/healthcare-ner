@@ -55,7 +55,7 @@ class TrainSpec:
     train_sources: list[str] = field(default_factory=lambda: ["maccrobat", "bc5cdr", "synthetic"])
     synthetic_mix: float | None = None   # fraction of synthetic sentences in a fixed-size training set
     mix_total: int = 4000
-    extra_train_file: str | None = None  # e.g. LLM-generated synthetic notes
+    extra_train_file: str | None = None  # extra JSONL training records
     multi_head: bool = False
     save_model: bool = False
     dev_limit: int = 3000

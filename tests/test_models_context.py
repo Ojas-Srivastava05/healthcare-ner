@@ -1,4 +1,4 @@
-"""Subword alignment, LLM output parsing, ensembling and the clinical context layer."""
+"""Subword alignment, ensembling and the clinical context layer."""
 import pytest
 
 from src.tagging import spans_from_tags
@@ -16,18 +16,6 @@ def test_subword_alignment_first_piece_only():
     labelled = [(w, lab) for w, lab in zip(f["word_ids"], f["labels"]) if lab != -100]
     assert [w for w, _ in labelled] == [0, 1, 2]          # exactly one labelled piece per word
     assert len(f["labels"]) > 3                            # the long drug name was split into pieces
-
-
-def test_llm_parse_and_align():
-    from src.models.llm_ner import align, parse_answer
-
-    toks = "John Doe was given ibuprofen 400 mg .".split()
-    out = 'Sure: {"entities": [{"text": "ibuprofen", "type": "MEDICATION"}, {"text": "400 mg", "type": "dosage"},' \
-          ' {"text": "aspirin", "type": "MEDICATION"}]}'
-    spans = align(toks, parse_answer(out))
-    assert (4, 5, "MEDICATION") in spans and (5, 7, "DOSAGE") in spans
-    assert len(spans) == 2                                 # hallucinated "aspirin" cannot be aligned
-    assert parse_answer("no json here") == []
 
 
 def test_ensemble_vote():

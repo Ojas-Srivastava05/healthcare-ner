@@ -23,7 +23,7 @@ LABELS = ["O"] + [f"{p}-{t}" for t in ENTITY_TYPES for p in ("B", "I")]
 LABEL2ID = {label: i for i, label in enumerate(LABELS)}
 ID2LABEL = {i: label for label, i in LABEL2ID.items()}
 
-SOURCES = ["maccrobat", "bc5cdr", "synthetic", "ncbi", "gold", "llm_synthetic"]
+SOURCES = ["maccrobat", "bc5cdr", "synthetic", "ncbi", "gold"]
 
 # Test sets every model is scored on. NCBI-disease and gold are evaluation-only.
 TEST_SETS = ["maccrobat", "bc5cdr", "ncbi", "synthetic", "gold"]
@@ -36,7 +36,6 @@ SOURCE_ENTITY_TYPES = {
     "ncbi": ["DISEASE"],
     "synthetic": ENTITY_TYPES,
     "gold": ENTITY_TYPES,
-    "llm_synthetic": ENTITY_TYPES,
 }
 
 DEFAULT_SEED = 13

@@ -48,12 +48,6 @@ level5:
     labels: {DISEASE: disease, MEDICATION: drug, DOSAGE: dosage, SYMPTOM: symptom, PATIENT: patient name}
     threshold: 0.4
     few_shot: [10, 50, 100]
-  llm:
-    model: Qwen/Qwen2.5-7B-Instruct      # ungated fallback for meta-llama/Llama-3.1-8B-Instruct
-    eval_sample_per_set: 200
-    few_shot_k: 5
-    qlora: {r: 16, alpha: 32, epochs: 1, lr: 2.0e-4, max_train: 3000}
-    self_consistency: {samples: 5, temperature: 0.7, vote: 0.5}
 
 level6:
   data_fractions: [0.01, 0.1, 0.5, 1.0]

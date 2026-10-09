@@ -80,7 +80,7 @@ chosen by dev F1. Three seeds (13, 21, 42) on a Kaggle T4.
 | QLoRA r8, 10% data | 0.30M | 1.4 GB | 0.551 | 0.791 | 0.879 |
 
 QLoRA keeps 98% of full fine-tuning F1 on real corpora with 0.3% of the trainable parameters and ~40% of
-the memory, which is what makes 7B-parameter LLM tuning feasible on the same GPU in [05](05_gliner_and_llms.md).
+the memory.
 (The QLoRA "total parameters" count in the main table is lower because 4-bit weights are packed two per byte.)
 
 **Multi-corpus heads**: confidence-merged heads collapse on MACCROBAT (0.317) because the BC5CDR and
@@ -96,7 +96,7 @@ corpora help other test sets but slightly dilute clinical performance (see the c
   (robustness study in 06).
 * LoRA needs a ~10x higher learning rate than full fine-tuning.
 * QLoRA on a T4: no bf16, so compute in fp16 and keep the classifier head in full precision
-  (`llm_int8_skip_modules=["classifier"]`).
+  (the bitsandbytes option `llm_int8_skip_modules=["classifier"]`).
 * Library drift: peft >= 0.18 refuses Kaggle's torchao 0.10; we disable the torchao dispatch (see
   `build_model`).
 

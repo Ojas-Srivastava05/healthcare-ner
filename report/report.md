@@ -16,7 +16,8 @@ free text. We build and compare a full ladder of named-entity-recognition (NER) 
 types on one unified schema across real clinical case reports (MACCROBAT2020), biomedical abstracts (BC5CDR,
 NCBI-disease), template-generated synthetic notes and a 150-note hand-annotated gold set. The ladder runs from
 regular expressions and dictionaries, through a CRF and a BiLSTM-CRF, to fine-tuned biomedical transformers
-(full fine-tuning, LoRA, QLoRA, multi-head training), open-vocabulary GLiNER-BioMed and a QLoRA-tuned 7B LLM.
+(full fine-tuning, LoRA, QLoRA, multi-head training) and open-vocabulary GLiNER-BioMed. By design, no large
+language model is used anywhere: every model is a trainable classifier that runs locally.
 A fine-tuned PubMedBERT is the best single model (0.656 strict F1 on real case reports, 0.879 on BC5CDR, 0.922 on
 the gold notes; mean of 3 seeds), and a 3-seed majority-vote ensemble adds about 2 points. Below roughly 100
 labelled sentences, GLiNER-BioMed wins by a wide margin. Five research studies show that abstracts barely
@@ -54,9 +55,9 @@ robustness and calibration; (4) ship a usable system with clinical context, link
    annotates (so a corpus without SYMPTOM labels does not penalise SYMPTOM predictions).
 2. A six-level method ladder evaluated identically: strict and partial F1, per type, seen vs unseen mentions,
    bootstrap 95% confidence intervals, 3 seeds, speed and size.
-3. A 150-note gold set (100 core + 50 deliberately hard notes) with annotation guidelines and agreement analysis.
+3. A 150-note gold set (100 core + 50 deliberately hard notes) with annotation guidelines and agreement tooling.
 4. Five research studies (data efficiency, synthetic-to-real mix, cross-corpus transfer, robustness,
-   calibration) plus ensembling and an LLM-generated synthetic-data experiment.
+   calibration) plus ensembling.
 5. A clinical context layer with learned and rule-based components, evaluated on real annotations.
 6. A deployable app and REST API, model cards, notebooks and tests.
 
@@ -88,14 +89,12 @@ Parameter-efficient fine-tuning - LoRA (Hu et al., 2022) and QLoRA (Dettmers et 
 the parameters. Multi-corpus training with dataset-specific heads addresses conflicting label definitions
 (Crichton et al., 2017; Wang et al., 2019).
 
-**Level 5 - open-vocabulary NER and LLMs.** GLiNER (Zaratiana et al., 2024) matches span representations
+**Level 5 - open-vocabulary NER.** GLiNER (Zaratiana et al., 2024) matches span representations
 against label-name embeddings, so new entity types can be requested at inference; GLiNER-BioMed
 (Yazdani et al., *Bioinformatics* 2026) distils biomedical knowledge into GLiNER and reports state-of-the-art
-zero-shot biomedical NER. Generative LLMs can do NER by prompting (Wang et al., GPT-NER, 2023), instruction
-tuning (UniversalNER, Zhou et al., ICLR 2024) or QLoRA tuning; NERLlama3.1 (J. Biomed. Inform. 2025) combined
-QLoRA-tuned Llama 3.1 8B with self-consistency for clinical NER. Recent analyses warn that LLMs struggle with
-exact token-level boundaries in clinical NER (*LLMs Struggle in Token-Level Clinical NER*, 2025) and that unified
-LLM-based BioNER still trails supervised encoders on several corpora (arXiv:2510.08902).
+zero-shot biomedical NER. Generative large language models can also be prompted to extract entities
+(e.g. GPT-NER, Wang et al., 2023; UniversalNER, Zhou et al., 2024); they are deliberately out of scope here, since this
+project is restricted to classical and neural ML models that are trained and run locally, with no LLM or LLM API.
 
 **Level 6 - research themes.** Synthetic clinical data is attractive for privacy, but recent work shows
 synthetic-to-real drift in PHI de-identification (*Genomics & Informatics*, 2026) and that data-constrained
@@ -121,7 +120,6 @@ corpus (Stubbs & Uzuner, 2015).
 | HunFlair2 (`flairNLP/flair`) | Flair taggers trained on 30+ corpora | Chemical, Disease, Gene, Species, Cell line | Normalisation (separate) | Head-to-head clinical evaluation |
 | Presidio (`microsoft/presidio`) | PII detection and anonymisation | Names, phones, IDs, ... | - | Measured over-masking of clinical terms; combined with a de-id transformer + our NER |
 | GLiNER / GLiNER-BioMed (`urchade/GLiNER`, `ds4dh/GLiNER-biomed`) | Open-vocabulary span NER | Any label text | - | Zero-/few-shot curve vs supervised models on clinical text |
-| UniversalNER (`universal-ner/universal-ner`) | Instruction-tuned LLM for open NER | Any | - | QLoRA LLM baseline with self-consistency on our schema |
 
 GitHub student projects we reviewed (e.g. `aevnum/medical-named-entity-recognition`, `VanshikaGurbani/Multi-BIONER`,
 `oguzhantanrikulu/biomedical-abbreviation-ner`, `AselaSathsara/NLP-pipeline-for-the-disease-entity-recognition-task-`,
@@ -160,24 +158,12 @@ lower-case text and Indian, Western and other names.
 Because seen/unseen ratios differ so much between test sets, we report recall separately for seen and unseen
 mentions; unseen recall is the honest measure of generalisation.
 
-### 4.3 Gold set and inter-annotator agreement
+### 4.3 Gold set
 
-60 notes (40 core + 20 hard) were doubly annotated. Annotator A is the guideline author; annotator B is an
-independent AI annotator working blind from `docs/annotation_guidelines.md`. Agreement
-(`results/iaa.json`): token kappa **0.996**, entity F1 **0.997**, context kappa on matched entities
-**0.896**. **This is AI-vs-author agreement, not human IAA**, and is inflated (short notes, same author as
-the guidelines, similar model). A human second annotation via Label Studio is future work. Guideline
-ambiguities B reported (locations on symptoms, severity words, negated/planned drugs, *likely X*,
-*erythema nodosum*, dosage context inheritance, *two tablets*) and the proposed rules are listed in
-`docs/annotation_guidelines.md`.
-
-### 4.4 LLM-generated synthetic notes
-
-Qwen2.5-7B-Instruct wrote 400 free-text clinical notes (`llm_notes_raw.jsonl`). Dual-encoder filtering
-(PubMedBERT + BioClinical ModernBERT agreement, token confidence >= 0.9, patient-name repair) kept
-**848** sentences (`kaggle/extra_data/llm_synthetic.jsonl`; `results/llm_synthetic_stats.json`):
-2,701 candidate sentences -> 2,027 agreed -> 1,756 confident; entity counts PATIENT 285, SYMPTOM 626,
-DISEASE 447, MEDICATION 260, DOSAGE 229.
+The 150 gold notes were annotated following `docs/annotation_guidelines.md`. Inter-annotator agreement needs a
+second human annotator: `python -m src.data.gold` exports a 60-note overlap subset (40 core + 20 hard) and Label
+Studio tasks, and `src.data.gold.agreement` computes token-level Cohen's kappa and entity-level F1 once the second
+annotation exists.
 
 ---
 
@@ -195,7 +181,6 @@ trained on a Kaggle T4 x2 GPU; seeds 13, 21 and 42.
 | 4 | LoRA / QLoRA (PubMedBERT) | Ranks 4/8/16 on attention projections; QLoRA with 4-bit NF4 base |
 | 4 | Multi-head | Shared PubMedBERT, one classification head per corpus; merged or routed decoding |
 | 5 | GLiNER-BioMed (base, bi-base, large) | Zero-shot with label prompts *disease, drug, dosage, symptom, patient name*; few-shot fine-tuning on 10/50/100 sentences |
-| 5 | Qwen2.5-7B-Instruct | Zero-shot and 5-shot JSON prompting; QLoRA tuning (r16, 3,000 sentences); self-consistency (5 samples, majority vote) |
 | 6 | Ensembles, calibration, robustness, data studies | See Section 7 |
 
 **Context layer** (`src/context/`): NegEx window baseline, medspaCy ConText with 25 extra rules, and a learned
@@ -245,16 +230,11 @@ Key observations:
 * **GLiNER is the best zero-shot model**: the bi-encoder reaches 0.930 on the gold notes and 0.904 on the hard
   subset without any training - better than every supervised model on the hard subset - but only 0.42 on
   MACCROBAT, whose annotation conventions differ from the label-name semantics.
-* **LLMs** (200-sentence subsets; see `results/llm_subset_table.md`): Qwen2.5-7B zero-shot is weak on real
-  corpora (MACCROBAT 0.334); 5-shot lifts gold to 0.905; QLoRA reaches 0.642 / 0.766 / 0.608 / 0.943
-  (MACCROBAT / BC5CDR / NCBI / gold) vs PubMedBERT 0.686 / 0.879 / 0.739 / 0.923 on the same sentences.
-  Self-consistency (SC5) helps NCBI and gold slightly. Encoders remain the better accuracy-cost trade-off.
 
 ### 6.2 Speed vs accuracy (`figures/speed_accuracy.png`)
 
 Rules (3-11k sent/s) and the CRF (4.4k sent/s, CPU) are 6-30x faster than transformers (345-742 sent/s on a T4);
-GLiNER is 3-5x slower again (44-149 sent/s) because it scores every candidate span; the 7B LLM is orders of
-magnitude slower (~0.3-0.9 sent/s; ~1,000x slower than PubMedBERT). PubMedBERT gives the best accuracy per unit of compute.
+GLiNER is 3-5x slower again (44-149 sent/s) because it scores every candidate span. PubMedBERT gives the best accuracy per unit of compute.
 
 ### 6.3 Per-type and seen/unseen (`figures/per_type.png`, `figures/seen_unseen.png`)
 
@@ -287,13 +267,6 @@ the supervised encoder wins and keeps improving, while the CRF plateaus at 50% o
 
 With a fixed budget of 4,000 sentences, 20% template-synthetic data lifts the gold notes from 0.627 to 0.915 for a
 1.4-point cost on MACCROBAT; 100% synthetic collapses on real text (0.299). 20-60% synthetic is the sweet spot.
-
-Adding the 848 LLM-silver sentences on top of the usual real+template mix lifts PubMedBERT from
-0.651 / 0.879 / 0.700 / 0.923 to **0.663 / 0.881 / 0.716 / 0.942** (MACCROBAT / BC5CDR / NCBI / gold) -
-a clear gold-notes gain with a small real-corpus lift. Replacing template notes with LLM notes alone
-(no templates) keeps real-corpus F1 similar (0.656 / 0.876 / 0.705) but drops gold to 0.857 and
-synthetic to 0.891: templates remain useful for PATIENT coverage and clinical phrasing, while LLM
-notes are best as an *additive* silver source.
 
 ### 7.3 Cross-corpus transfer (`figures/cross_corpus.png`)
 
@@ -374,16 +347,15 @@ On the gold notes the dominant error is boundaries (58% of 40 errors: *DM* vs *D
 * **Chemical vs Medication mismatch.** BC5CDR "Chemical" includes toxins and illicit substances; mapping it to
   MEDICATION teaches the model to tag e.g. *cocaine* as a medication. We score per source to keep this visible.
 * **Small gold set.** 150 notes give wide confidence intervals (about +/-2.5 F1); differences of 1-2 points on gold
-  are not significant. The reported "IAA" is AI-vs-author agreement (token kappa 0.996), not human IAA, so it
-  does not validate the gold labels the way a second human annotator would.
+  are not significant. The gold set is singly annotated; inter-annotator agreement with a second human
+  annotator is still to be measured (tooling and a 60-note overlap subset are ready).
 * **No real EHR notes.** MIMIC and i2b2 require data-use agreements we did not have; results on real hospital notes
   will be lower.
 * **Privacy.** No real patient data is used. The de-identification component is a research prototype: no automatic
   method guarantees removal of all PHI.
 * **Clinical safety.** This is not a medical device. Missed negations or wrong doses could cause harm if outputs were
   used without review; calibrated confidence and selective prediction are provided to support human-in-the-loop use.
-* **Compute.** All training fits a free Kaggle T4; the 7B LLM was evaluated on 200-sentence subsets per test set
-  for cost reasons.
+* **Compute.** All training fits a free Kaggle T4.
 
 ---
 
@@ -391,15 +363,15 @@ On the gold notes the dominant error is boundaries (58% of 40 errors: *DM* vs *D
 
 A biomedical transformer fine-tuned on mixed real and synthetic data (PubMedBERT) is the best accuracy-cost
 trade-off for clinical NER; QLoRA matches it with 0.3% of the trainable parameters; GLiNER-BioMed is the right
-tool with little or no labelled data; and LLMs (even QLoRA-tuned) remain far slower than encoders for a small
-accuracy trade-off on exact-match NER - better used as data generators than as online taggers. Reliability work
+tool with little or no labelled data; and even a simple CRF reaches 0.86 on clinical-style notes at thousands of
+sentences per second on a CPU. Reliability work
 matters as much as model choice: route multi-corpus models, use uncased or case-augmented models, calibrate,
 ensemble seeds, and add a learned context layer.
 
 **Future work.** Evaluate on MIMIC / n2c2 notes under a data-use agreement; extend the schema with TEST,
 PROCEDURE and temporal attributes; train the assertion classifier jointly with NER; replace the TF-IDF linker with
-SapBERT embeddings; distil the ensemble into a single model; and repeat the synthetic-data study with LLM notes
-at larger scale.
+SapBERT embeddings; distil the ensemble into a single model; have a second human annotate the gold overlap
+subset to measure inter-annotator agreement; and enrich the template generator with more sentence patterns.
 
 ---
 
@@ -429,7 +401,6 @@ at larger scale.
 * Li, J. et al. (2016). BioCreative V CDR task corpus. *Database*.
 * Ma, X., Hovy, E. (2016). End-to-end sequence labeling via bi-directional LSTM-CNNs-CRF. *ACL*.
 * Neumann, M. et al. (2019). ScispaCy: fast and robust models for biomedical NLP. *BioNLP*.
-* NERLlama3.1 (2025). QLoRA-tuned Llama 3.1 with self-consistency for clinical NER. *J. Biomed. Inform.*
 * Ribeiro, M. T. et al. (2020). Beyond accuracy: behavioral testing of NLP models with CheckList. *ACL*.
 * Sänger, M. et al. (2024). HunFlair2 in a cross-corpus evaluation of biomedical NER and normalization tools. *Bioinformatics*.
 * Savova, G. K. et al. (2010). Mayo clinical Text Analysis and Knowledge Extraction System (cTAKES). *JAMIA*.
@@ -444,8 +415,7 @@ at larger scale.
 * Yazdani, A. et al. (2026). GLiNER-BioMed: open-vocabulary biomedical NER. *Bioinformatics*.
 * Zaratiana, U. et al. (2024). GLiNER: generalist model for NER using bidirectional transformer. *NAACL*.
 * Zhou, W. et al. (2024). UniversalNER: targeted distillation from LLMs for open NER. *ICLR*.
-* *LLMs struggle in token-level clinical NER* (2025); *Unified LLM-based biomedical NER* (arXiv:2510.08902);
-  *Data-constrained synthesis for de-identification* (ACL 2025); *Synthetic-to-real drift in PHI de-identification*
+* *Data-constrained synthesis for de-identification* (ACL 2025); *Synthetic-to-real drift in PHI de-identification*
   (*Genomics & Informatics*, 2026).
 
 ---
